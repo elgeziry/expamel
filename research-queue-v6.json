@@ -1,14 +1,38 @@
 {
   "engine": "EGX V6 Research Queue",
   "version": 1,
-  "generated_at": "2026-11-30T11:46:24.434Z",
+  "generated_at": "2026-11-30T18:58:27.006Z",
   "reference_session": "2026-11-30",
   "queue": [
     {
       "priority": 1,
+      "symbol": "HDBK",
+      "score": 66.96,
+      "discovery_score": 9.62,
+      "action": "RESEARCH_SHARIA",
+      "missing": [
+        "sharia",
+        "fundamentals",
+        "valuation"
+      ],
+      "red_team_flags": [
+        "price_above_analyst_target_proxy",
+        "sharia_not_verified",
+        "fundamentals_not_verified",
+        "valuation_not_verified"
+      ],
+      "why_now": {
+        "cycle": 5.6,
+        "institutional_proxy": 10,
+        "entry": 8.9,
+        "rr_proxy": 4.7
+      }
+    },
+    {
+      "priority": 2,
       "symbol": "EFID",
-      "score": 65.89,
-      "discovery_score": 8.78,
+      "score": 66.16,
+      "discovery_score": 8.82,
       "action": "BLOCKED_CORPORATE_ACTION",
       "missing": [],
       "red_team_flags": [
@@ -17,17 +41,17 @@
         "consumer_input_cost_and_pricing_risk"
       ],
       "why_now": {
-        "cycle": 7.3,
-        "institutional_proxy": 9.74,
-        "entry": 8.1,
+        "cycle": 7.5,
+        "institutional_proxy": 9.8,
+        "entry": 8.18,
         "rr_proxy": 5.25
       }
     },
     {
-      "priority": 2,
+      "priority": 3,
       "symbol": "ARAB",
-      "score": 51.99,
-      "discovery_score": 8.66,
+      "score": 52.39,
+      "discovery_score": 8.82,
       "action": "RESEARCH_SHARIA",
       "missing": [
         "sharia",
@@ -42,81 +66,57 @@
         "valuation_not_verified"
       ],
       "why_now": {
-        "cycle": 8.3,
-        "institutional_proxy": 8.14,
-        "entry": 8.14,
-        "rr_proxy": 3.58
-      }
-    },
-    {
-      "priority": 3,
-      "symbol": "AFDI",
-      "score": 54.88,
-      "discovery_score": 8.46,
-      "action": "RESEARCH_SHARIA",
-      "missing": [
-        "sharia",
-        "fundamentals",
-        "valuation"
-      ],
-      "red_team_flags": [
-        "price_above_analyst_target_proxy",
-        "sharia_not_verified",
-        "fundamentals_not_verified",
-        "valuation_not_verified"
-      ],
-      "why_now": {
-        "cycle": 8.1,
-        "institutional_proxy": 7.95,
-        "entry": 8.35,
-        "rr_proxy": 4.7
+        "cycle": 8.7,
+        "institutional_proxy": 9.5,
+        "entry": 8.36,
+        "rr_proxy": 2.1
       }
     },
     {
       "priority": 4,
       "symbol": "TMGH",
-      "score": 82.8,
-      "discovery_score": 8.34,
+      "score": 83.18,
+      "discovery_score": 8.45,
       "action": "DEEP_RESEARCH",
       "missing": [
         "valuation"
       ],
       "red_team_flags": [],
       "why_now": {
-        "cycle": 7.3,
-        "institutional_proxy": 9.56,
-        "entry": 7.84,
+        "cycle": 7.5,
+        "institutional_proxy": 9.78,
+        "entry": 7.89,
         "rr_proxy": 8.83
       }
     },
     {
       "priority": 5,
-      "symbol": "CIEB",
-      "score": 68.24,
-      "discovery_score": 8.34,
+      "symbol": "FWRY",
+      "score": 80.94,
+      "discovery_score": 8.43,
       "action": "RESEARCH_SHARIA",
       "missing": [
-        "sharia",
-        "fundamentals",
-        "valuation"
+        "sharia"
       ],
       "red_team_flags": [
         "sharia_not_verified",
-        "fundamentals_not_verified",
-        "valuation_not_verified"
+        "Sharia_classification_unresolved_microfinance_and_consumer_finance_exposure",
+        "premium_price_to_book_and_growth_execution_risk",
+        "2026-10-28: Customer loan facilities and financing contracts require product-level Sharia classification",
+        "2026-10-28: Treasury bills and interest income require purification and revenue reconciliation"
       ],
       "why_now": {
-        "cycle": 5.7,
-        "institutional_proxy": 8.83,
-        "entry": 7.77,
+        "cycle": 7,
+        "institutional_proxy": 9.53,
+        "entry": 7.82,
         "rr_proxy": 8.83
       }
     },
     {
       "priority": 6,
-      "symbol": "CAED",
-      "score": 59.44,
-      "discovery_score": 7.98,
+      "symbol": "ALCN",
+      "score": 61.2,
+      "discovery_score": 8.42,
       "action": "RESEARCH_SHARIA",
       "missing": [
         "sharia",
@@ -130,17 +130,17 @@
         "valuation_not_verified"
       ],
       "why_now": {
-        "cycle": 7.4,
-        "institutional_proxy": 8.17,
-        "entry": 7.42,
-        "rr_proxy": 3.45
+        "cycle": 6.4,
+        "institutional_proxy": 8.98,
+        "entry": 7.67,
+        "rr_proxy": 4.7
       }
     },
     {
       "priority": 7,
-      "symbol": "CANA",
-      "score": 38.43,
-      "discovery_score": 7.91,
+      "symbol": "OFH",
+      "score": 53.93,
+      "discovery_score": 8.37,
       "action": "RESEARCH_SHARIA",
       "missing": [
         "sharia",
@@ -148,73 +148,23 @@
         "valuation"
       ],
       "red_team_flags": [
-        "negative_free_cash_flow_ttm",
         "price_above_analyst_target_proxy",
-        "suspected_corporate_action_distortion",
         "sharia_not_verified",
         "fundamentals_not_verified",
         "valuation_not_verified"
       ],
       "why_now": {
-        "cycle": 5.7,
-        "institutional_proxy": 7.18,
-        "entry": 8.07,
-        "rr_proxy": 4.25
+        "cycle": 5.9,
+        "institutional_proxy": 7.72,
+        "entry": 8.33,
+        "rr_proxy": 4.7
       }
     },
     {
       "priority": 8,
-      "symbol": "ASPI",
-      "score": 58.33,
-      "discovery_score": 7.79,
-      "action": "RESEARCH_SHARIA",
-      "missing": [
-        "sharia",
-        "fundamentals",
-        "valuation"
-      ],
-      "red_team_flags": [
-        "price_above_analyst_target_proxy",
-        "sharia_not_verified",
-        "fundamentals_not_verified",
-        "valuation_not_verified"
-      ],
-      "why_now": {
-        "cycle": 6.6,
-        "institutional_proxy": 6.86,
-        "entry": 8.16,
-        "rr_proxy": 4.7
-      }
-    },
-    {
-      "priority": 9,
-      "symbol": "OFH",
-      "score": 52.95,
-      "discovery_score": 7.76,
-      "action": "RESEARCH_SHARIA",
-      "missing": [
-        "sharia",
-        "fundamentals",
-        "valuation"
-      ],
-      "red_team_flags": [
-        "price_above_analyst_target_proxy",
-        "sharia_not_verified",
-        "fundamentals_not_verified",
-        "valuation_not_verified"
-      ],
-      "why_now": {
-        "cycle": 5.8,
-        "institutional_proxy": 7.54,
-        "entry": 7.56,
-        "rr_proxy": 4.7
-      }
-    },
-    {
-      "priority": 10,
       "symbol": "RAYA",
-      "score": 50.91,
-      "discovery_score": 7.73,
+      "score": 51.7,
+      "discovery_score": 8.27,
       "action": "RESEARCH_SHARIA",
       "missing": [
         "sharia",
@@ -231,16 +181,16 @@
       ],
       "why_now": {
         "cycle": 8.1,
-        "institutional_proxy": 7.51,
-        "entry": 8.05,
+        "institutional_proxy": 7.91,
+        "entry": 8.64,
         "rr_proxy": 4.25
       }
     },
     {
-      "priority": 11,
-      "symbol": "HRHO",
-      "score": 62.96,
-      "discovery_score": 7.55,
+      "priority": 9,
+      "symbol": "CIEB",
+      "score": 68.01,
+      "discovery_score": 8.25,
       "action": "RESEARCH_SHARIA",
       "missing": [
         "sharia",
@@ -253,17 +203,370 @@
         "valuation_not_verified"
       ],
       "why_now": {
-        "cycle": 7.9,
-        "institutional_proxy": 6.77,
-        "entry": 8.27,
-        "rr_proxy": 6.6
+        "cycle": 5.7,
+        "institutional_proxy": 8.68,
+        "entry": 7.63,
+        "rr_proxy": 8.83
+      }
+    },
+    {
+      "priority": 10,
+      "symbol": "CAED",
+      "score": 53.27,
+      "discovery_score": 7.95,
+      "action": "RESEARCH_SHARIA",
+      "missing": [
+        "sharia",
+        "fundamentals",
+        "valuation"
+      ],
+      "red_team_flags": [
+        "high_pe_proxy",
+        "price_above_analyst_target_proxy",
+        "sharia_not_verified",
+        "fundamentals_not_verified",
+        "valuation_not_verified"
+      ],
+      "why_now": {
+        "cycle": 7.3,
+        "institutional_proxy": 7.12,
+        "entry": 7.72,
+        "rr_proxy": 4.7
+      }
+    },
+    {
+      "priority": 11,
+      "symbol": "UNIP",
+      "score": 59.52,
+      "discovery_score": 7.89,
+      "action": "RESEARCH_SHARIA",
+      "missing": [
+        "sharia",
+        "fundamentals",
+        "valuation"
+      ],
+      "red_team_flags": [
+        "price_above_analyst_target_proxy",
+        "sharia_not_verified",
+        "fundamentals_not_verified",
+        "valuation_not_verified"
+      ],
+      "why_now": {
+        "cycle": 7.6,
+        "institutional_proxy": 7.27,
+        "entry": 8.06,
+        "rr_proxy": 4.7
       }
     },
     {
       "priority": 12,
+      "symbol": "LCSW",
+      "score": 35.77,
+      "discovery_score": 7.88,
+      "action": "RESEARCH_SHARIA",
+      "missing": [
+        "sharia",
+        "fundamentals",
+        "valuation"
+      ],
+      "red_team_flags": [
+        "negative_free_cash_flow_ttm",
+        "earnings_contraction",
+        "high_pe_proxy",
+        "price_above_analyst_target_proxy",
+        "sharia_not_verified",
+        "fundamentals_not_verified"
+      ],
+      "why_now": {
+        "cycle": 7.4,
+        "institutional_proxy": 7.13,
+        "entry": 7.48,
+        "rr_proxy": 2.9
+      }
+    },
+    {
+      "priority": 13,
+      "symbol": "ASPI",
+      "score": 58.6,
+      "discovery_score": 7.86,
+      "action": "RESEARCH_SHARIA",
+      "missing": [
+        "sharia",
+        "fundamentals",
+        "valuation"
+      ],
+      "red_team_flags": [
+        "price_above_analyst_target_proxy",
+        "sharia_not_verified",
+        "fundamentals_not_verified",
+        "valuation_not_verified"
+      ],
+      "why_now": {
+        "cycle": 6.8,
+        "institutional_proxy": 7.02,
+        "entry": 8.14,
+        "rr_proxy": 4.7
+      }
+    },
+    {
+      "priority": 14,
+      "symbol": "MASR",
+      "score": 78.8,
+      "discovery_score": 7.83,
+      "action": "DEEP_RESEARCH",
+      "missing": [
+        "valuation"
+      ],
+      "red_team_flags": [],
+      "why_now": {
+        "cycle": 7.2,
+        "institutional_proxy": 7.82,
+        "entry": 7.95,
+        "rr_proxy": 8.83
+      }
+    },
+    {
+      "priority": 15,
+      "symbol": "CANA",
+      "score": 38.83,
+      "discovery_score": 7.81,
+      "action": "RESEARCH_SHARIA",
+      "missing": [
+        "sharia",
+        "fundamentals",
+        "valuation"
+      ],
+      "red_team_flags": [
+        "negative_free_cash_flow_ttm",
+        "price_above_analyst_target_proxy",
+        "suspected_corporate_action_distortion",
+        "sharia_not_verified",
+        "fundamentals_not_verified",
+        "valuation_not_verified"
+      ],
+      "why_now": {
+        "cycle": 6.1,
+        "institutional_proxy": 7.18,
+        "entry": 8.17,
+        "rr_proxy": 4.25
+      }
+    },
+    {
+      "priority": 16,
+      "symbol": "EMFD",
+      "score": 55.93,
+      "discovery_score": 7.78,
+      "action": "RESEARCH_SHARIA",
+      "missing": [
+        "sharia",
+        "fundamentals",
+        "valuation"
+      ],
+      "red_team_flags": [
+        "earnings_contraction",
+        "sharia_not_verified",
+        "fundamentals_not_verified",
+        "valuation_not_verified"
+      ],
+      "why_now": {
+        "cycle": 6.7,
+        "institutional_proxy": 6.9,
+        "entry": 8.14,
+        "rr_proxy": 8.28
+      }
+    },
+    {
+      "priority": 17,
+      "symbol": "CCAP",
+      "score": 60.42,
+      "discovery_score": 7.71,
+      "action": "RESEARCH_SHARIA",
+      "missing": [
+        "sharia",
+        "fundamentals",
+        "valuation"
+      ],
+      "red_team_flags": [
+        "price_above_analyst_target_proxy",
+        "sharia_not_verified",
+        "fundamentals_not_verified",
+        "valuation_not_verified"
+      ],
+      "why_now": {
+        "cycle": 5.1,
+        "institutional_proxy": 7.48,
+        "entry": 7.36,
+        "rr_proxy": 4.7
+      }
+    },
+    {
+      "priority": 18,
+      "symbol": "ETEL",
+      "score": 78.46,
+      "discovery_score": 7.48,
+      "action": "DEEP_RESEARCH",
+      "missing": [
+        "valuation"
+      ],
+      "red_team_flags": [],
+      "why_now": {
+        "cycle": 4.8,
+        "institutional_proxy": 7.96,
+        "entry": 6.09,
+        "rr_proxy": 7.72
+      }
+    },
+    {
+      "priority": 19,
+      "symbol": "IEEC",
+      "score": 45.86,
+      "discovery_score": 7.44,
+      "action": "RESEARCH_SHARIA",
+      "missing": [
+        "sharia",
+        "fundamentals",
+        "valuation"
+      ],
+      "red_team_flags": [
+        "negative_free_cash_flow_ttm",
+        "high_pe_proxy",
+        "price_above_analyst_target_proxy",
+        "sharia_not_verified",
+        "fundamentals_not_verified",
+        "valuation_not_verified"
+      ],
+      "why_now": {
+        "cycle": 6.7,
+        "institutional_proxy": 7.27,
+        "entry": 7.5,
+        "rr_proxy": 3.9
+      }
+    },
+    {
+      "priority": 20,
+      "symbol": "GIHD",
+      "score": 59.54,
+      "discovery_score": 7.4,
+      "action": "RESEARCH_SHARIA",
+      "missing": [
+        "sharia",
+        "fundamentals",
+        "valuation"
+      ],
+      "red_team_flags": [
+        "price_above_analyst_target_proxy",
+        "sharia_not_verified",
+        "fundamentals_not_verified",
+        "valuation_not_verified"
+      ],
+      "why_now": {
+        "cycle": 6.7,
+        "institutional_proxy": 8.65,
+        "entry": 6.67,
+        "rr_proxy": 3.1
+      }
+    },
+    {
+      "priority": 21,
+      "symbol": "ELKA",
+      "score": 59.1,
+      "discovery_score": 7.33,
+      "action": "RESEARCH_SHARIA",
+      "missing": [
+        "sharia",
+        "fundamentals",
+        "valuation"
+      ],
+      "red_team_flags": [
+        "price_above_analyst_target_proxy",
+        "sharia_not_verified",
+        "fundamentals_not_verified",
+        "valuation_not_verified"
+      ],
+      "why_now": {
+        "cycle": 6.1,
+        "institutional_proxy": 6.19,
+        "entry": 7.58,
+        "rr_proxy": 4.7
+      }
+    },
+    {
+      "priority": 22,
+      "symbol": "ADRI",
+      "score": 54.17,
+      "discovery_score": 7.33,
+      "action": "RESEARCH_SHARIA",
+      "missing": [
+        "sharia",
+        "fundamentals",
+        "valuation"
+      ],
+      "red_team_flags": [
+        "price_above_analyst_target_proxy",
+        "sharia_not_verified",
+        "fundamentals_not_verified",
+        "valuation_not_verified"
+      ],
+      "why_now": {
+        "cycle": 7.5,
+        "institutional_proxy": 5.96,
+        "entry": 8.13,
+        "rr_proxy": 4.25
+      }
+    },
+    {
+      "priority": 23,
+      "symbol": "ISMQ",
+      "score": 52.78,
+      "discovery_score": 7.25,
+      "action": "RESEARCH_SHARIA",
+      "missing": [
+        "sharia",
+        "fundamentals",
+        "valuation"
+      ],
+      "red_team_flags": [
+        "price_above_analyst_target_proxy",
+        "sharia_not_verified",
+        "fundamentals_not_verified",
+        "valuation_not_verified"
+      ],
+      "why_now": {
+        "cycle": 6.2,
+        "institutional_proxy": 8.19,
+        "entry": 6.68,
+        "rr_proxy": 4.7
+      }
+    },
+    {
+      "priority": 24,
+      "symbol": "ELSH",
+      "score": 60.52,
+      "discovery_score": 7.24,
+      "action": "RESEARCH_SHARIA",
+      "missing": [
+        "sharia",
+        "fundamentals",
+        "valuation"
+      ],
+      "red_team_flags": [
+        "price_above_analyst_target_proxy",
+        "sharia_not_verified",
+        "fundamentals_not_verified",
+        "valuation_not_verified"
+      ],
+      "why_now": {
+        "cycle": 7,
+        "institutional_proxy": 6.09,
+        "entry": 7.9,
+        "rr_proxy": 4.7
+      }
+    },
+    {
+      "priority": 25,
       "symbol": "ORHD",
-      "score": 75.19,
-      "discovery_score": 7.47,
+      "score": 74.69,
+      "discovery_score": 7.22,
       "action": "RESEARCH_SHARIA",
       "missing": [
         "sharia",
@@ -280,16 +583,16 @@
       ],
       "why_now": {
         "cycle": 8.2,
-        "institutional_proxy": 6.78,
-        "entry": 7.54,
+        "institutional_proxy": 6.51,
+        "entry": 7.19,
         "rr_proxy": 8.83
       }
     },
     {
-      "priority": 13,
-      "symbol": "MMAT",
-      "score": 56.82,
-      "discovery_score": 7.45,
+      "priority": 26,
+      "symbol": "MOED",
+      "score": 61.08,
+      "discovery_score": 7.22,
       "action": "RESEARCH_SHARIA",
       "missing": [
         "sharia",
@@ -303,89 +606,66 @@
         "valuation_not_verified"
       ],
       "why_now": {
-        "cycle": 6.9,
-        "institutional_proxy": 6.52,
-        "entry": 8.11,
-        "rr_proxy": 4.7
-      }
-    },
-    {
-      "priority": 14,
-      "symbol": "CCAP",
-      "score": 59.97,
-      "discovery_score": 7.41,
-      "action": "RESEARCH_SHARIA",
-      "missing": [
-        "sharia",
-        "fundamentals",
-        "valuation"
-      ],
-      "red_team_flags": [
-        "price_above_analyst_target_proxy",
-        "sharia_not_verified",
-        "fundamentals_not_verified",
-        "valuation_not_verified"
-      ],
-      "why_now": {
-        "cycle": 5.1,
-        "institutional_proxy": 7.14,
-        "entry": 7.13,
-        "rr_proxy": 4.7
-      }
-    },
-    {
-      "priority": 15,
-      "symbol": "ELKA",
-      "score": 59.16,
-      "discovery_score": 7.37,
-      "action": "RESEARCH_SHARIA",
-      "missing": [
-        "sharia",
-        "fundamentals",
-        "valuation"
-      ],
-      "red_team_flags": [
-        "price_above_analyst_target_proxy",
-        "sharia_not_verified",
-        "fundamentals_not_verified",
-        "valuation_not_verified"
-      ],
-      "why_now": {
-        "cycle": 6.1,
-        "institutional_proxy": 6.26,
-        "entry": 7.58,
-        "rr_proxy": 4.7
-      }
-    },
-    {
-      "priority": 16,
-      "symbol": "GIHD",
-      "score": 59.16,
-      "discovery_score": 7.37,
-      "action": "RESEARCH_SHARIA",
-      "missing": [
-        "sharia",
-        "fundamentals",
-        "valuation"
-      ],
-      "red_team_flags": [
-        "price_above_analyst_target_proxy",
-        "sharia_not_verified",
-        "fundamentals_not_verified",
-        "valuation_not_verified"
-      ],
-      "why_now": {
-        "cycle": 6.4,
-        "institutional_proxy": 7.74,
-        "entry": 6.77,
+        "cycle": 7.9,
+        "institutional_proxy": 8.55,
+        "entry": 6.56,
         "rr_proxy": 3.9
       }
     },
     {
-      "priority": 17,
-      "symbol": "TWSA",
-      "score": 51.45,
-      "discovery_score": 7.36,
+      "priority": 27,
+      "symbol": "ZMID",
+      "score": 59,
+      "discovery_score": 7.22,
+      "action": "RESEARCH_SHARIA",
+      "missing": [
+        "sharia",
+        "fundamentals",
+        "valuation"
+      ],
+      "red_team_flags": [
+        "negative_free_cash_flow_ttm",
+        "price_above_analyst_target_proxy",
+        "sharia_not_verified",
+        "fundamentals_not_verified",
+        "valuation_not_verified"
+      ],
+      "why_now": {
+        "cycle": 6.5,
+        "institutional_proxy": 6.86,
+        "entry": 7.17,
+        "rr_proxy": 4.7
+      }
+    },
+    {
+      "priority": 28,
+      "symbol": "BQDC",
+      "score": 50.02,
+      "discovery_score": 7.21,
+      "action": "RESEARCH_SHARIA",
+      "missing": [
+        "sharia",
+        "fundamentals",
+        "valuation"
+      ],
+      "red_team_flags": [
+        "price_above_analyst_target_proxy",
+        "sharia_not_verified",
+        "fundamentals_not_verified",
+        "valuation_not_verified"
+      ],
+      "why_now": {
+        "cycle": 5.4,
+        "institutional_proxy": 7.62,
+        "entry": 6.98,
+        "rr_proxy": 2.1
+      }
+    },
+    {
+      "priority": 29,
+      "symbol": "ETRS",
+      "score": 51.5,
+      "discovery_score": 7.2,
       "action": "RESEARCH_SHARIA",
       "missing": [
         "sharia",
@@ -400,162 +680,16 @@
       ],
       "why_now": {
         "cycle": 5.5,
-        "institutional_proxy": 7.38,
-        "entry": 6.66,
-        "rr_proxy": 4.7
-      }
-    },
-    {
-      "priority": 18,
-      "symbol": "DAPH",
-      "score": 41.85,
-      "discovery_score": 7.35,
-      "action": "RESEARCH_SHARIA",
-      "missing": [
-        "sharia",
-        "fundamentals",
-        "valuation"
-      ],
-      "red_team_flags": [
-        "earnings_contraction",
-        "price_above_analyst_target_proxy",
-        "sharia_not_verified",
-        "fundamentals_not_verified",
-        "valuation_not_verified"
-      ],
-      "why_now": {
-        "cycle": 7,
-        "institutional_proxy": 7.48,
+        "institutional_proxy": 6.08,
         "entry": 7.23,
-        "rr_proxy": 3.9
+        "rr_proxy": 4.25
       }
     },
     {
-      "priority": 19,
-      "symbol": "ISMA",
-      "score": 55.88,
-      "discovery_score": 7.31,
-      "action": "RESEARCH_SHARIA",
-      "missing": [
-        "sharia",
-        "fundamentals",
-        "valuation"
-      ],
-      "red_team_flags": [
-        "price_above_analyst_target_proxy",
-        "sharia_not_verified",
-        "fundamentals_not_verified",
-        "valuation_not_verified"
-      ],
-      "why_now": {
-        "cycle": 6.5,
-        "institutional_proxy": 7.76,
-        "entry": 7.06,
-        "rr_proxy": 4.7
-      }
-    },
-    {
-      "priority": 20,
-      "symbol": "MOED",
-      "score": 61.3,
-      "discovery_score": 7.27,
-      "action": "RESEARCH_SHARIA",
-      "missing": [
-        "sharia",
-        "fundamentals",
-        "valuation"
-      ],
-      "red_team_flags": [
-        "price_above_analyst_target_proxy",
-        "sharia_not_verified",
-        "fundamentals_not_verified",
-        "valuation_not_verified"
-      ],
-      "why_now": {
-        "cycle": 8,
-        "institutional_proxy": 8.63,
-        "entry": 6.66,
-        "rr_proxy": 3.9
-      }
-    },
-    {
-      "priority": 21,
-      "symbol": "UNIP",
-      "score": 57.85,
-      "discovery_score": 7.26,
-      "action": "RESEARCH_SHARIA",
-      "missing": [
-        "sharia",
-        "fundamentals",
-        "valuation"
-      ],
-      "red_team_flags": [
-        "price_above_analyst_target_proxy",
-        "sharia_not_verified",
-        "fundamentals_not_verified",
-        "valuation_not_verified"
-      ],
-      "why_now": {
-        "cycle": 7.3,
-        "institutional_proxy": 6.37,
-        "entry": 7.85,
-        "rr_proxy": 4.7
-      }
-    },
-    {
-      "priority": 22,
-      "symbol": "FWRY",
-      "score": 78.15,
-      "discovery_score": 7.22,
-      "action": "RESEARCH_SHARIA",
-      "missing": [
-        "sharia"
-      ],
-      "red_team_flags": [
-        "sharia_not_verified",
-        "Sharia_classification_unresolved_microfinance_and_consumer_finance_exposure",
-        "premium_price_to_book_and_growth_execution_risk",
-        "2026-10-28: Customer loan facilities and financing contracts require product-level Sharia classification",
-        "2026-10-28: Treasury bills and interest income require purification and revenue reconciliation"
-      ],
-      "why_now": {
-        "cycle": 6.1,
-        "institutional_proxy": 7.55,
-        "entry": 7.21,
-        "rr_proxy": 8.83
-      }
-    },
-    {
-      "priority": 23,
-      "symbol": "LCSW",
-      "score": 33.86,
-      "discovery_score": 7.18,
-      "action": "RESEARCH_SHARIA",
-      "missing": [
-        "sharia",
-        "fundamentals",
-        "valuation"
-      ],
-      "red_team_flags": [
-        "negative_free_cash_flow_ttm",
-        "earnings_contraction",
-        "high_pe_proxy",
-        "price_above_analyst_target_proxy",
-        "sharia_not_verified",
-        "fundamentals_not_verified"
-      ],
-      "why_now": {
-        "cycle": 7.2,
-        "institutional_proxy": 6.13,
-        "entry": 6.98,
-        "rr_proxy": 2.9
-      }
-    },
-    {
-      "priority": 24,
+      "priority": 30,
       "symbol": "MBSC",
-      "score": 55.13,
-      "discovery_score": 7.11,
+      "score": 55.45,
+      "discovery_score": 7.18,
       "action": "RESEARCH_SHARIA",
       "missing": [
         "sharia",
@@ -571,151 +705,10 @@
         "2026-11-02: Financial investments at FVTPL approximately EGP 2.870bn; holdings include gold fund, listed securities and USD fund, require underlying Sharia screen and purification"
       ],
       "why_now": {
-        "cycle": 4.5,
-        "institutional_proxy": 5.93,
-        "entry": 7.63,
+        "cycle": 4.7,
+        "institutional_proxy": 6.06,
+        "entry": 7.7,
         "rr_proxy": 6.72
-      }
-    },
-    {
-      "priority": 25,
-      "symbol": "CLHO",
-      "score": 49.31,
-      "discovery_score": 7.07,
-      "action": "RESEARCH_SHARIA",
-      "missing": [
-        "sharia",
-        "fundamentals",
-        "valuation"
-      ],
-      "red_team_flags": [
-        "negative_free_cash_flow_ttm",
-        "high_pe_proxy",
-        "sharia_not_verified",
-        "fundamentals_not_verified",
-        "valuation_not_verified",
-        "company_release_vs_reviewed_cash_flow_conflict_24_4m_egp"
-      ],
-      "why_now": {
-        "cycle": 7,
-        "institutional_proxy": 6.72,
-        "entry": 7.55,
-        "rr_proxy": 7.18
-      }
-    },
-    {
-      "priority": 26,
-      "symbol": "MASR",
-      "score": 77.14,
-      "discovery_score": 7.04,
-      "action": "DEEP_RESEARCH",
-      "missing": [
-        "valuation"
-      ],
-      "red_team_flags": [],
-      "why_now": {
-        "cycle": 7,
-        "institutional_proxy": 6.66,
-        "entry": 7.23,
-        "rr_proxy": 8.83
-      }
-    },
-    {
-      "priority": 27,
-      "symbol": "MICH",
-      "score": 60.56,
-      "discovery_score": 7.04,
-      "action": "RESEARCH_SHARIA",
-      "missing": [
-        "sharia",
-        "fundamentals",
-        "valuation"
-      ],
-      "red_team_flags": [
-        "price_above_analyst_target_proxy",
-        "sharia_not_verified",
-        "fundamentals_not_verified",
-        "valuation_not_verified"
-      ],
-      "why_now": {
-        "cycle": 7.3,
-        "institutional_proxy": 5.99,
-        "entry": 7.44,
-        "rr_proxy": 4.25
-      }
-    },
-    {
-      "priority": 28,
-      "symbol": "PRDC",
-      "score": 49.13,
-      "discovery_score": 7.04,
-      "action": "RESEARCH_SHARIA",
-      "missing": [
-        "sharia",
-        "fundamentals",
-        "valuation"
-      ],
-      "red_team_flags": [
-        "earnings_contraction",
-        "price_above_analyst_target_proxy",
-        "sharia_not_verified",
-        "fundamentals_not_verified",
-        "valuation_not_verified"
-      ],
-      "why_now": {
-        "cycle": 7.1,
-        "institutional_proxy": 5.9,
-        "entry": 7.85,
-        "rr_proxy": 4.25
-      }
-    },
-    {
-      "priority": 29,
-      "symbol": "ISMQ",
-      "score": 52.21,
-      "discovery_score": 7.02,
-      "action": "RESEARCH_SHARIA",
-      "missing": [
-        "sharia",
-        "fundamentals",
-        "valuation"
-      ],
-      "red_team_flags": [
-        "price_above_analyst_target_proxy",
-        "sharia_not_verified",
-        "fundamentals_not_verified",
-        "valuation_not_verified"
-      ],
-      "why_now": {
-        "cycle": 6,
-        "institutional_proxy": 7.72,
-        "entry": 6.63,
-        "rr_proxy": 4.7
-      }
-    },
-    {
-      "priority": 30,
-      "symbol": "EGTS",
-      "score": 45.83,
-      "discovery_score": 6.96,
-      "action": "RESEARCH_SHARIA",
-      "missing": [
-        "sharia",
-        "fundamentals",
-        "valuation"
-      ],
-      "red_team_flags": [
-        "earnings_contraction",
-        "price_above_analyst_target_proxy",
-        "sharia_not_verified",
-        "fundamentals_not_verified",
-        "valuation_not_verified"
-      ],
-      "why_now": {
-        "cycle": 6.2,
-        "institutional_proxy": 7.33,
-        "entry": 7,
-        "rr_proxy": 4.7
       }
     }
   ]
