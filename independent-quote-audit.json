@@ -6,7 +6,7 @@
   "authorized_api_quota_approved_this_run": 0,
   "authorized_api_attempted_symbols": [],
   "provider_failures": {},
-  "checked_at_utc": "2026-11-30T08:45:11.243480+00:00",
+  "checked_at_utc": "2026-11-30T11:46:28.056305+00:00",
   "maximum_quote_age_minutes": 75,
   "validity_policy": "Source market observation time + 75 minutes; only during active EGX session; revalidate expiry on every downstream scan.",
   "max_independent_price_difference_pct": 2.5,
@@ -70,6 +70,13 @@
       "verified": false,
       "status": "UNAVAILABLE",
       "reason": "No source price, prior close, or market update time"
+    },
+    "ADIB": {
+      "symbol": "ADIB",
+      "source": "Mubasher Egypt (delayed)",
+      "verified": false,
+      "status": "UNAVAILABLE",
+      "reason": "No source price, prior close, or market update time"
     }
   },
   "selected_symbols": [
@@ -80,11 +87,12 @@
     "JUFO",
     "ETEL",
     "HELI",
-    "AMOC"
+    "AMOC",
+    "ADIB"
   ],
   "reference_verified_symbols": [],
   "postclose_reference_is_not_executable": true,
-  "buy_triggers_before": 2,
+  "buy_triggers_before": 1,
   "buy_triggers_after": 0,
-  "buy_triggers_blocked": 2
+  "buy_triggers_blocked": 1
 }
