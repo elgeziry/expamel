@@ -1,11 +1,11 @@
 {
   "schema": "egx-full-market-opportunity-scout-v1",
-  "generated_at_utc": "2026-12-02T10:39:43.372616+00:00",
+  "generated_at_utc": "2026-12-02T11:23:22.629939+00:00",
   "session": "2026-12-02",
   "reference_source": "decision-intelligence-v6.json",
-  "primary_retrieved_at_utc": "2026-12-02T10:39:36.832Z",
+  "primary_retrieved_at_utc": "2026-12-02T11:23:15.792Z",
   "primary_age_minutes": 0.11,
-  "independent_source_checked_at_utc": "2026-12-02T10:39:42.396408+00:00",
+  "independent_source_checked_at_utc": "2026-12-02T11:23:21.062607+00:00",
   "health": "PASS",
   "all_295_stocks_evaluated": true,
   "universe_unique_and_recovery_matched": true,
@@ -29,8 +29,8 @@
     "new_events": 0,
     "retained_recent_events": 2,
     "states": {
-      "WATCH_QUOTE_PENDING": 2,
-      "NEAR_ENTRY": 2,
+      "WATCH_QUOTE_PENDING": 1,
+      "NEAR_ENTRY": 3,
       "WAIT_PRICE": 1,
       "RESEARCH_REQUIRED": 7,
       "NOT_READY": 276,
@@ -39,53 +39,10 @@
   },
   "shortlist": [
     {
-      "symbol": "MFPC",
-      "name": "Misr Fertilizers Production Company MOPCO",
-      "rank": 1,
-      "score_100": 81.06,
-      "reference_price_egp": 41.52,
-      "entry_zone_egp": [
-        40.9,
-        41.52
-      ],
-      "distance_above_zone_pct": 0,
-      "technical_invalidation_egp": 39.06,
-      "quality_score_10": 8.37,
-      "fundamental_score_10": 9.2,
-      "valuation_score_10": 8.1,
-      "liquidity_score_10": 10.0,
-      "cycle_score_10": 8.3,
-      "entry_quality_10": 6.67,
-      "risk_reward_proxy_10": 6.38,
-      "sharia_pass": true,
-      "financial_and_sharia_verified": true,
-      "independent_quote_verified": false,
-      "independent_quote_valid_until_utc": null,
-      "market_session_closed": false,
-      "independent_postclose_reference_verified": false,
-      "independent_quote_status": "UNAVAILABLE",
-      "independent_quote_price_egp": null,
-      "independent_quote_time_cairo": null,
-      "independent_quote_age_minutes": null,
-      "independent_quote_reason": "HTTP Error 403: Forbidden",
-      "engine_action": "BUY",
-      "recovery_state": "BLOCKED_UNVERIFIED_EVIDENCE",
-      "engine_buy_trigger": false,
-      "falling_knife_risk": false,
-      "state": "WATCH_QUOTE_PENDING",
-      "reason": "price_in_zone_reversal_ok_buy_engine_not_yet_confirmed",
-      "rank_priority": 78,
-      "max_initial_budget_egp": 3000,
-      "order_status": "NOT_PLACED",
-      "auto_execute": false,
-      "requires_live_broker_quote": true,
-      "requires_verified_egx30_foreign_flow_macro": true
-    },
-    {
       "symbol": "ADIB",
       "name": "Abu Dhabi Islamic Bank-Egypt",
-      "rank": 8,
-      "score_100": 76.67,
+      "rank": 6,
+      "score_100": 76.65,
       "reference_price_egp": 48.5,
       "entry_zone_egp": [
         47.18,
@@ -125,23 +82,66 @@
       "requires_verified_egx30_foreign_flow_macro": true
     },
     {
+      "symbol": "MFPC",
+      "name": "Misr Fertilizers Production Company MOPCO",
+      "rank": 1,
+      "score_100": 83.03,
+      "reference_price_egp": 40.7,
+      "entry_zone_egp": [
+        38.26,
+        40.09
+      ],
+      "distance_above_zone_pct": 1.52,
+      "technical_invalidation_egp": 36.54,
+      "quality_score_10": 8.52,
+      "fundamental_score_10": 9.2,
+      "valuation_score_10": 8.1,
+      "liquidity_score_10": 10.0,
+      "cycle_score_10": 8.2,
+      "entry_quality_10": 7.22,
+      "risk_reward_proxy_10": 7.18,
+      "sharia_pass": true,
+      "financial_and_sharia_verified": true,
+      "independent_quote_verified": false,
+      "independent_quote_valid_until_utc": null,
+      "market_session_closed": false,
+      "independent_postclose_reference_verified": false,
+      "independent_quote_status": "UNAVAILABLE",
+      "independent_quote_price_egp": null,
+      "independent_quote_time_cairo": null,
+      "independent_quote_age_minutes": null,
+      "independent_quote_reason": "HTTP Error 403: Forbidden",
+      "engine_action": "WAIT_ENTRY",
+      "recovery_state": "PREPARE_ORDER",
+      "engine_buy_trigger": false,
+      "falling_knife_risk": false,
+      "state": "NEAR_ENTRY",
+      "reason": "within_three_percent_of_zone_watch_for_trigger",
+      "rank_priority": 66,
+      "max_initial_budget_egp": 3000,
+      "order_status": "NOT_PLACED",
+      "auto_execute": false,
+      "requires_live_broker_quote": true,
+      "requires_verified_egx30_foreign_flow_macro": true
+    },
+    {
       "symbol": "ORWE",
       "name": "Oriental Weavers Carpet",
-      "rank": 5,
-      "score_100": 77.46,
-      "reference_price_egp": 24.7,
+      "rank": 4,
+      "score_100": 77.1,
+      "reference_price_egp": 24.59,
       "entry_zone_egp": [
-        24.33,
-        24.7
+        24.22,
+        24.59
       ],
       "distance_above_zone_pct": 0,
-      "technical_invalidation_egp": 23.23,
-      "quality_score_10": 8.05,
+      "technical_invalidation_egp": 23.13,
+      "quality_score_10": 8.02,
       "fundamental_score_10": 8.8,
       "valuation_score_10": 9.0,
       "liquidity_score_10": 7.0,
-      "cycle_score_10": 5.6,
-      "entry_quality_10": 6.09,
+      "cycle_score_10": 5.5,
+      "entry_quality_10": 5.88,
       "risk_reward_proxy_10": 8.83,
       "sharia_pass": true,
       "financial_and_sharia_verified": true,
@@ -170,21 +170,21 @@
     {
       "symbol": "HELI",
       "name": "Heliopolis Housing",
-      "rank": 11,
-      "score_100": 74.0,
-      "reference_price_egp": 6.64,
+      "rank": 12,
+      "score_100": 73.66,
+      "reference_price_egp": 6.63,
       "entry_zone_egp": [
-        6.54,
-        6.64
+        6.53,
+        6.63
       ],
       "distance_above_zone_pct": 0,
-      "technical_invalidation_egp": 6.25,
-      "quality_score_10": 7.94,
+      "technical_invalidation_egp": 6.24,
+      "quality_score_10": 7.92,
       "fundamental_score_10": 8.5,
       "valuation_score_10": 9.0,
       "liquidity_score_10": 8.0,
       "cycle_score_10": 7.2,
-      "entry_quality_10": 5.68,
+      "entry_quality_10": 5.37,
       "risk_reward_proxy_10": 8.83,
       "sharia_pass": true,
       "financial_and_sharia_verified": true,
@@ -214,21 +214,21 @@
       "symbol": "TMGH",
       "name": "Talaat Moustafa Group Holding",
       "rank": 2,
-      "score_100": 78.44,
-      "reference_price_egp": 86.8,
+      "score_100": 77.82,
+      "reference_price_egp": 86.3,
       "entry_zone_egp": [
         84.76,
-        86.8
+        86.3
       ],
       "distance_above_zone_pct": 0,
       "technical_invalidation_egp": 80.95,
-      "quality_score_10": 7.98,
+      "quality_score_10": 7.92,
       "fundamental_score_10": 8.5,
       "valuation_score_10": 8.2,
       "liquidity_score_10": 10.0,
-      "cycle_score_10": 8.0,
-      "entry_quality_10": 6.11,
-      "risk_reward_proxy_10": 8.38,
+      "cycle_score_10": 7.9,
+      "entry_quality_10": 5.57,
+      "risk_reward_proxy_10": 8.83,
       "sharia_pass": true,
       "financial_and_sharia_verified": false,
       "independent_quote_verified": false,
@@ -256,21 +256,21 @@
     {
       "symbol": "ETEL",
       "name": "Telecom Egypt",
-      "rank": 4,
-      "score_100": 77.78,
-      "reference_price_egp": 132.35,
+      "rank": 7,
+      "score_100": 76.18,
+      "reference_price_egp": 131.73,
       "entry_zone_egp": [
-        130.36,
-        132.35
+        128.06,
+        131.73
       ],
       "distance_above_zone_pct": 0,
-      "technical_invalidation_egp": 124.5,
-      "quality_score_10": 7.98,
+      "technical_invalidation_egp": 122.3,
+      "quality_score_10": 7.85,
       "fundamental_score_10": 9.3,
       "valuation_score_10": 7.1,
       "liquidity_score_10": 10.0,
-      "cycle_score_10": 4.6,
-      "entry_quality_10": 7.01,
+      "cycle_score_10": 4.5,
+      "entry_quality_10": 5.91,
       "risk_reward_proxy_10": 7.72,
       "sharia_pass": true,
       "financial_and_sharia_verified": false,
@@ -299,21 +299,21 @@
     {
       "symbol": "FWRY",
       "name": "Fawry For Banking Technology And Electronic Payment",
-      "rank": 6,
-      "score_100": 76.9,
-      "reference_price_egp": 18.25,
+      "rank": 8,
+      "score_100": 75.22,
+      "reference_price_egp": 18.1,
       "entry_zone_egp": [
         17.74,
-        18.25
+        18.1
       ],
       "distance_above_zone_pct": 0,
       "technical_invalidation_egp": 16.94,
-      "quality_score_10": 7.82,
+      "quality_score_10": 7.69,
       "fundamental_score_10": 8.5,
       "valuation_score_10": 7.5,
       "liquidity_score_10": 9.0,
-      "cycle_score_10": 7.7,
-      "entry_quality_10": 6.56,
+      "cycle_score_10": 7.5,
+      "entry_quality_10": 5.36,
       "risk_reward_proxy_10": 8.83,
       "sharia_pass": false,
       "financial_and_sharia_verified": false,
@@ -340,24 +340,24 @@
       "requires_verified_egx30_foreign_flow_macro": true
     },
     {
-      "symbol": "ORAS",
-      "name": "Orascom Construction Plc",
+      "symbol": "MASR",
+      "name": "Madinet Masr for Housing & Development",
       "rank": 9,
-      "score_100": 74.51,
-      "reference_price_egp": 773.9,
+      "score_100": 74.96,
+      "reference_price_egp": 6.75,
       "entry_zone_egp": [
-        757.48,
-        773.9
+        6.65,
+        6.75
       ],
       "distance_above_zone_pct": 0,
-      "technical_invalidation_egp": 723.4,
-      "quality_score_10": 7.61,
-      "fundamental_score_10": 8.6,
-      "valuation_score_10": 7.2,
-      "liquidity_score_10": 10.0,
-      "cycle_score_10": 6.0,
-      "entry_quality_10": 5.39,
-      "risk_reward_proxy_10": 8.28,
+      "technical_invalidation_egp": 6.35,
+      "quality_score_10": 7.67,
+      "fundamental_score_10": 8.0,
+      "valuation_score_10": 8.8,
+      "liquidity_score_10": 7.0,
+      "cycle_score_10": 7.4,
+      "entry_quality_10": 6.4,
+      "risk_reward_proxy_10": 8.83,
       "sharia_pass": true,
       "financial_and_sharia_verified": false,
       "independent_quote_verified": false,
@@ -383,24 +383,24 @@
       "requires_verified_egx30_foreign_flow_macro": true
     },
     {
-      "symbol": "MASR",
-      "name": "Madinet Masr for Housing & Development",
+      "symbol": "ORAS",
+      "name": "Orascom Construction Plc",
       "rank": 10,
-      "score_100": 74.07,
-      "reference_price_egp": 6.72,
+      "score_100": 74.0,
+      "reference_price_egp": 769.99,
       "entry_zone_egp": [
-        6.62,
-        6.72
+        757.47,
+        769.99
       ],
       "distance_above_zone_pct": 0,
-      "technical_invalidation_egp": 6.32,
-      "quality_score_10": 7.59,
-      "fundamental_score_10": 8.0,
-      "valuation_score_10": 8.8,
-      "liquidity_score_10": 7.0,
-      "cycle_score_10": 7.4,
-      "entry_quality_10": 5.83,
-      "risk_reward_proxy_10": 8.83,
+      "technical_invalidation_egp": 723.38,
+      "quality_score_10": 7.56,
+      "fundamental_score_10": 8.6,
+      "valuation_score_10": 7.2,
+      "liquidity_score_10": 10.0,
+      "cycle_score_10": 5.9,
+      "entry_quality_10": 5.1,
+      "risk_reward_proxy_10": 8.28,
       "sharia_pass": true,
       "financial_and_sharia_verified": false,
       "independent_quote_verified": false,
@@ -428,8 +428,8 @@
     {
       "symbol": "ORHD",
       "name": "Orascom Development Egypt (S.A.E)",
-      "rank": 12,
-      "score_100": 73.74,
+      "rank": 11,
+      "score_100": 73.72,
       "reference_price_egp": 11.1,
       "entry_zone_egp": [
         10.76,
@@ -472,20 +472,20 @@
       "symbol": "EGAL",
       "name": "Egypt Aluminum",
       "rank": 13,
-      "score_100": 73.74,
-      "reference_price_egp": 300.9,
+      "score_100": 72.83,
+      "reference_price_egp": 300.0,
       "entry_zone_egp": [
-        296.39,
-        300.9
+        294.51,
+        300.0
       ],
       "distance_above_zone_pct": 0,
-      "technical_invalidation_egp": 283.05,
-      "quality_score_10": 7.68,
+      "technical_invalidation_egp": 281.26,
+      "quality_score_10": 7.6,
       "fundamental_score_10": 9.0,
       "valuation_score_10": 7.8,
       "liquidity_score_10": 8.0,
-      "cycle_score_10": 5.7,
-      "entry_quality_10": 4.74,
+      "cycle_score_10": 5.6,
+      "entry_quality_10": 4.23,
       "risk_reward_proxy_10": 8.28,
       "sharia_pass": true,
       "financial_and_sharia_verified": false,
@@ -501,7 +501,7 @@
       "engine_action": "DEEP_RESEARCH",
       "recovery_state": "BLOCKED_UNVERIFIED_EVIDENCE",
       "engine_buy_trigger": false,
-      "falling_knife_risk": false,
+      "falling_knife_risk": true,
       "state": "RESEARCH_REQUIRED",
       "reason": "financial_valuation_or_sharia_evidence_missing",
       "rank_priority": 20,
@@ -517,21 +517,21 @@
       "symbol": "TMGH",
       "name": "Talaat Moustafa Group Holding",
       "rank": 2,
-      "score_100": 78.44,
-      "reference_price_egp": 86.8,
+      "score_100": 77.82,
+      "reference_price_egp": 86.3,
       "entry_zone_egp": [
         84.76,
-        86.8
+        86.3
       ],
       "distance_above_zone_pct": 0,
       "technical_invalidation_egp": 80.95,
-      "quality_score_10": 7.98,
+      "quality_score_10": 7.92,
       "fundamental_score_10": 8.5,
       "valuation_score_10": 8.2,
       "liquidity_score_10": 10.0,
-      "cycle_score_10": 8.0,
-      "entry_quality_10": 6.11,
-      "risk_reward_proxy_10": 8.38,
+      "cycle_score_10": 7.9,
+      "entry_quality_10": 5.57,
+      "risk_reward_proxy_10": 8.83,
       "sharia_pass": true,
       "financial_and_sharia_verified": false,
       "independent_quote_verified": false,
@@ -559,21 +559,21 @@
     {
       "symbol": "ETEL",
       "name": "Telecom Egypt",
-      "rank": 4,
-      "score_100": 77.78,
-      "reference_price_egp": 132.35,
+      "rank": 7,
+      "score_100": 76.18,
+      "reference_price_egp": 131.73,
       "entry_zone_egp": [
-        130.36,
-        132.35
+        128.06,
+        131.73
       ],
       "distance_above_zone_pct": 0,
-      "technical_invalidation_egp": 124.5,
-      "quality_score_10": 7.98,
+      "technical_invalidation_egp": 122.3,
+      "quality_score_10": 7.85,
       "fundamental_score_10": 9.3,
       "valuation_score_10": 7.1,
       "liquidity_score_10": 10.0,
-      "cycle_score_10": 4.6,
-      "entry_quality_10": 7.01,
+      "cycle_score_10": 4.5,
+      "entry_quality_10": 5.91,
       "risk_reward_proxy_10": 7.72,
       "sharia_pass": true,
       "financial_and_sharia_verified": false,
@@ -602,21 +602,21 @@
     {
       "symbol": "FWRY",
       "name": "Fawry For Banking Technology And Electronic Payment",
-      "rank": 6,
-      "score_100": 76.9,
-      "reference_price_egp": 18.25,
+      "rank": 8,
+      "score_100": 75.22,
+      "reference_price_egp": 18.1,
       "entry_zone_egp": [
         17.74,
-        18.25
+        18.1
       ],
       "distance_above_zone_pct": 0,
       "technical_invalidation_egp": 16.94,
-      "quality_score_10": 7.82,
+      "quality_score_10": 7.69,
       "fundamental_score_10": 8.5,
       "valuation_score_10": 7.5,
       "liquidity_score_10": 9.0,
-      "cycle_score_10": 7.7,
-      "entry_quality_10": 6.56,
+      "cycle_score_10": 7.5,
+      "entry_quality_10": 5.36,
       "risk_reward_proxy_10": 8.83,
       "sharia_pass": false,
       "financial_and_sharia_verified": false,
@@ -643,24 +643,24 @@
       "requires_verified_egx30_foreign_flow_macro": true
     },
     {
-      "symbol": "ORAS",
-      "name": "Orascom Construction Plc",
+      "symbol": "MASR",
+      "name": "Madinet Masr for Housing & Development",
       "rank": 9,
-      "score_100": 74.51,
-      "reference_price_egp": 773.9,
+      "score_100": 74.96,
+      "reference_price_egp": 6.75,
       "entry_zone_egp": [
-        757.48,
-        773.9
+        6.65,
+        6.75
       ],
       "distance_above_zone_pct": 0,
-      "technical_invalidation_egp": 723.4,
-      "quality_score_10": 7.61,
-      "fundamental_score_10": 8.6,
-      "valuation_score_10": 7.2,
-      "liquidity_score_10": 10.0,
-      "cycle_score_10": 6.0,
-      "entry_quality_10": 5.39,
-      "risk_reward_proxy_10": 8.28,
+      "technical_invalidation_egp": 6.35,
+      "quality_score_10": 7.67,
+      "fundamental_score_10": 8.0,
+      "valuation_score_10": 8.8,
+      "liquidity_score_10": 7.0,
+      "cycle_score_10": 7.4,
+      "entry_quality_10": 6.4,
+      "risk_reward_proxy_10": 8.83,
       "sharia_pass": true,
       "financial_and_sharia_verified": false,
       "independent_quote_verified": false,
@@ -686,24 +686,24 @@
       "requires_verified_egx30_foreign_flow_macro": true
     },
     {
-      "symbol": "MASR",
-      "name": "Madinet Masr for Housing & Development",
+      "symbol": "ORAS",
+      "name": "Orascom Construction Plc",
       "rank": 10,
-      "score_100": 74.07,
-      "reference_price_egp": 6.72,
+      "score_100": 74.0,
+      "reference_price_egp": 769.99,
       "entry_zone_egp": [
-        6.62,
-        6.72
+        757.47,
+        769.99
       ],
       "distance_above_zone_pct": 0,
-      "technical_invalidation_egp": 6.32,
-      "quality_score_10": 7.59,
-      "fundamental_score_10": 8.0,
-      "valuation_score_10": 8.8,
-      "liquidity_score_10": 7.0,
-      "cycle_score_10": 7.4,
-      "entry_quality_10": 5.83,
-      "risk_reward_proxy_10": 8.83,
+      "technical_invalidation_egp": 723.38,
+      "quality_score_10": 7.56,
+      "fundamental_score_10": 8.6,
+      "valuation_score_10": 7.2,
+      "liquidity_score_10": 10.0,
+      "cycle_score_10": 5.9,
+      "entry_quality_10": 5.1,
+      "risk_reward_proxy_10": 8.28,
       "sharia_pass": true,
       "financial_and_sharia_verified": false,
       "independent_quote_verified": false,
@@ -731,8 +731,8 @@
     {
       "symbol": "ORHD",
       "name": "Orascom Development Egypt (S.A.E)",
-      "rank": 12,
-      "score_100": 73.74,
+      "rank": 11,
+      "score_100": 73.72,
       "reference_price_egp": 11.1,
       "entry_zone_egp": [
         10.76,
@@ -775,20 +775,20 @@
       "symbol": "EGAL",
       "name": "Egypt Aluminum",
       "rank": 13,
-      "score_100": 73.74,
-      "reference_price_egp": 300.9,
+      "score_100": 72.83,
+      "reference_price_egp": 300.0,
       "entry_zone_egp": [
-        296.39,
-        300.9
+        294.51,
+        300.0
       ],
       "distance_above_zone_pct": 0,
-      "technical_invalidation_egp": 283.05,
-      "quality_score_10": 7.68,
+      "technical_invalidation_egp": 281.26,
+      "quality_score_10": 7.6,
       "fundamental_score_10": 9.0,
       "valuation_score_10": 7.8,
       "liquidity_score_10": 8.0,
-      "cycle_score_10": 5.7,
-      "entry_quality_10": 4.74,
+      "cycle_score_10": 5.6,
+      "entry_quality_10": 4.23,
       "risk_reward_proxy_10": 8.28,
       "sharia_pass": true,
       "financial_and_sharia_verified": false,
@@ -804,7 +804,7 @@
       "engine_action": "DEEP_RESEARCH",
       "recovery_state": "BLOCKED_UNVERIFIED_EVIDENCE",
       "engine_buy_trigger": false,
-      "falling_knife_risk": false,
+      "falling_knife_risk": true,
       "state": "RESEARCH_REQUIRED",
       "reason": "financial_valuation_or_sharia_evidence_missing",
       "rank_priority": 20,
@@ -817,53 +817,10 @@
   ],
   "top_quality_waiting": [
     {
-      "symbol": "MFPC",
-      "name": "Misr Fertilizers Production Company MOPCO",
-      "rank": 1,
-      "score_100": 81.06,
-      "reference_price_egp": 41.52,
-      "entry_zone_egp": [
-        40.9,
-        41.52
-      ],
-      "distance_above_zone_pct": 0,
-      "technical_invalidation_egp": 39.06,
-      "quality_score_10": 8.37,
-      "fundamental_score_10": 9.2,
-      "valuation_score_10": 8.1,
-      "liquidity_score_10": 10.0,
-      "cycle_score_10": 8.3,
-      "entry_quality_10": 6.67,
-      "risk_reward_proxy_10": 6.38,
-      "sharia_pass": true,
-      "financial_and_sharia_verified": true,
-      "independent_quote_verified": false,
-      "independent_quote_valid_until_utc": null,
-      "market_session_closed": false,
-      "independent_postclose_reference_verified": false,
-      "independent_quote_status": "UNAVAILABLE",
-      "independent_quote_price_egp": null,
-      "independent_quote_time_cairo": null,
-      "independent_quote_age_minutes": null,
-      "independent_quote_reason": "HTTP Error 403: Forbidden",
-      "engine_action": "BUY",
-      "recovery_state": "BLOCKED_UNVERIFIED_EVIDENCE",
-      "engine_buy_trigger": false,
-      "falling_knife_risk": false,
-      "state": "WATCH_QUOTE_PENDING",
-      "reason": "price_in_zone_reversal_ok_buy_engine_not_yet_confirmed",
-      "rank_priority": 78,
-      "max_initial_budget_egp": 3000,
-      "order_status": "NOT_PLACED",
-      "auto_execute": false,
-      "requires_live_broker_quote": true,
-      "requires_verified_egx30_foreign_flow_macro": true
-    },
-    {
       "symbol": "ADIB",
       "name": "Abu Dhabi Islamic Bank-Egypt",
-      "rank": 8,
-      "score_100": 76.67,
+      "rank": 6,
+      "score_100": 76.65,
       "reference_price_egp": 48.5,
       "entry_zone_egp": [
         47.18,
@@ -903,23 +860,66 @@
       "requires_verified_egx30_foreign_flow_macro": true
     },
     {
+      "symbol": "MFPC",
+      "name": "Misr Fertilizers Production Company MOPCO",
+      "rank": 1,
+      "score_100": 83.03,
+      "reference_price_egp": 40.7,
+      "entry_zone_egp": [
+        38.26,
+        40.09
+      ],
+      "distance_above_zone_pct": 1.52,
+      "technical_invalidation_egp": 36.54,
+      "quality_score_10": 8.52,
+      "fundamental_score_10": 9.2,
+      "valuation_score_10": 8.1,
+      "liquidity_score_10": 10.0,
+      "cycle_score_10": 8.2,
+      "entry_quality_10": 7.22,
+      "risk_reward_proxy_10": 7.18,
+      "sharia_pass": true,
+      "financial_and_sharia_verified": true,
+      "independent_quote_verified": false,
+      "independent_quote_valid_until_utc": null,
+      "market_session_closed": false,
+      "independent_postclose_reference_verified": false,
+      "independent_quote_status": "UNAVAILABLE",
+      "independent_quote_price_egp": null,
+      "independent_quote_time_cairo": null,
+      "independent_quote_age_minutes": null,
+      "independent_quote_reason": "HTTP Error 403: Forbidden",
+      "engine_action": "WAIT_ENTRY",
+      "recovery_state": "PREPARE_ORDER",
+      "engine_buy_trigger": false,
+      "falling_knife_risk": false,
+      "state": "NEAR_ENTRY",
+      "reason": "within_three_percent_of_zone_watch_for_trigger",
+      "rank_priority": 66,
+      "max_initial_budget_egp": 3000,
+      "order_status": "NOT_PLACED",
+      "auto_execute": false,
+      "requires_live_broker_quote": true,
+      "requires_verified_egx30_foreign_flow_macro": true
+    },
+    {
       "symbol": "ORWE",
       "name": "Oriental Weavers Carpet",
-      "rank": 5,
-      "score_100": 77.46,
-      "reference_price_egp": 24.7,
+      "rank": 4,
+      "score_100": 77.1,
+      "reference_price_egp": 24.59,
       "entry_zone_egp": [
-        24.33,
-        24.7
+        24.22,
+        24.59
       ],
       "distance_above_zone_pct": 0,
-      "technical_invalidation_egp": 23.23,
-      "quality_score_10": 8.05,
+      "technical_invalidation_egp": 23.13,
+      "quality_score_10": 8.02,
       "fundamental_score_10": 8.8,
       "valuation_score_10": 9.0,
       "liquidity_score_10": 7.0,
-      "cycle_score_10": 5.6,
-      "entry_quality_10": 6.09,
+      "cycle_score_10": 5.5,
+      "entry_quality_10": 5.88,
       "risk_reward_proxy_10": 8.83,
       "sharia_pass": true,
       "financial_and_sharia_verified": true,
@@ -948,21 +948,21 @@
     {
       "symbol": "HELI",
       "name": "Heliopolis Housing",
-      "rank": 11,
-      "score_100": 74.0,
-      "reference_price_egp": 6.64,
+      "rank": 12,
+      "score_100": 73.66,
+      "reference_price_egp": 6.63,
       "entry_zone_egp": [
-        6.54,
-        6.64
+        6.53,
+        6.63
       ],
       "distance_above_zone_pct": 0,
-      "technical_invalidation_egp": 6.25,
-      "quality_score_10": 7.94,
+      "technical_invalidation_egp": 6.24,
+      "quality_score_10": 7.92,
       "fundamental_score_10": 8.5,
       "valuation_score_10": 9.0,
       "liquidity_score_10": 8.0,
       "cycle_score_10": 7.2,
-      "entry_quality_10": 5.68,
+      "entry_quality_10": 5.37,
       "risk_reward_proxy_10": 8.83,
       "sharia_pass": true,
       "financial_and_sharia_verified": true,
@@ -991,22 +991,22 @@
     {
       "symbol": "JUFO",
       "name": "Juhayna Food Industries",
-      "rank": 16,
-      "score_100": 67.24,
-      "reference_price_egp": 21.99,
+      "rank": 15,
+      "score_100": 68.17,
+      "reference_price_egp": 21.8,
       "entry_zone_egp": [
-        21.53,
-        21.99
+        21.46,
+        21.8
       ],
       "distance_above_zone_pct": 0,
-      "technical_invalidation_egp": 20.56,
-      "quality_score_10": 7.41,
+      "technical_invalidation_egp": 20.5,
+      "quality_score_10": 7.45,
       "fundamental_score_10": 8.8,
       "valuation_score_10": 8.1,
-      "liquidity_score_10": 7.0,
-      "cycle_score_10": 4.5,
-      "entry_quality_10": 3.11,
-      "risk_reward_proxy_10": 8.28,
+      "liquidity_score_10": 8.0,
+      "cycle_score_10": 4.4,
+      "entry_quality_10": 3.09,
+      "risk_reward_proxy_10": 8.83,
       "sharia_pass": true,
       "financial_and_sharia_verified": true,
       "independent_quote_verified": false,
@@ -1034,41 +1034,41 @@
   ],
   "all_stock_states": [
     {
-      "symbol": "MFPC",
-      "rank": 1,
-      "score": 81.06,
+      "symbol": "ADIB",
+      "rank": 6,
+      "score": 76.65,
       "state": "WATCH_QUOTE_PENDING",
       "sharia_pass": true,
       "research_complete": true
     },
     {
-      "symbol": "ADIB",
-      "rank": 8,
-      "score": 76.67,
-      "state": "WATCH_QUOTE_PENDING",
+      "symbol": "MFPC",
+      "rank": 1,
+      "score": 83.03,
+      "state": "NEAR_ENTRY",
       "sharia_pass": true,
       "research_complete": true
     },
     {
       "symbol": "ORWE",
-      "rank": 5,
-      "score": 77.46,
+      "rank": 4,
+      "score": 77.1,
       "state": "NEAR_ENTRY",
       "sharia_pass": true,
       "research_complete": true
     },
     {
       "symbol": "HELI",
-      "rank": 11,
-      "score": 74.0,
+      "rank": 12,
+      "score": 73.66,
       "state": "NEAR_ENTRY",
       "sharia_pass": true,
       "research_complete": true
     },
     {
       "symbol": "JUFO",
-      "rank": 16,
-      "score": 67.24,
+      "rank": 15,
+      "score": 68.17,
       "state": "WAIT_PRICE",
       "sharia_pass": true,
       "research_complete": true
@@ -1076,47 +1076,47 @@
     {
       "symbol": "TMGH",
       "rank": 2,
-      "score": 78.44,
+      "score": 77.82,
       "state": "RESEARCH_REQUIRED",
       "sharia_pass": true,
       "research_complete": false
     },
     {
       "symbol": "ETEL",
-      "rank": 4,
-      "score": 77.78,
+      "rank": 7,
+      "score": 76.18,
       "state": "RESEARCH_REQUIRED",
       "sharia_pass": true,
       "research_complete": false
     },
     {
       "symbol": "FWRY",
-      "rank": 6,
-      "score": 76.9,
+      "rank": 8,
+      "score": 75.22,
       "state": "RESEARCH_REQUIRED",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "ORAS",
+      "symbol": "MASR",
       "rank": 9,
-      "score": 74.51,
+      "score": 74.96,
       "state": "RESEARCH_REQUIRED",
       "sharia_pass": true,
       "research_complete": false
     },
     {
-      "symbol": "MASR",
+      "symbol": "ORAS",
       "rank": 10,
-      "score": 74.07,
+      "score": 74.0,
       "state": "RESEARCH_REQUIRED",
       "sharia_pass": true,
       "research_complete": false
     },
     {
       "symbol": "ORHD",
-      "rank": 12,
-      "score": 73.74,
+      "rank": 11,
+      "score": 73.72,
       "state": "RESEARCH_REQUIRED",
       "sharia_pass": false,
       "research_complete": false
@@ -1124,7 +1124,7 @@
     {
       "symbol": "EGAL",
       "rank": 13,
-      "score": 73.74,
+      "score": 72.83,
       "state": "RESEARCH_REQUIRED",
       "sharia_pass": true,
       "research_complete": false
@@ -1132,23 +1132,39 @@
     {
       "symbol": "AMOC",
       "rank": 3,
-      "score": 78.36,
+      "score": 77.7,
       "state": "NOT_READY",
       "sharia_pass": true,
       "research_complete": true
     },
     {
       "symbol": "ABUK",
-      "rank": 15,
-      "score": 67.94,
+      "rank": 16,
+      "score": 67.34,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "EGBE",
+      "rank": 17,
+      "score": 66.82,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "EFIH",
-      "rank": 17,
-      "score": 67.13,
+      "rank": 18,
+      "score": 66.72,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "PHDC",
+      "rank": 19,
+      "score": 65.57,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
@@ -1156,47 +1172,31 @@
     {
       "symbol": "MCQE",
       "rank": 20,
-      "score": 65.8,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "PHDC",
-      "rank": 21,
-      "score": 64.59,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "OCDI",
-      "rank": 22,
-      "score": 64.04,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "ARCC",
-      "rank": 23,
-      "score": 63.87,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "EGBE",
-      "rank": 24,
-      "score": 63.57,
+      "score": 65.55,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "CIEB",
+      "rank": 21,
+      "score": 64.87,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "OCDI",
+      "rank": 24,
+      "score": 64.14,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "ARCC",
       "rank": 25,
-      "score": 63.47,
+      "score": 63.52,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
@@ -1204,7 +1204,7 @@
     {
       "symbol": "EMFD",
       "rank": 26,
-      "score": 63.39,
+      "score": 63.38,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
@@ -1212,7 +1212,7 @@
     {
       "symbol": "EGCH",
       "rank": 27,
-      "score": 62.69,
+      "score": 62.28,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
@@ -1220,31 +1220,31 @@
     {
       "symbol": "FAIT",
       "rank": 29,
-      "score": 61.0,
+      "score": 60.96,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "ZMID",
+      "rank": 30,
+      "score": 60.89,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "RMDA",
+      "rank": 31,
+      "score": 60.41,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "ACAMD",
-      "rank": 30,
-      "score": 60.72,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "MICH",
-      "rank": 31,
-      "score": 60.58,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "OBRI",
       "rank": 32,
-      "score": 59.89,
+      "score": 60.17,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
@@ -1252,71 +1252,71 @@
     {
       "symbol": "QNBE",
       "rank": 33,
-      "score": 59.51,
+      "score": 59.91,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "MHOT",
+      "symbol": "OBRI",
       "rank": 34,
-      "score": 59.09,
+      "score": 59.67,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "MOIL",
+      "symbol": "MICH",
       "rank": 35,
-      "score": 58.97,
+      "score": 58.7,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "ZMID",
+      "symbol": "MOED",
       "rank": 36,
-      "score": 58.76,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "CCAP",
-      "rank": 37,
-      "score": 58.65,
+      "score": 58.64,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "CIRA",
-      "rank": 38,
-      "score": 58.57,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "SAUD",
-      "rank": 39,
-      "score": 58.42,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "RMDA",
-      "rank": 40,
-      "score": 58.2,
+      "rank": 37,
+      "score": 58.54,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "FAITA",
+      "rank": 38,
+      "score": 58.02,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "OLFI",
+      "rank": 39,
+      "score": 57.93,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "CCAP",
+      "rank": 40,
+      "score": 57.78,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "SAUD",
       "rank": 41,
-      "score": 58.03,
+      "score": 57.77,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
@@ -1330,351 +1330,351 @@
       "research_complete": false
     },
     {
-      "symbol": "HRHO",
+      "symbol": "MHOT",
       "rank": 43,
-      "score": 57.56,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "VLMRA",
-      "rank": 44,
-      "score": 57.44,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "SMFR",
-      "rank": 45,
-      "score": 57.37,
+      "score": 57.35,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "HDBK",
-      "rank": 46,
-      "score": 57.29,
+      "rank": 44,
+      "score": 57.28,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "OLFI",
-      "rank": 47,
-      "score": 56.96,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "WKOL",
-      "rank": 48,
-      "score": 56.32,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "MOED",
-      "rank": 49,
-      "score": 56.18,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "SCTS",
-      "rank": 50,
-      "score": 56.17,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "SCEM",
-      "rank": 51,
-      "score": 55.99,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "CSAG",
-      "rank": 52,
-      "score": 55.94,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "GIHD",
-      "rank": 53,
-      "score": 55.9,
+      "symbol": "MOIL",
+      "rank": 45,
+      "score": 57.02,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "MPCI",
-      "rank": 54,
-      "score": 55.7,
+      "rank": 46,
+      "score": 56.92,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
-    },
-    {
-      "symbol": "SNFC",
-      "rank": 55,
-      "score": 55.59,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "SVCE",
-      "rank": 56,
-      "score": 55.54,
-      "state": "NOT_READY",
-      "sharia_pass": true,
-      "research_complete": true
     },
     {
       "symbol": "ASPI",
-      "rank": 57,
-      "score": 55.47,
+      "rank": 47,
+      "score": 56.87,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "MBSC",
-      "rank": 58,
-      "score": 55.01,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "EGAS",
-      "rank": 59,
-      "score": 55.0,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "SWDY",
-      "rank": 60,
-      "score": 54.83,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "ICID",
-      "rank": 61,
-      "score": 54.6,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "RACC",
-      "rank": 62,
-      "score": 54.56,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "IRON",
-      "rank": 63,
-      "score": 54.44,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "KABO",
-      "rank": 64,
-      "score": 54.23,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "EBSC",
-      "rank": 65,
-      "score": 54.18,
+      "symbol": "VLMRA",
+      "rank": 48,
+      "score": 56.44,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "ELKA",
-      "rank": 66,
-      "score": 53.95,
+      "rank": 49,
+      "score": 56.36,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "ECAP",
-      "rank": 67,
-      "score": 53.93,
+      "symbol": "HRHO",
+      "rank": 50,
+      "score": 56.31,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "FERC",
-      "rank": 68,
-      "score": 53.91,
+      "symbol": "WKOL",
+      "rank": 51,
+      "score": 56.1,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "UNIT",
-      "rank": 69,
-      "score": 53.86,
+      "symbol": "SCTS",
+      "rank": 52,
+      "score": 55.98,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "SMFR",
+      "rank": 53,
+      "score": 55.98,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "SCEM",
+      "rank": 54,
+      "score": 55.91,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "CSAG",
+      "rank": 55,
+      "score": 55.84,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "RACC",
+      "rank": 56,
+      "score": 55.78,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "ALCN",
-      "rank": 70,
-      "score": 53.63,
+      "rank": 57,
+      "score": 55.34,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "NCCW",
-      "rank": 71,
-      "score": 53.52,
+      "symbol": "SVCE",
+      "rank": 58,
+      "score": 55.12,
+      "state": "NOT_READY",
+      "sharia_pass": true,
+      "research_complete": true
+    },
+    {
+      "symbol": "MBSC",
+      "rank": 59,
+      "score": 54.97,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "SKPC",
-      "rank": 72,
-      "score": 53.49,
+      "symbol": "SNFC",
+      "rank": 60,
+      "score": 54.97,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "EGS30AJ1C016-EGP",
-      "rank": 73,
-      "score": 53.35,
+      "symbol": "GIHD",
+      "rank": 61,
+      "score": 54.91,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "MPRC",
-      "rank": 74,
-      "score": 53.3,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "EXPA",
-      "rank": 75,
-      "score": 53.15,
+      "symbol": "SWDY",
+      "rank": 62,
+      "score": 54.59,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "CCRS",
-      "rank": 76,
-      "score": 52.63,
+      "rank": 63,
+      "score": 54.46,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "ODIN",
-      "rank": 77,
-      "score": 52.58,
+      "symbol": "ECAP",
+      "rank": 64,
+      "score": 54.33,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "EEII",
-      "rank": 78,
-      "score": 52.52,
+      "symbol": "MPRC",
+      "rank": 65,
+      "score": 53.78,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "AREH",
-      "rank": 79,
-      "score": 52.51,
+      "symbol": "EXPA",
+      "rank": 66,
+      "score": 53.73,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "UNIP",
-      "rank": 80,
-      "score": 52.49,
+      "symbol": "NCCW",
+      "rank": 67,
+      "score": 53.4,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "KABO",
+      "rank": 68,
+      "score": 53.33,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "ELSH",
+      "rank": 69,
+      "score": 53.31,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "ICID",
+      "rank": 70,
+      "score": 53.27,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "EGAS",
+      "rank": 71,
+      "score": 53.22,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "BIOC",
+      "rank": 72,
+      "score": 53.01,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "IRON",
+      "rank": 73,
+      "score": 52.99,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "FERC",
+      "rank": 74,
+      "score": 52.92,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "MBEG",
-      "rank": 81,
-      "score": 52.48,
+      "rank": 75,
+      "score": 52.81,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "COPR",
-      "rank": 82,
-      "score": 52.41,
+      "symbol": "ISMA",
+      "rank": 76,
+      "score": 52.77,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "EEII",
+      "rank": 77,
+      "score": 52.49,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "SDTI",
-      "rank": 83,
-      "score": 52.34,
+      "rank": 78,
+      "score": 52.43,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "MFSC",
-      "rank": 84,
-      "score": 52.2,
+      "symbol": "UNIP",
+      "rank": 79,
+      "score": 52.33,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "ICFC",
+      "rank": 80,
+      "score": 52.31,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "COPR",
+      "rank": 81,
+      "score": 52.15,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "UNIT",
+      "rank": 82,
+      "score": 52.05,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "ODIN",
+      "rank": 83,
+      "score": 52.03,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "GTWL",
-      "rank": 85,
-      "score": 52.1,
+      "rank": 84,
+      "score": 52.02,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "MILS",
+      "symbol": "SKPC",
+      "rank": 85,
+      "score": 51.96,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "DEIN",
       "rank": 86,
       "score": 51.93,
       "state": "NOT_READY",
@@ -1682,521 +1682,521 @@
       "research_complete": false
     },
     {
-      "symbol": "DEIN",
+      "symbol": "EBSC",
       "rank": 87,
-      "score": 51.93,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "RREI",
-      "rank": 88,
-      "score": 51.84,
+      "score": 51.7,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "ACAP",
-      "rank": 89,
-      "score": 51.65,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "ELSH",
-      "rank": 90,
-      "score": 51.59,
+      "rank": 88,
+      "score": 51.55,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "AIDC",
+      "rank": 89,
+      "score": 51.35,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "AREH",
+      "rank": 90,
+      "score": 51.35,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "MFSC",
       "rank": 91,
-      "score": 51.34,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "ISMA",
-      "rank": 92,
-      "score": 51.25,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "BIOC",
-      "rank": 93,
-      "score": 51.11,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "ICFC",
-      "rank": 94,
-      "score": 51.08,
+      "score": 50.95,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "GPIM",
-      "rank": 95,
-      "score": 50.91,
+      "rank": 92,
+      "score": 50.84,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "NINH",
-      "rank": 96,
-      "score": 50.62,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "LUTS",
-      "rank": 97,
-      "score": 50.57,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "TALM",
-      "rank": 98,
-      "score": 50.56,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "VLMR",
-      "rank": 99,
-      "score": 50.46,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "EASB",
-      "rank": 100,
-      "score": 50.45,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "EALR",
-      "rank": 101,
-      "score": 50.13,
+      "symbol": "RREI",
+      "rank": 93,
+      "score": 50.76,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "UBEE",
-      "rank": 102,
-      "score": 50.05,
+      "rank": 94,
+      "score": 50.7,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "ARAB",
-      "rank": 103,
-      "score": 50.01,
+      "symbol": "NINH",
+      "rank": 95,
+      "score": 50.6,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "EOSB",
-      "rank": 104,
-      "score": 49.63,
+      "symbol": "AMIA",
+      "rank": 96,
+      "score": 50.5,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "GTHE",
-      "rank": 105,
-      "score": 49.63,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "GGCC",
-      "rank": 106,
-      "score": 49.58,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "AIFI",
-      "rank": 107,
-      "score": 49.57,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "ATQA",
-      "rank": 108,
-      "score": 49.46,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "GMCI",
-      "rank": 109,
-      "score": 49.44,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "MMAT",
-      "rank": 110,
-      "score": 49.41,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "KZPC",
-      "rank": 111,
-      "score": 49.34,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "OFH",
-      "rank": 112,
-      "score": 49.1,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "MTIE",
-      "rank": 113,
-      "score": 49.03,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "ALEX",
-      "rank": 114,
-      "score": 48.82,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "AXPH",
-      "rank": 115,
-      "score": 48.78,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "GGRN",
-      "rank": 116,
-      "score": 48.77,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "CPCI",
-      "rank": 117,
-      "score": 48.77,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "ALUM",
-      "rank": 118,
-      "score": 48.76,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "EHDR",
-      "rank": 119,
-      "score": 48.71,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "GRCA",
-      "rank": 120,
-      "score": 48.71,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "SPIN",
-      "rank": 121,
-      "score": 48.64,
+      "symbol": "EASB",
+      "rank": 97,
+      "score": 50.4,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "ADRI",
-      "rank": 122,
-      "score": 48.47,
+      "rank": 98,
+      "score": 50.37,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "PHAR",
-      "rank": 123,
-      "score": 48.45,
+      "symbol": "EALR",
+      "rank": 99,
+      "score": 50.26,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "AMES",
-      "rank": 124,
-      "score": 48.35,
+      "symbol": "TALM",
+      "rank": 100,
+      "score": 50.2,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "LUTS",
+      "rank": 101,
+      "score": 50.08,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "GGCC",
+      "rank": 102,
+      "score": 50.04,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "MILS",
+      "rank": 103,
+      "score": 49.92,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "AFDI",
-      "rank": 125,
-      "score": 48.32,
+      "rank": 104,
+      "score": 49.74,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "IEEC",
-      "rank": 126,
-      "score": 48.31,
+      "symbol": "CPCI",
+      "rank": 105,
+      "score": 49.62,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "EOSB",
+      "rank": 106,
+      "score": 49.52,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "OFH",
+      "rank": 107,
+      "score": 49.51,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "PHAR",
+      "rank": 108,
+      "score": 49.48,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "SCFM",
-      "rank": 127,
-      "score": 48.18,
+      "rank": 109,
+      "score": 49.47,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "MOIN",
-      "rank": 128,
-      "score": 48.14,
+      "symbol": "GMCI",
+      "rank": 110,
+      "score": 49.34,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "MAAL",
-      "rank": 129,
-      "score": 48.1,
+      "symbol": "AIFI",
+      "rank": 111,
+      "score": 49.22,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "MTIE",
+      "rank": 112,
+      "score": 49.19,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "ISPH",
-      "rank": 130,
-      "score": 48.03,
+      "rank": 113,
+      "score": 49.14,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "IRAX",
-      "rank": 131,
-      "score": 48.02,
+      "symbol": "ARAB",
+      "rank": 114,
+      "score": 49.14,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "ELNA",
-      "rank": 132,
-      "score": 48.01,
+      "symbol": "MMAT",
+      "rank": 115,
+      "score": 49.11,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "KWIN",
-      "rank": 133,
-      "score": 47.64,
+      "symbol": "EHDR",
+      "rank": 116,
+      "score": 49.05,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "OCPH",
-      "rank": 134,
-      "score": 47.53,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "EDFM",
-      "rank": 135,
-      "score": 47.42,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "BQDC",
-      "rank": 136,
-      "score": 47.39,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "PHGC",
-      "rank": 137,
-      "score": 47.33,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "DSCW",
-      "rank": 138,
-      "score": 47.17,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "PRCL",
-      "rank": 139,
-      "score": 47.13,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "KORA",
-      "rank": 140,
-      "score": 47.12,
+      "symbol": "VLMR",
+      "rank": 117,
+      "score": 48.98,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "NARE",
-      "rank": 141,
-      "score": 47.1,
+      "rank": 118,
+      "score": 48.89,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "EGS370O1C013",
-      "rank": 142,
-      "score": 46.94,
+      "symbol": "APPC",
+      "rank": 119,
+      "score": 48.86,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "EGREF",
-      "rank": 143,
-      "score": 46.91,
+      "symbol": "IEEC",
+      "rank": 120,
+      "score": 48.57,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "GGRN",
+      "rank": 121,
+      "score": 48.57,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "PRCL",
+      "rank": 122,
+      "score": 48.49,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "ALEX",
+      "rank": 123,
+      "score": 48.37,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "ISMQ",
-      "rank": 144,
-      "score": 46.89,
+      "rank": 124,
+      "score": 48.23,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "KZPC",
+      "rank": 125,
+      "score": 48.21,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "GRCA",
+      "rank": 126,
+      "score": 48.13,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "ATQA",
+      "rank": 127,
+      "score": 48.09,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "AMES",
+      "rank": 128,
+      "score": 48.04,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "MOIN",
+      "rank": 129,
+      "score": 47.8,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "ELNA",
+      "rank": 130,
+      "score": 47.76,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "KWIN",
+      "rank": 131,
+      "score": 47.68,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "BQDC",
+      "rank": 132,
+      "score": 47.3,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "DSCW",
+      "rank": 133,
+      "score": 47.17,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "PHGC",
+      "rank": 134,
+      "score": 47.17,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "ALUM",
+      "rank": 135,
+      "score": 47.12,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "AXPH",
+      "rank": 136,
+      "score": 47.11,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "GDWA",
+      "rank": 137,
+      "score": 47.1,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "EDFM",
+      "rank": 138,
+      "score": 47.02,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "ELEC",
+      "rank": 139,
+      "score": 46.96,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "EGS370O1C013",
+      "rank": 140,
+      "score": 46.86,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "MAAL",
+      "rank": 141,
+      "score": 46.79,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "MENA",
-      "rank": 145,
-      "score": 46.65,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "PHTV",
-      "rank": 146,
-      "score": 46.33,
+      "rank": 142,
+      "score": 46.77,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "TAQA",
+      "rank": 143,
+      "score": 46.76,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "EGREF",
+      "rank": 144,
+      "score": 46.49,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "ETRS",
+      "rank": 145,
+      "score": 46.3,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "KORA",
+      "rank": 146,
+      "score": 46.26,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "PHTV",
       "rank": 147,
-      "score": 46.21,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "CEFM",
-      "rank": 148,
-      "score": 46.18,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "TANM",
-      "rank": 149,
-      "score": 46.08,
+      "score": 46.13,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "TORA",
-      "rank": 150,
-      "score": 46.01,
+      "rank": 148,
+      "score": 46.11,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "DTPP",
+      "symbol": "OCPH",
+      "rank": 149,
+      "score": 46.06,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "ADPC",
+      "rank": 150,
+      "score": 46.04,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "CRST",
       "rank": 151,
-      "score": 45.98,
+      "score": 45.95,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
@@ -2210,17 +2210,17 @@
       "research_complete": false
     },
     {
-      "symbol": "ELEC",
+      "symbol": "DTPP",
       "rank": 153,
-      "score": 45.81,
+      "score": 45.61,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "CRST",
+      "symbol": "PRDC",
       "rank": 154,
-      "score": 45.66,
+      "score": 45.59,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
@@ -2228,15 +2228,15 @@
     {
       "symbol": "ACTF",
       "rank": 155,
-      "score": 45.52,
+      "score": 45.5,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "ADPC",
+      "symbol": "NAHO",
       "rank": 156,
-      "score": 45.45,
+      "score": 45.42,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
@@ -2250,23 +2250,23 @@
       "research_complete": false
     },
     {
-      "symbol": "AMIA",
+      "symbol": "UEGC",
       "rank": 158,
-      "score": 45.38,
+      "score": 45.37,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "ETRS",
+      "symbol": "SPMD",
       "rank": 159,
-      "score": 45.26,
+      "score": 45.25,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "CFGH",
+      "symbol": "EPPK",
       "rank": 160,
       "score": 45.21,
       "state": "NOT_READY",
@@ -2274,97 +2274,97 @@
       "research_complete": false
     },
     {
-      "symbol": "EPPK",
-      "rank": 161,
-      "score": 45.21,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
       "symbol": "CAED",
+      "rank": 161,
+      "score": 45.16,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "EGS3E071C013-EGP",
       "rank": 162,
-      "score": 45.11,
+      "score": 45.16,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "SUCE",
+      "symbol": "GTHE",
       "rank": 163,
-      "score": 44.89,
+      "score": 45.16,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "RAYA",
+      "symbol": "SPIN",
       "rank": 164,
+      "score": 45.14,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "IRAX",
+      "rank": 165,
       "score": 44.87,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "EGSA",
-      "rank": 165,
-      "score": 44.85,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "UEGC",
-      "rank": 166,
-      "score": 44.81,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "NAHO",
-      "rank": 167,
-      "score": 44.76,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "DGTZ",
-      "rank": 168,
-      "score": 44.73,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
       "symbol": "ZEOT",
-      "rank": 169,
-      "score": 44.71,
+      "rank": 166,
+      "score": 44.72,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "EITP",
-      "rank": 170,
+      "rank": 167,
       "score": 44.66,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "MISR",
-      "rank": 171,
-      "score": 44.43,
+      "symbol": "CFGH",
+      "rank": 168,
+      "score": 44.58,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "RAYA",
+      "rank": 169,
+      "score": 44.49,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "ACGC",
+      "rank": 170,
+      "score": 44.46,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "WCDF",
+      "rank": 171,
+      "score": 44.45,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "MISR",
       "rank": 172,
-      "score": 44.26,
+      "score": 44.43,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
@@ -2372,166 +2372,150 @@
     {
       "symbol": "MOSC",
       "rank": 173,
-      "score": 44.25,
+      "score": 44.33,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "ENGC",
+      "symbol": "CEFM",
       "rank": 174,
-      "score": 44.22,
+      "score": 44.24,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "APPC",
+      "symbol": "TANM",
       "rank": 175,
-      "score": 44.2,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "DCRC",
-      "rank": 176,
-      "score": 44.18,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "GDWA",
-      "rank": 177,
-      "score": 44.03,
+      "score": 44.11,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "MCRO",
-      "rank": 178,
-      "score": 44.02,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "GSSC",
-      "rank": 179,
-      "score": 43.98,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "SPMD",
-      "rank": 180,
-      "score": 43.98,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "PRDC",
-      "rank": 181,
-      "score": 43.77,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "TWSA",
-      "rank": 182,
-      "score": 43.49,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "NBKE",
-      "rank": 183,
-      "score": 43.49,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "NCGC",
-      "rank": 184,
-      "score": 43.37,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "EPCO",
-      "rank": 185,
-      "score": 43.17,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "SNFI",
-      "rank": 186,
-      "score": 43.05,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "ACGC",
-      "rank": 187,
-      "score": 43.01,
+      "rank": 176,
+      "score": 44.09,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "SEIG",
-      "rank": 188,
-      "score": 42.86,
+      "rank": 177,
+      "score": 43.93,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "GSSC",
+      "rank": 178,
+      "score": 43.74,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "DCRC",
+      "rank": 179,
+      "score": 43.51,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "TWSA",
+      "rank": 180,
+      "score": 43.44,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "NBKE",
+      "rank": 181,
+      "score": 43.21,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "SNFI",
+      "rank": 182,
+      "score": 43.02,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "NCGC",
+      "rank": 183,
+      "score": 43.01,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "ENGC",
+      "rank": 184,
+      "score": 42.85,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "PACH",
-      "rank": 189,
-      "score": 42.78,
+      "rank": 185,
+      "score": 42.77,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "DGTZ",
+      "rank": 186,
+      "score": 42.76,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "AMER",
-      "rank": 190,
-      "score": 42.65,
+      "rank": 187,
+      "score": 42.58,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "FIRE",
-      "rank": 191,
-      "score": 42.56,
+      "rank": 188,
+      "score": 42.41,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "EGTS",
+      "rank": 189,
+      "score": 42.3,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "LKGP",
-      "rank": 192,
-      "score": 42.37,
+      "rank": 190,
+      "score": 42.13,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "GPPL",
-      "rank": 193,
+      "rank": 191,
       "score": 42.03,
       "state": "NOT_READY",
       "sharia_pass": false,
@@ -2539,8 +2523,24 @@
     },
     {
       "symbol": "CPME",
+      "rank": 192,
+      "score": 42.0,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "SUCE",
+      "rank": 193,
+      "score": 41.84,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "EPCO",
       "rank": 194,
-      "score": 42.01,
+      "score": 41.81,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
@@ -2548,7 +2548,7 @@
     {
       "symbol": "NEDA",
       "rank": 195,
-      "score": 41.81,
+      "score": 41.77,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
@@ -2556,7 +2556,7 @@
     {
       "symbol": "SIPC",
       "rank": 196,
-      "score": 41.68,
+      "score": 41.5,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
@@ -2564,47 +2564,55 @@
     {
       "symbol": "AALR",
       "rank": 197,
-      "score": 41.65,
+      "score": 41.42,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "AIH",
-      "rank": 199,
-      "score": 41.43,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "SUGR",
-      "rank": 200,
-      "score": 41.27,
+      "symbol": "EGSA",
+      "rank": 198,
+      "score": 41.37,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "RTVC",
-      "rank": 201,
+      "rank": 199,
       "score": 41.27,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "EGS3E071C013-EGP",
-      "rank": 202,
-      "score": 41.25,
+      "symbol": "AIH",
+      "rank": 200,
+      "score": 41.23,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "HBCO",
+      "rank": 201,
+      "score": 41.14,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "UEFM",
+      "rank": 202,
+      "score": 41.1,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "GTEX",
       "rank": 203,
-      "score": 41.17,
+      "score": 41.04,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
@@ -2612,39 +2620,39 @@
     {
       "symbol": "SMPP",
       "rank": 204,
-      "score": 41.15,
+      "score": 40.92,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "UEFM",
+      "symbol": "MITR",
       "rank": 205,
-      "score": 41.13,
+      "score": 40.89,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "GTEX",
+      "symbol": "CID",
       "rank": 206,
-      "score": 41.04,
+      "score": 40.89,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "EGS48271C018-EGP",
+      "symbol": "EFAC",
       "rank": 207,
-      "score": 40.91,
+      "score": 40.89,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "CLHO",
+      "symbol": "EGS65861C014",
       "rank": 208,
-      "score": 40.9,
+      "score": 40.89,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
@@ -2658,7 +2666,7 @@
       "research_complete": false
     },
     {
-      "symbol": "OCAP",
+      "symbol": "NAMI",
       "rank": 210,
       "score": 40.89,
       "state": "NOT_READY",
@@ -2666,7 +2674,7 @@
       "research_complete": false
     },
     {
-      "symbol": "POCO",
+      "symbol": "GROV",
       "rank": 211,
       "score": 40.89,
       "state": "NOT_READY",
@@ -2674,7 +2682,7 @@
       "research_complete": false
     },
     {
-      "symbol": "NAMI",
+      "symbol": "YAYT",
       "rank": 212,
       "score": 40.89,
       "state": "NOT_READY",
@@ -2682,7 +2690,7 @@
       "research_complete": false
     },
     {
-      "symbol": "GEOS",
+      "symbol": "PMSC",
       "rank": 213,
       "score": 40.89,
       "state": "NOT_READY",
@@ -2690,7 +2698,7 @@
       "research_complete": false
     },
     {
-      "symbol": "CID",
+      "symbol": "SIEG",
       "rank": 214,
       "score": 40.89,
       "state": "NOT_READY",
@@ -2698,7 +2706,7 @@
       "research_complete": false
     },
     {
-      "symbol": "YAYT",
+      "symbol": "GEOS",
       "rank": 215,
       "score": 40.89,
       "state": "NOT_READY",
@@ -2706,7 +2714,7 @@
       "research_complete": false
     },
     {
-      "symbol": "NMIN",
+      "symbol": "OCAP",
       "rank": 216,
       "score": 40.89,
       "state": "NOT_READY",
@@ -2714,7 +2722,7 @@
       "research_complete": false
     },
     {
-      "symbol": "MITR",
+      "symbol": "NMIN",
       "rank": 217,
       "score": 40.89,
       "state": "NOT_READY",
@@ -2722,7 +2730,7 @@
       "research_complete": false
     },
     {
-      "symbol": "ELAB",
+      "symbol": "NBCC",
       "rank": 218,
       "score": 40.89,
       "state": "NOT_READY",
@@ -2730,7 +2738,7 @@
       "research_complete": false
     },
     {
-      "symbol": "EGS65101C015",
+      "symbol": "HDST",
       "rank": 219,
       "score": 40.89,
       "state": "NOT_READY",
@@ -2738,7 +2746,7 @@
       "research_complete": false
     },
     {
-      "symbol": "KNGC",
+      "symbol": "EGOTH",
       "rank": 220,
       "score": 40.89,
       "state": "NOT_READY",
@@ -2746,7 +2754,7 @@
       "research_complete": false
     },
     {
-      "symbol": "SIEG",
+      "symbol": "SINA",
       "rank": 221,
       "score": 40.89,
       "state": "NOT_READY",
@@ -2754,7 +2762,7 @@
       "research_complete": false
     },
     {
-      "symbol": "DCCC",
+      "symbol": "MMHC",
       "rank": 222,
       "score": 40.89,
       "state": "NOT_READY",
@@ -2762,7 +2770,7 @@
       "research_complete": false
     },
     {
-      "symbol": "NBCC",
+      "symbol": "ANCC",
       "rank": 223,
       "score": 40.89,
       "state": "NOT_READY",
@@ -2770,7 +2778,7 @@
       "research_complete": false
     },
     {
-      "symbol": "HDST",
+      "symbol": "ACFR",
       "rank": 224,
       "score": 40.89,
       "state": "NOT_READY",
@@ -2778,7 +2786,7 @@
       "research_complete": false
     },
     {
-      "symbol": "ANCC",
+      "symbol": "EGS65621C012",
       "rank": 225,
       "score": 40.89,
       "state": "NOT_READY",
@@ -2786,7 +2794,7 @@
       "research_complete": false
     },
     {
-      "symbol": "SINA",
+      "symbol": "ELAB",
       "rank": 226,
       "score": 40.89,
       "state": "NOT_READY",
@@ -2794,7 +2802,7 @@
       "research_complete": false
     },
     {
-      "symbol": "APPF",
+      "symbol": "ENPI",
       "rank": 227,
       "score": 40.89,
       "state": "NOT_READY",
@@ -2802,7 +2810,7 @@
       "research_complete": false
     },
     {
-      "symbol": "ALXD",
+      "symbol": "NFCI",
       "rank": 228,
       "score": 40.89,
       "state": "NOT_READY",
@@ -2810,7 +2818,7 @@
       "research_complete": false
     },
     {
-      "symbol": "MMHC",
+      "symbol": "EGS72L31C011",
       "rank": 229,
       "score": 40.89,
       "state": "NOT_READY",
@@ -2818,7 +2826,7 @@
       "research_complete": false
     },
     {
-      "symbol": "EGS72L31C011",
+      "symbol": "EGS65101C015",
       "rank": 230,
       "score": 40.89,
       "state": "NOT_READY",
@@ -2826,7 +2834,7 @@
       "research_complete": false
     },
     {
-      "symbol": "ENPI",
+      "symbol": "DCCC",
       "rank": 231,
       "score": 40.89,
       "state": "NOT_READY",
@@ -2834,7 +2842,7 @@
       "research_complete": false
     },
     {
-      "symbol": "ACFR",
+      "symbol": "APPF",
       "rank": 232,
       "score": 40.89,
       "state": "NOT_READY",
@@ -2842,7 +2850,7 @@
       "research_complete": false
     },
     {
-      "symbol": "EEP",
+      "symbol": "KNGC",
       "rank": 233,
       "score": 40.89,
       "state": "NOT_READY",
@@ -2850,7 +2858,7 @@
       "research_complete": false
     },
     {
-      "symbol": "EGOTH",
+      "symbol": "ALXD",
       "rank": 234,
       "score": 40.89,
       "state": "NOT_READY",
@@ -2858,7 +2866,7 @@
       "research_complete": false
     },
     {
-      "symbol": "PMSC",
+      "symbol": "POCO",
       "rank": 235,
       "score": 40.89,
       "state": "NOT_READY",
@@ -2866,7 +2874,7 @@
       "research_complete": false
     },
     {
-      "symbol": "EFAC",
+      "symbol": "EEP",
       "rank": 236,
       "score": 40.89,
       "state": "NOT_READY",
@@ -2874,49 +2882,41 @@
       "research_complete": false
     },
     {
-      "symbol": "EGS65621C012",
+      "symbol": "EGS48271C018-EGP",
       "rank": 237,
-      "score": 40.89,
+      "score": 40.85,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "NFCI",
+      "symbol": "DAPH",
       "rank": 238,
-      "score": 40.89,
+      "score": 40.72,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "GROV",
+      "symbol": "CLHO",
       "rank": 239,
-      "score": 40.89,
+      "score": 40.65,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "EGS65861C014",
-      "rank": 240,
-      "score": 40.89,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "TYCN",
+      "symbol": "AJWA",
       "rank": 241,
-      "score": 40.74,
+      "score": 40.56,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "RUBX",
+      "symbol": "POUL",
       "rank": 242,
-      "score": 40.54,
+      "score": 40.48,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
@@ -2924,7 +2924,7 @@
     {
       "symbol": "UPMS",
       "rank": 243,
-      "score": 40.39,
+      "score": 40.45,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
@@ -2938,7 +2938,7 @@
       "research_complete": false
     },
     {
-      "symbol": "POUL",
+      "symbol": "INFI",
       "rank": 245,
       "score": 40.34,
       "state": "NOT_READY",
@@ -2946,105 +2946,105 @@
       "research_complete": false
     },
     {
-      "symbol": "EGTS",
+      "symbol": "TYCN",
       "rank": 246,
-      "score": 40.21,
+      "score": 40.34,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "EFIC",
+      "symbol": "RUBX",
       "rank": 247,
-      "score": 40.11,
+      "score": 40.0,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "SUGR",
+      "rank": 248,
+      "score": 39.66,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "ASCM",
-      "rank": 248,
-      "score": 39.83,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "AFMC",
       "rank": 249,
-      "score": 39.72,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "BIGP",
-      "rank": 250,
       "score": 39.63,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "EGS659O1C015",
-      "rank": 251,
-      "score": 39.35,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "INFI",
-      "rank": 252,
-      "score": 39.3,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "DAPH",
-      "rank": 253,
-      "score": 39.27,
+      "symbol": "CNFN",
+      "rank": 250,
+      "score": 39.55,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "RAKT",
-      "rank": 254,
-      "score": 39.25,
+      "rank": 251,
+      "score": 39.34,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "EGS659O1C015",
+      "rank": 252,
+      "score": 39.33,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "MEPA",
+      "rank": 253,
+      "score": 39.3,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "IDRE",
+      "rank": 254,
+      "score": 39.24,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "AFMC",
       "rank": 255,
-      "score": 39.21,
+      "score": 39.03,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "EFIC",
+      "rank": 256,
+      "score": 38.87,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "BIGP",
+      "rank": 257,
+      "score": 38.84,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "FTNS",
-      "rank": 256,
-      "score": 39.17,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "BINV",
-      "rank": 257,
-      "score": 39.13,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "AJWA",
       "rank": 258,
-      "score": 38.9,
+      "score": 38.58,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
@@ -3052,103 +3052,103 @@
     {
       "symbol": "CICH",
       "rank": 259,
-      "score": 38.86,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "NHPS",
-      "rank": 260,
-      "score": 38.32,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "CNFN",
-      "rank": 261,
-      "score": 38.31,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "IDRE",
-      "rank": 262,
-      "score": 38.24,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "UTOP",
-      "rank": 263,
-      "score": 36.98,
+      "score": 38.04,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "IFAP",
-      "rank": 264,
-      "score": 36.3,
+      "rank": 260,
+      "score": 37.36,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "SPRK",
-      "rank": 265,
-      "score": 36.2,
+      "symbol": "BINV",
+      "rank": 261,
+      "score": 37.22,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "PRMH",
-      "rank": 266,
-      "score": 35.84,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "SAIB",
-      "rank": 267,
-      "score": 35.36,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "AMII",
-      "rank": 268,
-      "score": 34.88,
+      "symbol": "UTOP",
+      "rank": 262,
+      "score": 36.9,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "VERT",
+      "rank": 263,
+      "score": 36.25,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "SPRK",
+      "rank": 264,
+      "score": 36.2,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "EGS3I0S1C019",
+      "rank": 265,
+      "score": 36.18,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "NHPS",
+      "rank": 266,
+      "score": 35.9,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "EGS30AJ1C016-EGP",
+      "rank": 267,
+      "score": 35.5,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "SAIB",
+      "rank": 268,
+      "score": 35.36,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "VALU",
       "rank": 269,
-      "score": 34.86,
+      "score": 34.82,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "APSW",
+      "rank": 270,
+      "score": 34.44,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "ROTO",
-      "rank": 270,
-      "score": 34.83,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "DOMT",
       "rank": 271,
-      "score": 34.6,
+      "score": 34.43,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
@@ -3156,15 +3156,15 @@
     {
       "symbol": "IBCT",
       "rank": 272,
-      "score": 34.52,
+      "score": 34.43,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "VALU",
+      "symbol": "AMII",
       "rank": 273,
-      "score": 34.5,
+      "score": 34.3,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
@@ -3172,23 +3172,23 @@
     {
       "symbol": "MPCO",
       "rank": 275,
-      "score": 34.07,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "EGS3I0S1C019",
-      "rank": 276,
-      "score": 33.72,
+      "score": 34.06,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "ATLC",
+      "rank": 276,
+      "score": 33.81,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "PRMH",
       "rank": 277,
-      "score": 33.36,
+      "score": 33.55,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
@@ -3196,15 +3196,15 @@
     {
       "symbol": "COSG",
       "rank": 278,
-      "score": 32.69,
+      "score": 33.18,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "APSW",
+      "symbol": "ADCI",
       "rank": 279,
-      "score": 32.18,
+      "score": 32.83,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
@@ -3212,77 +3212,77 @@
     {
       "symbol": "RKAZ",
       "rank": 280,
-      "score": 32.09,
+      "score": 31.98,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "ADCI",
+      "symbol": "DOMT",
       "rank": 281,
-      "score": 32.02,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
-      "symbol": "KRDI",
-      "rank": 282,
-      "score": 31.14,
+      "score": 31.27,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "OIH",
-      "rank": 283,
-      "score": 30.76,
+      "rank": 282,
+      "score": 30.58,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "AMPI",
-      "rank": 284,
-      "score": 30.61,
+      "rank": 283,
+      "score": 30.48,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "NIPH",
-      "rank": 285,
-      "score": 29.49,
+      "symbol": "KRDI",
+      "rank": 284,
+      "score": 30.43,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "ELWA",
-      "rank": 286,
-      "score": 29.14,
+      "rank": 285,
+      "score": 30.4,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "FNAR",
-      "rank": 287,
-      "score": 29.02,
+      "symbol": "NIPH",
+      "rank": 286,
+      "score": 30.2,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "LCSW",
-      "rank": 288,
-      "score": 28.82,
+      "rank": 287,
+      "score": 29.29,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
-      "symbol": "TOUR",
+      "symbol": "FNAR",
+      "rank": 288,
+      "score": 27.74,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
+      "symbol": "BIDI",
       "rank": 289,
       "score": 27.69,
       "state": "NOT_READY",
@@ -3290,7 +3290,7 @@
       "research_complete": false
     },
     {
-      "symbol": "BIDI",
+      "symbol": "TOUR",
       "rank": 290,
       "score": 27.69,
       "state": "NOT_READY",
@@ -3298,32 +3298,24 @@
       "research_complete": false
     },
     {
-      "symbol": "MIPH",
-      "rank": 291,
-      "score": 26.92,
-      "state": "NOT_READY",
-      "sharia_pass": false,
-      "research_complete": false
-    },
-    {
       "symbol": "CERA",
-      "rank": 293,
-      "score": 26.26,
+      "rank": 292,
+      "score": 26.33,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "BTFH",
-      "rank": 294,
-      "score": 25.93,
+      "rank": 293,
+      "score": 26.3,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "MEGM",
-      "rank": 295,
+      "rank": 294,
       "score": 25.32,
       "state": "NOT_READY",
       "sharia_pass": false,
@@ -3331,16 +3323,24 @@
     },
     {
       "symbol": "ICLE",
-      "rank": 296,
+      "rank": 295,
       "score": 23.65,
       "state": "NOT_READY",
       "sharia_pass": false,
       "research_complete": false
     },
     {
+      "symbol": "MIPH",
+      "rank": 297,
+      "score": 22.68,
+      "state": "NOT_READY",
+      "sharia_pass": false,
+      "research_complete": false
+    },
+    {
       "symbol": "EAST",
-      "rank": 7,
-      "score": 76.87,
+      "rank": 5,
+      "score": 76.68,
       "state": "EXCLUDED",
       "sharia_pass": false,
       "research_complete": false
@@ -3348,23 +3348,23 @@
     {
       "symbol": "BONY",
       "rank": 14,
-      "score": 69.4,
+      "score": 69.28,
       "state": "EXCLUDED",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "GBCO",
-      "rank": 18,
-      "score": 66.44,
+      "rank": 22,
+      "score": 64.75,
       "state": "EXCLUDED",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "COMI",
-      "rank": 19,
-      "score": 66.18,
+      "rank": 23,
+      "score": 64.6,
       "state": "EXCLUDED",
       "sharia_pass": false,
       "research_complete": false
@@ -3372,15 +3372,15 @@
     {
       "symbol": "EFID",
       "rank": 28,
-      "score": 61.0,
+      "score": 61.01,
       "state": "EXCLUDED",
       "sharia_pass": true,
       "research_complete": false
     },
     {
       "symbol": "HALN",
-      "rank": 198,
-      "score": 41.5,
+      "rank": 240,
+      "score": 40.61,
       "state": "EXCLUDED",
       "sharia_pass": false,
       "research_complete": false
@@ -3388,22 +3388,22 @@
     {
       "symbol": "CANA",
       "rank": 274,
-      "score": 34.16,
+      "score": 34.11,
       "state": "EXCLUDED",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "INEG",
-      "rank": 292,
-      "score": 26.3,
+      "rank": 291,
+      "score": 27.45,
       "state": "EXCLUDED",
       "sharia_pass": false,
       "research_complete": false
     },
     {
       "symbol": "MLIC",
-      "rank": 297,
+      "rank": 296,
       "score": 22.89,
       "state": "EXCLUDED",
       "sharia_pass": false,
@@ -3412,301 +3412,301 @@
     {
       "symbol": "WATP",
       "rank": 298,
-      "score": 14.34,
+      "score": 14.32,
       "state": "EXCLUDED",
       "sharia_pass": false,
       "research_complete": false
     }
   ],
   "state_by_symbol": {
-    "MFPC": "WATCH_QUOTE_PENDING",
     "ADIB": "WATCH_QUOTE_PENDING",
+    "MFPC": "NEAR_ENTRY",
     "ORWE": "NEAR_ENTRY",
     "HELI": "NEAR_ENTRY",
     "JUFO": "WAIT_PRICE",
     "TMGH": "RESEARCH_REQUIRED",
     "ETEL": "RESEARCH_REQUIRED",
     "FWRY": "RESEARCH_REQUIRED",
-    "ORAS": "RESEARCH_REQUIRED",
     "MASR": "RESEARCH_REQUIRED",
+    "ORAS": "RESEARCH_REQUIRED",
     "ORHD": "RESEARCH_REQUIRED",
     "EGAL": "RESEARCH_REQUIRED",
     "AMOC": "NOT_READY",
     "ABUK": "NOT_READY",
+    "EGBE": "NOT_READY",
     "EFIH": "NOT_READY",
-    "MCQE": "NOT_READY",
     "PHDC": "NOT_READY",
+    "MCQE": "NOT_READY",
+    "CIEB": "NOT_READY",
     "OCDI": "NOT_READY",
     "ARCC": "NOT_READY",
-    "EGBE": "NOT_READY",
-    "CIEB": "NOT_READY",
     "EMFD": "NOT_READY",
     "EGCH": "NOT_READY",
     "FAIT": "NOT_READY",
-    "ACAMD": "NOT_READY",
-    "MICH": "NOT_READY",
-    "OBRI": "NOT_READY",
-    "QNBE": "NOT_READY",
-    "MHOT": "NOT_READY",
-    "MOIL": "NOT_READY",
     "ZMID": "NOT_READY",
-    "CCAP": "NOT_READY",
-    "CIRA": "NOT_READY",
-    "SAUD": "NOT_READY",
     "RMDA": "NOT_READY",
-    "FAITA": "NOT_READY",
-    "GOUR": "NOT_READY",
-    "HRHO": "NOT_READY",
-    "VLMRA": "NOT_READY",
-    "SMFR": "NOT_READY",
-    "HDBK": "NOT_READY",
-    "OLFI": "NOT_READY",
-    "WKOL": "NOT_READY",
+    "ACAMD": "NOT_READY",
+    "QNBE": "NOT_READY",
+    "OBRI": "NOT_READY",
+    "MICH": "NOT_READY",
     "MOED": "NOT_READY",
+    "CIRA": "NOT_READY",
+    "FAITA": "NOT_READY",
+    "OLFI": "NOT_READY",
+    "CCAP": "NOT_READY",
+    "SAUD": "NOT_READY",
+    "GOUR": "NOT_READY",
+    "MHOT": "NOT_READY",
+    "HDBK": "NOT_READY",
+    "MOIL": "NOT_READY",
+    "MPCI": "NOT_READY",
+    "ASPI": "NOT_READY",
+    "VLMRA": "NOT_READY",
+    "ELKA": "NOT_READY",
+    "HRHO": "NOT_READY",
+    "WKOL": "NOT_READY",
     "SCTS": "NOT_READY",
+    "SMFR": "NOT_READY",
     "SCEM": "NOT_READY",
     "CSAG": "NOT_READY",
-    "GIHD": "NOT_READY",
-    "MPCI": "NOT_READY",
-    "SNFC": "NOT_READY",
-    "SVCE": "NOT_READY",
-    "ASPI": "NOT_READY",
-    "MBSC": "NOT_READY",
-    "EGAS": "NOT_READY",
-    "SWDY": "NOT_READY",
-    "ICID": "NOT_READY",
     "RACC": "NOT_READY",
-    "IRON": "NOT_READY",
-    "KABO": "NOT_READY",
-    "EBSC": "NOT_READY",
-    "ELKA": "NOT_READY",
-    "ECAP": "NOT_READY",
-    "FERC": "NOT_READY",
-    "UNIT": "NOT_READY",
     "ALCN": "NOT_READY",
-    "NCCW": "NOT_READY",
-    "SKPC": "NOT_READY",
-    "EGS30AJ1C016-EGP": "NOT_READY",
+    "SVCE": "NOT_READY",
+    "MBSC": "NOT_READY",
+    "SNFC": "NOT_READY",
+    "GIHD": "NOT_READY",
+    "SWDY": "NOT_READY",
+    "CCRS": "NOT_READY",
+    "ECAP": "NOT_READY",
     "MPRC": "NOT_READY",
     "EXPA": "NOT_READY",
-    "CCRS": "NOT_READY",
-    "ODIN": "NOT_READY",
-    "EEII": "NOT_READY",
-    "AREH": "NOT_READY",
-    "UNIP": "NOT_READY",
-    "MBEG": "NOT_READY",
-    "COPR": "NOT_READY",
-    "SDTI": "NOT_READY",
-    "MFSC": "NOT_READY",
-    "GTWL": "NOT_READY",
-    "MILS": "NOT_READY",
-    "DEIN": "NOT_READY",
-    "RREI": "NOT_READY",
-    "ACAP": "NOT_READY",
+    "NCCW": "NOT_READY",
+    "KABO": "NOT_READY",
     "ELSH": "NOT_READY",
-    "AIDC": "NOT_READY",
-    "ISMA": "NOT_READY",
+    "ICID": "NOT_READY",
+    "EGAS": "NOT_READY",
     "BIOC": "NOT_READY",
+    "IRON": "NOT_READY",
+    "FERC": "NOT_READY",
+    "MBEG": "NOT_READY",
+    "ISMA": "NOT_READY",
+    "EEII": "NOT_READY",
+    "SDTI": "NOT_READY",
+    "UNIP": "NOT_READY",
     "ICFC": "NOT_READY",
+    "COPR": "NOT_READY",
+    "UNIT": "NOT_READY",
+    "ODIN": "NOT_READY",
+    "GTWL": "NOT_READY",
+    "SKPC": "NOT_READY",
+    "DEIN": "NOT_READY",
+    "EBSC": "NOT_READY",
+    "ACAP": "NOT_READY",
+    "AIDC": "NOT_READY",
+    "AREH": "NOT_READY",
+    "MFSC": "NOT_READY",
     "GPIM": "NOT_READY",
-    "NINH": "NOT_READY",
-    "LUTS": "NOT_READY",
-    "TALM": "NOT_READY",
-    "VLMR": "NOT_READY",
-    "EASB": "NOT_READY",
-    "EALR": "NOT_READY",
+    "RREI": "NOT_READY",
     "UBEE": "NOT_READY",
-    "ARAB": "NOT_READY",
-    "EOSB": "NOT_READY",
-    "GTHE": "NOT_READY",
-    "GGCC": "NOT_READY",
-    "AIFI": "NOT_READY",
-    "ATQA": "NOT_READY",
-    "GMCI": "NOT_READY",
-    "MMAT": "NOT_READY",
-    "KZPC": "NOT_READY",
-    "OFH": "NOT_READY",
-    "MTIE": "NOT_READY",
-    "ALEX": "NOT_READY",
-    "AXPH": "NOT_READY",
-    "GGRN": "NOT_READY",
-    "CPCI": "NOT_READY",
-    "ALUM": "NOT_READY",
-    "EHDR": "NOT_READY",
-    "GRCA": "NOT_READY",
-    "SPIN": "NOT_READY",
+    "NINH": "NOT_READY",
+    "AMIA": "NOT_READY",
+    "EASB": "NOT_READY",
     "ADRI": "NOT_READY",
-    "PHAR": "NOT_READY",
-    "AMES": "NOT_READY",
+    "EALR": "NOT_READY",
+    "TALM": "NOT_READY",
+    "LUTS": "NOT_READY",
+    "GGCC": "NOT_READY",
+    "MILS": "NOT_READY",
     "AFDI": "NOT_READY",
-    "IEEC": "NOT_READY",
+    "CPCI": "NOT_READY",
+    "EOSB": "NOT_READY",
+    "OFH": "NOT_READY",
+    "PHAR": "NOT_READY",
     "SCFM": "NOT_READY",
-    "MOIN": "NOT_READY",
-    "MAAL": "NOT_READY",
+    "GMCI": "NOT_READY",
+    "AIFI": "NOT_READY",
+    "MTIE": "NOT_READY",
     "ISPH": "NOT_READY",
-    "IRAX": "NOT_READY",
+    "ARAB": "NOT_READY",
+    "MMAT": "NOT_READY",
+    "EHDR": "NOT_READY",
+    "VLMR": "NOT_READY",
+    "NARE": "NOT_READY",
+    "APPC": "NOT_READY",
+    "IEEC": "NOT_READY",
+    "GGRN": "NOT_READY",
+    "PRCL": "NOT_READY",
+    "ALEX": "NOT_READY",
+    "ISMQ": "NOT_READY",
+    "KZPC": "NOT_READY",
+    "GRCA": "NOT_READY",
+    "ATQA": "NOT_READY",
+    "AMES": "NOT_READY",
+    "MOIN": "NOT_READY",
     "ELNA": "NOT_READY",
     "KWIN": "NOT_READY",
-    "OCPH": "NOT_READY",
-    "EDFM": "NOT_READY",
     "BQDC": "NOT_READY",
-    "PHGC": "NOT_READY",
     "DSCW": "NOT_READY",
-    "PRCL": "NOT_READY",
-    "KORA": "NOT_READY",
-    "NARE": "NOT_READY",
-    "EGS370O1C013": "NOT_READY",
-    "EGREF": "NOT_READY",
-    "ISMQ": "NOT_READY",
-    "MENA": "NOT_READY",
-    "PHTV": "NOT_READY",
-    "TAQA": "NOT_READY",
-    "CEFM": "NOT_READY",
-    "TANM": "NOT_READY",
-    "TORA": "NOT_READY",
-    "DTPP": "NOT_READY",
-    "TRTO": "NOT_READY",
+    "PHGC": "NOT_READY",
+    "ALUM": "NOT_READY",
+    "AXPH": "NOT_READY",
+    "GDWA": "NOT_READY",
+    "EDFM": "NOT_READY",
     "ELEC": "NOT_READY",
-    "CRST": "NOT_READY",
-    "ACTF": "NOT_READY",
-    "ADPC": "NOT_READY",
-    "NDRL": "NOT_READY",
-    "AMIA": "NOT_READY",
+    "EGS370O1C013": "NOT_READY",
+    "MAAL": "NOT_READY",
+    "MENA": "NOT_READY",
+    "TAQA": "NOT_READY",
+    "EGREF": "NOT_READY",
     "ETRS": "NOT_READY",
-    "CFGH": "NOT_READY",
+    "KORA": "NOT_READY",
+    "PHTV": "NOT_READY",
+    "TORA": "NOT_READY",
+    "OCPH": "NOT_READY",
+    "ADPC": "NOT_READY",
+    "CRST": "NOT_READY",
+    "TRTO": "NOT_READY",
+    "DTPP": "NOT_READY",
+    "PRDC": "NOT_READY",
+    "ACTF": "NOT_READY",
+    "NAHO": "NOT_READY",
+    "NDRL": "NOT_READY",
+    "UEGC": "NOT_READY",
+    "SPMD": "NOT_READY",
     "EPPK": "NOT_READY",
     "CAED": "NOT_READY",
-    "SUCE": "NOT_READY",
-    "RAYA": "NOT_READY",
-    "EGSA": "NOT_READY",
-    "UEGC": "NOT_READY",
-    "NAHO": "NOT_READY",
-    "DGTZ": "NOT_READY",
+    "EGS3E071C013-EGP": "NOT_READY",
+    "GTHE": "NOT_READY",
+    "SPIN": "NOT_READY",
+    "IRAX": "NOT_READY",
     "ZEOT": "NOT_READY",
     "EITP": "NOT_READY",
-    "MISR": "NOT_READY",
+    "CFGH": "NOT_READY",
+    "RAYA": "NOT_READY",
+    "ACGC": "NOT_READY",
     "WCDF": "NOT_READY",
+    "MISR": "NOT_READY",
     "MOSC": "NOT_READY",
-    "ENGC": "NOT_READY",
-    "APPC": "NOT_READY",
-    "DCRC": "NOT_READY",
-    "GDWA": "NOT_READY",
+    "CEFM": "NOT_READY",
+    "TANM": "NOT_READY",
     "MCRO": "NOT_READY",
+    "SEIG": "NOT_READY",
     "GSSC": "NOT_READY",
-    "SPMD": "NOT_READY",
-    "PRDC": "NOT_READY",
+    "DCRC": "NOT_READY",
     "TWSA": "NOT_READY",
     "NBKE": "NOT_READY",
-    "NCGC": "NOT_READY",
-    "EPCO": "NOT_READY",
     "SNFI": "NOT_READY",
-    "ACGC": "NOT_READY",
-    "SEIG": "NOT_READY",
+    "NCGC": "NOT_READY",
+    "ENGC": "NOT_READY",
     "PACH": "NOT_READY",
+    "DGTZ": "NOT_READY",
     "AMER": "NOT_READY",
     "FIRE": "NOT_READY",
+    "EGTS": "NOT_READY",
     "LKGP": "NOT_READY",
     "GPPL": "NOT_READY",
     "CPME": "NOT_READY",
+    "SUCE": "NOT_READY",
+    "EPCO": "NOT_READY",
     "NEDA": "NOT_READY",
     "SIPC": "NOT_READY",
     "AALR": "NOT_READY",
-    "AIH": "NOT_READY",
-    "SUGR": "NOT_READY",
+    "EGSA": "NOT_READY",
     "RTVC": "NOT_READY",
-    "EGS3E071C013-EGP": "NOT_READY",
+    "AIH": "NOT_READY",
     "HBCO": "NOT_READY",
-    "SMPP": "NOT_READY",
     "UEFM": "NOT_READY",
     "GTEX": "NOT_READY",
-    "EGS48271C018-EGP": "NOT_READY",
-    "CLHO": "NOT_READY",
-    "EGWA": "NOT_READY",
-    "OCAP": "NOT_READY",
-    "POCO": "NOT_READY",
-    "NAMI": "NOT_READY",
-    "GEOS": "NOT_READY",
-    "CID": "NOT_READY",
-    "YAYT": "NOT_READY",
-    "NMIN": "NOT_READY",
+    "SMPP": "NOT_READY",
     "MITR": "NOT_READY",
-    "ELAB": "NOT_READY",
-    "EGS65101C015": "NOT_READY",
-    "KNGC": "NOT_READY",
+    "CID": "NOT_READY",
+    "EFAC": "NOT_READY",
+    "EGS65861C014": "NOT_READY",
+    "EGWA": "NOT_READY",
+    "NAMI": "NOT_READY",
+    "GROV": "NOT_READY",
+    "YAYT": "NOT_READY",
+    "PMSC": "NOT_READY",
     "SIEG": "NOT_READY",
-    "DCCC": "NOT_READY",
+    "GEOS": "NOT_READY",
+    "OCAP": "NOT_READY",
+    "NMIN": "NOT_READY",
     "NBCC": "NOT_READY",
     "HDST": "NOT_READY",
-    "ANCC": "NOT_READY",
-    "SINA": "NOT_READY",
-    "APPF": "NOT_READY",
-    "ALXD": "NOT_READY",
-    "MMHC": "NOT_READY",
-    "EGS72L31C011": "NOT_READY",
-    "ENPI": "NOT_READY",
-    "ACFR": "NOT_READY",
-    "EEP": "NOT_READY",
     "EGOTH": "NOT_READY",
-    "PMSC": "NOT_READY",
-    "EFAC": "NOT_READY",
+    "SINA": "NOT_READY",
+    "MMHC": "NOT_READY",
+    "ANCC": "NOT_READY",
+    "ACFR": "NOT_READY",
     "EGS65621C012": "NOT_READY",
+    "ELAB": "NOT_READY",
+    "ENPI": "NOT_READY",
     "NFCI": "NOT_READY",
-    "GROV": "NOT_READY",
-    "EGS65861C014": "NOT_READY",
-    "TYCN": "NOT_READY",
-    "RUBX": "NOT_READY",
+    "EGS72L31C011": "NOT_READY",
+    "EGS65101C015": "NOT_READY",
+    "DCCC": "NOT_READY",
+    "APPF": "NOT_READY",
+    "KNGC": "NOT_READY",
+    "ALXD": "NOT_READY",
+    "POCO": "NOT_READY",
+    "EEP": "NOT_READY",
+    "EGS48271C018-EGP": "NOT_READY",
+    "DAPH": "NOT_READY",
+    "CLHO": "NOT_READY",
+    "AJWA": "NOT_READY",
+    "POUL": "NOT_READY",
     "UPMS": "NOT_READY",
     "SPHT": "NOT_READY",
-    "POUL": "NOT_READY",
-    "EGTS": "NOT_READY",
-    "EFIC": "NOT_READY",
-    "ASCM": "NOT_READY",
-    "AFMC": "NOT_READY",
-    "BIGP": "NOT_READY",
-    "EGS659O1C015": "NOT_READY",
     "INFI": "NOT_READY",
-    "DAPH": "NOT_READY",
-    "RAKT": "NOT_READY",
-    "MEPA": "NOT_READY",
-    "FTNS": "NOT_READY",
-    "BINV": "NOT_READY",
-    "AJWA": "NOT_READY",
-    "CICH": "NOT_READY",
-    "NHPS": "NOT_READY",
+    "TYCN": "NOT_READY",
+    "RUBX": "NOT_READY",
+    "SUGR": "NOT_READY",
+    "ASCM": "NOT_READY",
     "CNFN": "NOT_READY",
+    "RAKT": "NOT_READY",
+    "EGS659O1C015": "NOT_READY",
+    "MEPA": "NOT_READY",
     "IDRE": "NOT_READY",
-    "UTOP": "NOT_READY",
+    "AFMC": "NOT_READY",
+    "EFIC": "NOT_READY",
+    "BIGP": "NOT_READY",
+    "FTNS": "NOT_READY",
+    "CICH": "NOT_READY",
     "IFAP": "NOT_READY",
-    "SPRK": "NOT_READY",
-    "PRMH": "NOT_READY",
-    "SAIB": "NOT_READY",
-    "AMII": "NOT_READY",
+    "BINV": "NOT_READY",
+    "UTOP": "NOT_READY",
     "VERT": "NOT_READY",
-    "ROTO": "NOT_READY",
-    "DOMT": "NOT_READY",
-    "IBCT": "NOT_READY",
-    "VALU": "NOT_READY",
-    "MPCO": "NOT_READY",
+    "SPRK": "NOT_READY",
     "EGS3I0S1C019": "NOT_READY",
-    "ATLC": "NOT_READY",
-    "COSG": "NOT_READY",
+    "NHPS": "NOT_READY",
+    "EGS30AJ1C016-EGP": "NOT_READY",
+    "SAIB": "NOT_READY",
+    "VALU": "NOT_READY",
     "APSW": "NOT_READY",
-    "RKAZ": "NOT_READY",
+    "ROTO": "NOT_READY",
+    "IBCT": "NOT_READY",
+    "AMII": "NOT_READY",
+    "MPCO": "NOT_READY",
+    "ATLC": "NOT_READY",
+    "PRMH": "NOT_READY",
+    "COSG": "NOT_READY",
     "ADCI": "NOT_READY",
-    "KRDI": "NOT_READY",
+    "RKAZ": "NOT_READY",
+    "DOMT": "NOT_READY",
     "OIH": "NOT_READY",
     "AMPI": "NOT_READY",
-    "NIPH": "NOT_READY",
+    "KRDI": "NOT_READY",
     "ELWA": "NOT_READY",
-    "FNAR": "NOT_READY",
+    "NIPH": "NOT_READY",
     "LCSW": "NOT_READY",
-    "TOUR": "NOT_READY",
+    "FNAR": "NOT_READY",
     "BIDI": "NOT_READY",
-    "MIPH": "NOT_READY",
+    "TOUR": "NOT_READY",
     "CERA": "NOT_READY",
     "BTFH": "NOT_READY",
     "MEGM": "NOT_READY",
     "ICLE": "NOT_READY",
+    "MIPH": "NOT_READY",
     "EAST": "EXCLUDED",
     "BONY": "EXCLUDED",
     "GBCO": "EXCLUDED",
