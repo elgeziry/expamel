@@ -1,7 +1,7 @@
 {
   "engine": "EGX V5 Execution Engine",
   "version": 1,
-  "generated_at": "2026-12-02T08:32:26.904Z",
+  "generated_at": "2026-12-02T09:44:48.450Z",
   "reference_session": "2026-12-02",
   "architecture": [
     "V5_resilient_data",
@@ -19,7 +19,7 @@
     "SEIGA"
   ],
   "history_sessions": 60,
-  "executable_count": 7,
+  "executable_count": 9,
   "execution_queue": [
     {
       "symbol": "MFPC",
@@ -71,8 +71,8 @@
       "missing_deep_analysis": [],
       "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
       "rank": 1,
-      "previous_rank": 2,
-      "rank_change": 1,
+      "previous_rank": 1,
+      "rank_change": 0,
       "execution_plan": {
         "status": "LIMIT_ON_WEAKNESS",
         "reference_close": 38.3,
@@ -96,87 +96,13 @@
       }
     },
     {
-      "symbol": "AMOC",
-      "score": 76.41,
-      "raw_score": 76.41,
-      "penalty": 0,
-      "action": "ACCUMULATE_ON_WEAKNESS",
-      "stage": "confirming",
-      "discovery_score": 8.78,
-      "gates": {
-        "sharia_pass": true,
-        "fundamental_verified": true,
-        "valuation_verified": true,
-        "execution_ready": true
-      },
-      "sharia_status": "compliant",
-      "history_cycle": {
-        "symbol": "AMOC",
-        "current_session_present": true,
-        "freshness": "current_session",
-        "sessions_available": 60,
-        "native_sessions": 54,
-        "external_validated_sessions": 6,
-        "provenance": "hybrid_validated_external_plus_v4",
-        "status": "complete",
-        "confidence_pct": 100,
-        "components": {
-          "weekly_structure": 8.630252100840323,
-          "breakout_strength": 2.251851851851851,
-          "volume_asymmetry": 4.527675834438314,
-          "retest_quality": 7,
-          "higher_low": 6.105042016806722
-        },
-        "score": 5.8
-      },
-      "components": {
-        "fundamentals": 9.1,
-        "valuation": 7.3,
-        "catalyst_transmission": 8.1,
-        "cycle_quality": 5.8,
-        "pre_move_stage": 7,
-        "institutional_proxy": 9.19,
-        "entry_quality": 7.34,
-        "risk_reward": 8.78,
-        "portfolio_fit": 5,
-        "liquidity": 10,
-        "opportunity_cost": 5
-      },
-      "missing_deep_analysis": [],
-      "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
-      "rank": 2,
-      "previous_rank": 11,
-      "rank_change": 9,
-      "execution_plan": {
-        "status": "LIMIT_ON_WEAKNESS",
-        "reference_close": 12.44,
-        "entry_zone": [
-          12.25,
-          12.44
-        ],
-        "invalidation": 11.7,
-        "risk_from_low_pct": 4.71,
-        "day_extension": 0.812,
-        "sizing": {
-          "probe_pct_of_target": 25,
-          "core_add_pct": 35,
-          "reserve_pct": 40
-        },
-        "rules": [
-          "do_not_chase_above_entry_zone",
-          "cancel_if_invalidation_breaks_on_confirmed_close",
-          "position_size_must_respect_portfolio_risk_budget"
-        ]
-      }
-    },
-    {
       "symbol": "ADIB",
-      "score": 76.24,
-      "raw_score": 76.24,
+      "score": 75.92,
+      "raw_score": 75.92,
       "penalty": 0,
       "action": "ACCUMULATE_ON_WEAKNESS",
       "stage": "pre_move_watch",
-      "discovery_score": 7.49,
+      "discovery_score": 7.48,
       "gates": {
         "sharia_pass": true,
         "fundamental_verified": true,
@@ -195,42 +121,42 @@
         "status": "complete",
         "confidence_pct": 100,
         "components": {
-          "weekly_structure": 9.82473328978882,
-          "breakout_strength": 5.952330731913104,
+          "weekly_structure": 9.528630524711517,
+          "breakout_strength": 5.826829782746257,
           "volume_asymmetry": 10,
           "retest_quality": 7,
           "higher_low": 6.049030289823487
         },
-        "score": 8
+        "score": 7.9
       },
       "components": {
         "fundamentals": 8.5,
         "valuation": 8.2,
         "catalyst_transmission": 7.5,
-        "cycle_quality": 8,
+        "cycle_quality": 7.9,
         "pre_move_stage": 9,
-        "institutional_proxy": 5.47,
-        "entry_quality": 8.27,
-        "risk_reward": 7.49,
+        "institutional_proxy": 5.45,
+        "entry_quality": 8.09,
+        "risk_reward": 7.48,
         "portfolio_fit": 5,
         "liquidity": 8,
         "opportunity_cost": 5
       },
       "missing_deep_analysis": [],
       "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
-      "rank": 4,
+      "rank": 2,
       "previous_rank": 4,
-      "rank_change": 0,
+      "rank_change": 2,
       "execution_plan": {
         "status": "LIMIT_ON_WEAKNESS",
-        "reference_close": 48.7,
+        "reference_close": 48.53,
         "entry_zone": [
           47.18,
-          48.62
+          48.53
         ],
         "invalidation": 45.06,
         "risk_from_low_pct": 4.71,
-        "day_extension": 0.889,
+        "day_extension": 0.7,
         "sizing": {
           "probe_pct_of_target": 25,
           "core_add_pct": 35,
@@ -245,12 +171,12 @@
     },
     {
       "symbol": "TMGH",
-      "score": 73.73,
-      "raw_score": 73.73,
+      "score": 75.57,
+      "raw_score": 75.57,
       "penalty": 0,
       "action": "ACCUMULATE_ON_WEAKNESS",
       "stage": "pre_move_watch",
-      "discovery_score": 6.19,
+      "discovery_score": 6.79,
       "gates": {
         "sharia_pass": true,
         "fundamental_verified": true,
@@ -270,8 +196,8 @@
         "confidence_pct": 100,
         "components": {
           "weekly_structure": 10,
-          "breakout_strength": 6.857056329497278,
-          "volume_asymmetry": 8.551297296088697,
+          "breakout_strength": 6.674742580254392,
+          "volume_asymmetry": 8.669800334287453,
           "retest_quality": 7,
           "higher_low": 6.377914424801435
         },
@@ -283,28 +209,28 @@
         "catalyst_transmission": 8.4,
         "cycle_quality": 7.9,
         "pre_move_stage": 9,
-        "institutional_proxy": 4.88,
-        "entry_quality": 6.63,
-        "risk_reward": 6.19,
+        "institutional_proxy": 5.72,
+        "entry_quality": 6.87,
+        "risk_reward": 6.79,
         "portfolio_fit": 5,
-        "liquidity": 9,
+        "liquidity": 10,
         "opportunity_cost": 5
       },
       "missing_deep_analysis": [],
       "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
-      "rank": 5,
-      "previous_rank": 1,
-      "rank_change": -4,
+      "rank": 3,
+      "previous_rank": 5,
+      "rank_change": 2,
       "execution_plan": {
         "status": "LIMIT_ON_WEAKNESS",
-        "reference_close": 86.93,
+        "reference_close": 86.5,
         "entry_zone": [
-          85.3,
-          86.93
+          84.76,
+          86.5
         ],
-        "invalidation": 81.46,
+        "invalidation": 80.95,
         "risk_from_low_pct": 4.71,
-        "day_extension": 0.236,
+        "day_extension": 0.231,
         "sizing": {
           "probe_pct_of_target": 25,
           "core_add_pct": 35,
@@ -318,13 +244,13 @@
       }
     },
     {
-      "symbol": "ETEL",
-      "score": 73.72,
-      "raw_score": 73.72,
+      "symbol": "AMOC",
+      "score": 75.3,
+      "raw_score": 75.3,
       "penalty": 0,
       "action": "ACCUMULATE_ON_WEAKNESS",
-      "stage": "pre_move_watch",
-      "discovery_score": 7.57,
+      "stage": "confirming",
+      "discovery_score": 8.58,
       "gates": {
         "sharia_pass": true,
         "fundamental_verified": true,
@@ -333,7 +259,7 @@
       },
       "sharia_status": "compliant",
       "history_cycle": {
-        "symbol": "ETEL",
+        "symbol": "AMOC",
         "current_session_present": true,
         "freshness": "current_session",
         "sessions_available": 60,
@@ -343,42 +269,42 @@
         "status": "complete",
         "confidence_pct": 100,
         "components": {
-          "weekly_structure": 1.149425287356331,
-          "breakout_strength": 2.63317148687636,
-          "volume_asymmetry": 10,
+          "weekly_structure": 7.689075630252109,
+          "breakout_strength": 1.888888888888892,
+          "volume_asymmetry": 4.918832198918776,
           "retest_quality": 7,
-          "higher_low": 3
+          "higher_low": 6.105042016806722
         },
-        "score": 4.7
+        "score": 5.6
       },
       "components": {
-        "fundamentals": 9.3,
-        "valuation": 7.1,
-        "catalyst_transmission": 8.5,
-        "cycle_quality": 4.7,
-        "pre_move_stage": 9,
-        "institutional_proxy": 5.69,
-        "entry_quality": 7.66,
-        "risk_reward": 7.57,
+        "fundamentals": 9.1,
+        "valuation": 7.3,
+        "catalyst_transmission": 8.1,
+        "cycle_quality": 5.6,
+        "pre_move_stage": 7,
+        "institutional_proxy": 8.98,
+        "entry_quality": 6.82,
+        "risk_reward": 8.58,
         "portfolio_fit": 5,
         "liquidity": 10,
         "opportunity_cost": 5
       },
       "missing_deep_analysis": [],
       "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
-      "rank": 6,
-      "previous_rank": 10,
-      "rank_change": 4,
+      "rank": 4,
+      "previous_rank": 2,
+      "rank_change": -2,
       "execution_plan": {
         "status": "LIMIT_ON_WEAKNESS",
-        "reference_close": 132.5,
+        "reference_close": 12.3,
         "entry_zone": [
-          130.51,
-          132.5
+          11.87,
+          12.23
         ],
-        "invalidation": 124.64,
+        "invalidation": 11.34,
         "risk_from_low_pct": 4.71,
-        "day_extension": 1,
+        "day_extension": 0.521,
         "sizing": {
           "probe_pct_of_target": 25,
           "core_add_pct": 35,
@@ -393,12 +319,12 @@
     },
     {
       "symbol": "HELI",
-      "score": 72.87,
-      "raw_score": 72.87,
+      "score": 72.28,
+      "raw_score": 72.28,
       "penalty": 0,
       "action": "ACCUMULATE_ON_WEAKNESS",
       "stage": "pre_move_watch",
-      "discovery_score": 6.09,
+      "discovery_score": 5.86,
       "gates": {
         "sharia_pass": true,
         "fundamental_verified": true,
@@ -418,41 +344,189 @@
         "confidence_pct": 100,
         "components": {
           "weekly_structure": 10,
-          "breakout_strength": 4.634873323397913,
-          "volume_asymmetry": 6.768314884482324,
+          "breakout_strength": 4.530551415797318,
+          "volume_asymmetry": 6.9036077476288895,
           "retest_quality": 7,
           "higher_low": 6.444264943457185
         },
-        "score": 7.1
+        "score": 7.2
       },
       "components": {
         "fundamentals": 8.5,
         "valuation": 9,
         "catalyst_transmission": 8,
-        "cycle_quality": 7.1,
+        "cycle_quality": 7.2,
         "pre_move_stage": 9,
-        "institutional_proxy": 5.06,
-        "entry_quality": 6.07,
-        "risk_reward": 6.09,
+        "institutional_proxy": 4.75,
+        "entry_quality": 5.87,
+        "risk_reward": 5.86,
         "portfolio_fit": 5,
         "liquidity": 8,
         "opportunity_cost": 5
       },
       "missing_deep_analysis": [],
       "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
-      "rank": 7,
-      "previous_rank": 6,
-      "rank_change": -1,
+      "rank": 6,
+      "previous_rank": 7,
+      "rank_change": 1,
       "execution_plan": {
         "status": "LIMIT_ON_WEAKNESS",
-        "reference_close": 6.64,
+        "reference_close": 6.62,
         "entry_zone": [
-          6.54,
-          6.64
+          6.52,
+          6.62
         ],
-        "invalidation": 6.25,
+        "invalidation": 6.23,
         "risk_from_low_pct": 4.71,
-        "day_extension": 0.167,
+        "day_extension": 0.2,
+        "sizing": {
+          "probe_pct_of_target": 25,
+          "core_add_pct": 35,
+          "reserve_pct": 40
+        },
+        "rules": [
+          "do_not_chase_above_entry_zone",
+          "cancel_if_invalidation_breaks_on_confirmed_close",
+          "position_size_must_respect_portfolio_risk_budget"
+        ]
+      }
+    },
+    {
+      "symbol": "ORWE",
+      "score": 71.4,
+      "raw_score": 71.4,
+      "penalty": 0,
+      "action": "ACCUMULATE_ON_WEAKNESS",
+      "stage": "confirming",
+      "discovery_score": 6.54,
+      "gates": {
+        "sharia_pass": true,
+        "fundamental_verified": true,
+        "valuation_verified": true,
+        "execution_ready": true
+      },
+      "sharia_status": "compliant",
+      "history_cycle": {
+        "symbol": "ORWE",
+        "current_session_present": true,
+        "freshness": "current_session",
+        "sessions_available": 60,
+        "native_sessions": 54,
+        "external_validated_sessions": 6,
+        "provenance": "hybrid_validated_external_plus_v4",
+        "status": "complete",
+        "confidence_pct": 100,
+        "components": {
+          "weekly_structure": 7.333333333333325,
+          "breakout_strength": 3.9019607843137254,
+          "volume_asymmetry": 5.247440610856219,
+          "retest_quality": 7,
+          "higher_low": 3
+        },
+        "score": 5.5
+      },
+      "components": {
+        "fundamentals": 8.8,
+        "valuation": 9,
+        "catalyst_transmission": 7.8,
+        "cycle_quality": 5.5,
+        "pre_move_stage": 7,
+        "institutional_proxy": 6.54,
+        "entry_quality": 6.27,
+        "risk_reward": 6.54,
+        "portfolio_fit": 5,
+        "liquidity": 7,
+        "opportunity_cost": 5
+      },
+      "missing_deep_analysis": [],
+      "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
+      "rank": 7,
+      "previous_rank": 10,
+      "rank_change": 3,
+      "execution_plan": {
+        "status": "LIMIT_ON_WEAKNESS",
+        "reference_close": 24.7,
+        "entry_zone": [
+          24.33,
+          24.7
+        ],
+        "invalidation": 23.23,
+        "risk_from_low_pct": 4.71,
+        "day_extension": 0.662,
+        "sizing": {
+          "probe_pct_of_target": 25,
+          "core_add_pct": 35,
+          "reserve_pct": 40
+        },
+        "rules": [
+          "do_not_chase_above_entry_zone",
+          "cancel_if_invalidation_breaks_on_confirmed_close",
+          "position_size_must_respect_portfolio_risk_budget"
+        ]
+      }
+    },
+    {
+      "symbol": "ETEL",
+      "score": 71.16,
+      "raw_score": 71.16,
+      "penalty": 0,
+      "action": "ACCUMULATE_ON_WEAKNESS",
+      "stage": "pre_move_watch",
+      "discovery_score": 7.02,
+      "gates": {
+        "sharia_pass": true,
+        "fundamental_verified": true,
+        "valuation_verified": true,
+        "execution_ready": true
+      },
+      "sharia_status": "compliant",
+      "history_cycle": {
+        "symbol": "ETEL",
+        "current_session_present": true,
+        "freshness": "current_session",
+        "sessions_available": 60,
+        "native_sessions": 54,
+        "external_validated_sessions": 6,
+        "provenance": "hybrid_validated_external_plus_v4",
+        "status": "complete",
+        "confidence_pct": 100,
+        "components": {
+          "weekly_structure": 0.28735632183908955,
+          "breakout_strength": 2.2637393568362496,
+          "volume_asymmetry": 10,
+          "retest_quality": 7,
+          "higher_low": 3
+        },
+        "score": 4.4
+      },
+      "components": {
+        "fundamentals": 9.3,
+        "valuation": 7.1,
+        "catalyst_transmission": 8.5,
+        "cycle_quality": 4.4,
+        "pre_move_stage": 9,
+        "institutional_proxy": 5.34,
+        "entry_quality": 6.3,
+        "risk_reward": 7.02,
+        "portfolio_fit": 5,
+        "liquidity": 10,
+        "opportunity_cost": 5
+      },
+      "missing_deep_analysis": [],
+      "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
+      "rank": 8,
+      "previous_rank": 6,
+      "rank_change": -2,
+      "execution_plan": {
+        "status": "LIMIT_ON_WEAKNESS",
+        "reference_close": 131,
+        "entry_zone": [
+          128.06,
+          131
+        ],
+        "invalidation": 122.3,
+        "risk_from_low_pct": 4.71,
+        "day_extension": 0.398,
         "sizing": {
           "probe_pct_of_target": 25,
           "core_add_pct": 35,
@@ -467,12 +541,12 @@
     },
     {
       "symbol": "MASR",
-      "score": 70.26,
-      "raw_score": 70.26,
+      "score": 71.15,
+      "raw_score": 71.15,
       "penalty": 0,
       "action": "ACCUMULATE_ON_WEAKNESS",
       "stage": "pre_move_watch",
-      "discovery_score": 5.62,
+      "discovery_score": 5.97,
       "gates": {
         "sharia_pass": true,
         "fundamental_verified": true,
@@ -492,8 +566,8 @@
         "confidence_pct": 100,
         "components": {
           "weekly_structure": 10,
-          "breakout_strength": 5.475830815709967,
-          "volume_asymmetry": 6.380106341916265,
+          "breakout_strength": 5.422960725075533,
+          "volume_asymmetry": 6.586035025149583,
           "retest_quality": 7,
           "higher_low": 6.9819967266775755
         },
@@ -505,28 +579,102 @@
         "catalyst_transmission": 7.8,
         "cycle_quality": 7.3,
         "pre_move_stage": 9,
-        "institutional_proxy": 4.1,
-        "entry_quality": 6.35,
-        "risk_reward": 5.62,
+        "institutional_proxy": 4.69,
+        "entry_quality": 6.1,
+        "risk_reward": 5.97,
         "portfolio_fit": 5,
-        "liquidity": 6,
+        "liquidity": 7,
         "opportunity_cost": 5
       },
       "missing_deep_analysis": [],
       "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
-      "rank": 8,
-      "previous_rank": 7,
+      "rank": 9,
+      "previous_rank": 8,
       "rank_change": -1,
       "execution_plan": {
         "status": "LIMIT_ON_WEAKNESS",
-        "reference_close": 6.71,
+        "reference_close": 6.7,
         "entry_zone": [
           6.59,
-          6.71
+          6.7
         ],
         "invalidation": 6.29,
         "risk_from_low_pct": 4.71,
-        "day_extension": 0.286,
+        "day_extension": 0.091,
+        "sizing": {
+          "probe_pct_of_target": 25,
+          "core_add_pct": 35,
+          "reserve_pct": 40
+        },
+        "rules": [
+          "do_not_chase_above_entry_zone",
+          "cancel_if_invalidation_breaks_on_confirmed_close",
+          "position_size_must_respect_portfolio_risk_budget"
+        ]
+      }
+    },
+    {
+      "symbol": "EFID",
+      "score": 70.29,
+      "raw_score": 77.29,
+      "penalty": 7,
+      "action": "ACCUMULATE_ON_WEAKNESS",
+      "stage": "pre_move_watch",
+      "discovery_score": 6.75,
+      "gates": {
+        "sharia_pass": true,
+        "fundamental_verified": true,
+        "valuation_verified": true,
+        "execution_ready": true
+      },
+      "sharia_status": "compliant",
+      "history_cycle": {
+        "symbol": "EFID",
+        "current_session_present": true,
+        "freshness": "current_session",
+        "sessions_available": 58,
+        "native_sessions": 54,
+        "external_validated_sessions": 4,
+        "provenance": "hybrid_validated_external_plus_v4",
+        "status": "complete",
+        "confidence_pct": 100,
+        "components": {
+          "weekly_structure": 9.2512077294686,
+          "breakout_strength": 6.333333333333337,
+          "volume_asymmetry": 9.098534475120463,
+          "retest_quality": 7,
+          "higher_low": 7.1194029850746245
+        },
+        "score": 7.9
+      },
+      "components": {
+        "fundamentals": 9.2,
+        "valuation": 9.1,
+        "catalyst_transmission": 8.3,
+        "cycle_quality": 7.9,
+        "pre_move_stage": 9,
+        "institutional_proxy": 5.09,
+        "entry_quality": 7.37,
+        "risk_reward": 6.75,
+        "portfolio_fit": 5,
+        "liquidity": 8,
+        "opportunity_cost": 5
+      },
+      "missing_deep_analysis": [],
+      "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
+      "rank": 10,
+      "previous_rank": 9,
+      "rank_change": -1,
+      "execution_plan": {
+        "status": "LIMIT_ON_WEAKNESS",
+        "reference_close": 21.8,
+        "entry_zone": [
+          21.34,
+          21.8
+        ],
+        "invalidation": 18.84,
+        "risk_from_low_pct": 13.27,
+        "day_extension": 0.378,
         "sizing": {
           "probe_pct_of_target": 25,
           "core_add_pct": 35,
@@ -591,8 +739,8 @@
       "missing_deep_analysis": [],
       "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
       "rank": 1,
-      "previous_rank": 2,
-      "rank_change": 1,
+      "previous_rank": 1,
+      "rank_change": 0,
       "execution_plan": {
         "status": "LIMIT_ON_WEAKNESS",
         "reference_close": 38.3,
@@ -616,163 +764,13 @@
       }
     },
     {
-      "symbol": "AMOC",
-      "score": 76.41,
-      "raw_score": 76.41,
-      "penalty": 0,
-      "action": "ACCUMULATE_ON_WEAKNESS",
-      "stage": "confirming",
-      "discovery_score": 8.78,
-      "gates": {
-        "sharia_pass": true,
-        "fundamental_verified": true,
-        "valuation_verified": true,
-        "execution_ready": true
-      },
-      "sharia_status": "compliant",
-      "history_cycle": {
-        "symbol": "AMOC",
-        "current_session_present": true,
-        "freshness": "current_session",
-        "sessions_available": 60,
-        "native_sessions": 54,
-        "external_validated_sessions": 6,
-        "provenance": "hybrid_validated_external_plus_v4",
-        "status": "complete",
-        "confidence_pct": 100,
-        "components": {
-          "weekly_structure": 8.630252100840323,
-          "breakout_strength": 2.251851851851851,
-          "volume_asymmetry": 4.527675834438314,
-          "retest_quality": 7,
-          "higher_low": 6.105042016806722
-        },
-        "score": 5.8
-      },
-      "components": {
-        "fundamentals": 9.1,
-        "valuation": 7.3,
-        "catalyst_transmission": 8.1,
-        "cycle_quality": 5.8,
-        "pre_move_stage": 7,
-        "institutional_proxy": 9.19,
-        "entry_quality": 7.34,
-        "risk_reward": 8.78,
-        "portfolio_fit": 5,
-        "liquidity": 10,
-        "opportunity_cost": 5
-      },
-      "missing_deep_analysis": [],
-      "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
-      "rank": 2,
-      "previous_rank": 11,
-      "rank_change": 9,
-      "execution_plan": {
-        "status": "LIMIT_ON_WEAKNESS",
-        "reference_close": 12.44,
-        "entry_zone": [
-          12.25,
-          12.44
-        ],
-        "invalidation": 11.7,
-        "risk_from_low_pct": 4.71,
-        "day_extension": 0.812,
-        "sizing": {
-          "probe_pct_of_target": 25,
-          "core_add_pct": 35,
-          "reserve_pct": 40
-        },
-        "rules": [
-          "do_not_chase_above_entry_zone",
-          "cancel_if_invalidation_breaks_on_confirmed_close",
-          "position_size_must_respect_portfolio_risk_budget"
-        ]
-      }
-    },
-    {
-      "symbol": "FWRY",
-      "score": 76.3,
-      "raw_score": 76.3,
-      "penalty": 0,
-      "action": "PRE_MOVE_WATCH",
-      "stage": "confirming",
-      "discovery_score": 8.32,
-      "gates": {
-        "sharia_pass": false,
-        "fundamental_verified": true,
-        "valuation_verified": true,
-        "execution_ready": false
-      },
-      "sharia_status": "pending_verification",
-      "history_cycle": {
-        "symbol": "FWRY",
-        "current_session_present": true,
-        "freshness": "current_session",
-        "sessions_available": 60,
-        "native_sessions": 54,
-        "external_validated_sessions": 6,
-        "provenance": "hybrid_validated_external_plus_v4",
-        "status": "complete",
-        "confidence_pct": 100,
-        "components": {
-          "weekly_structure": 9.869565217391312,
-          "breakout_strength": 6.725917431192663,
-          "volume_asymmetry": 8.026300702055217,
-          "retest_quality": 7,
-          "higher_low": 6.323910482921081
-        },
-        "score": 7.8
-      },
-      "components": {
-        "fundamentals": 8.5,
-        "valuation": 7.5,
-        "catalyst_transmission": 8.1,
-        "cycle_quality": 7.8,
-        "pre_move_stage": 7,
-        "institutional_proxy": 8,
-        "entry_quality": 7.21,
-        "risk_reward": 8.32,
-        "portfolio_fit": 5,
-        "liquidity": 10,
-        "opportunity_cost": 5
-      },
-      "missing_deep_analysis": [
-        "sharia_verification"
-      ],
-      "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
-      "rank": 3,
-      "previous_rank": 3,
-      "rank_change": 0,
-      "execution_plan": {
-        "status": "WATCH",
-        "reference_close": 18.3,
-        "entry_zone": [
-          17.91,
-          18.3
-        ],
-        "invalidation": 17.1,
-        "risk_from_low_pct": 4.71,
-        "day_extension": 0.353,
-        "sizing": {
-          "probe_pct_of_target": 0,
-          "core_add_pct": 0,
-          "reserve_pct": 100
-        },
-        "rules": [
-          "do_not_chase_above_entry_zone",
-          "cancel_if_invalidation_breaks_on_confirmed_close",
-          "position_size_must_respect_portfolio_risk_budget"
-        ]
-      }
-    },
-    {
       "symbol": "ADIB",
-      "score": 76.24,
-      "raw_score": 76.24,
+      "score": 75.92,
+      "raw_score": 75.92,
       "penalty": 0,
       "action": "ACCUMULATE_ON_WEAKNESS",
       "stage": "pre_move_watch",
-      "discovery_score": 7.49,
+      "discovery_score": 7.48,
       "gates": {
         "sharia_pass": true,
         "fundamental_verified": true,
@@ -791,42 +789,42 @@
         "status": "complete",
         "confidence_pct": 100,
         "components": {
-          "weekly_structure": 9.82473328978882,
-          "breakout_strength": 5.952330731913104,
+          "weekly_structure": 9.528630524711517,
+          "breakout_strength": 5.826829782746257,
           "volume_asymmetry": 10,
           "retest_quality": 7,
           "higher_low": 6.049030289823487
         },
-        "score": 8
+        "score": 7.9
       },
       "components": {
         "fundamentals": 8.5,
         "valuation": 8.2,
         "catalyst_transmission": 7.5,
-        "cycle_quality": 8,
+        "cycle_quality": 7.9,
         "pre_move_stage": 9,
-        "institutional_proxy": 5.47,
-        "entry_quality": 8.27,
-        "risk_reward": 7.49,
+        "institutional_proxy": 5.45,
+        "entry_quality": 8.09,
+        "risk_reward": 7.48,
         "portfolio_fit": 5,
         "liquidity": 8,
         "opportunity_cost": 5
       },
       "missing_deep_analysis": [],
       "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
-      "rank": 4,
+      "rank": 2,
       "previous_rank": 4,
-      "rank_change": 0,
+      "rank_change": 2,
       "execution_plan": {
         "status": "LIMIT_ON_WEAKNESS",
-        "reference_close": 48.7,
+        "reference_close": 48.53,
         "entry_zone": [
           47.18,
-          48.62
+          48.53
         ],
         "invalidation": 45.06,
         "risk_from_low_pct": 4.71,
-        "day_extension": 0.889,
+        "day_extension": 0.7,
         "sizing": {
           "probe_pct_of_target": 25,
           "core_add_pct": 35,
@@ -841,12 +839,12 @@
     },
     {
       "symbol": "TMGH",
-      "score": 73.73,
-      "raw_score": 73.73,
+      "score": 75.57,
+      "raw_score": 75.57,
       "penalty": 0,
       "action": "ACCUMULATE_ON_WEAKNESS",
       "stage": "pre_move_watch",
-      "discovery_score": 6.19,
+      "discovery_score": 6.79,
       "gates": {
         "sharia_pass": true,
         "fundamental_verified": true,
@@ -866,8 +864,8 @@
         "confidence_pct": 100,
         "components": {
           "weekly_structure": 10,
-          "breakout_strength": 6.857056329497278,
-          "volume_asymmetry": 8.551297296088697,
+          "breakout_strength": 6.674742580254392,
+          "volume_asymmetry": 8.669800334287453,
           "retest_quality": 7,
           "higher_low": 6.377914424801435
         },
@@ -879,28 +877,28 @@
         "catalyst_transmission": 8.4,
         "cycle_quality": 7.9,
         "pre_move_stage": 9,
-        "institutional_proxy": 4.88,
-        "entry_quality": 6.63,
-        "risk_reward": 6.19,
+        "institutional_proxy": 5.72,
+        "entry_quality": 6.87,
+        "risk_reward": 6.79,
         "portfolio_fit": 5,
-        "liquidity": 9,
+        "liquidity": 10,
         "opportunity_cost": 5
       },
       "missing_deep_analysis": [],
       "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
-      "rank": 5,
-      "previous_rank": 1,
-      "rank_change": -4,
+      "rank": 3,
+      "previous_rank": 5,
+      "rank_change": 2,
       "execution_plan": {
         "status": "LIMIT_ON_WEAKNESS",
-        "reference_close": 86.93,
+        "reference_close": 86.5,
         "entry_zone": [
-          85.3,
-          86.93
+          84.76,
+          86.5
         ],
-        "invalidation": 81.46,
+        "invalidation": 80.95,
         "risk_from_low_pct": 4.71,
-        "day_extension": 0.236,
+        "day_extension": 0.231,
         "sizing": {
           "probe_pct_of_target": 25,
           "core_add_pct": 35,
@@ -914,13 +912,13 @@
       }
     },
     {
-      "symbol": "ETEL",
-      "score": 73.72,
-      "raw_score": 73.72,
+      "symbol": "AMOC",
+      "score": 75.3,
+      "raw_score": 75.3,
       "penalty": 0,
       "action": "ACCUMULATE_ON_WEAKNESS",
-      "stage": "pre_move_watch",
-      "discovery_score": 7.57,
+      "stage": "confirming",
+      "discovery_score": 8.58,
       "gates": {
         "sharia_pass": true,
         "fundamental_verified": true,
@@ -929,7 +927,7 @@
       },
       "sharia_status": "compliant",
       "history_cycle": {
-        "symbol": "ETEL",
+        "symbol": "AMOC",
         "current_session_present": true,
         "freshness": "current_session",
         "sessions_available": 60,
@@ -939,46 +937,122 @@
         "status": "complete",
         "confidence_pct": 100,
         "components": {
-          "weekly_structure": 1.149425287356331,
-          "breakout_strength": 2.63317148687636,
-          "volume_asymmetry": 10,
+          "weekly_structure": 7.689075630252109,
+          "breakout_strength": 1.888888888888892,
+          "volume_asymmetry": 4.918832198918776,
           "retest_quality": 7,
-          "higher_low": 3
+          "higher_low": 6.105042016806722
         },
-        "score": 4.7
+        "score": 5.6
       },
       "components": {
-        "fundamentals": 9.3,
-        "valuation": 7.1,
-        "catalyst_transmission": 8.5,
-        "cycle_quality": 4.7,
-        "pre_move_stage": 9,
-        "institutional_proxy": 5.69,
-        "entry_quality": 7.66,
-        "risk_reward": 7.57,
+        "fundamentals": 9.1,
+        "valuation": 7.3,
+        "catalyst_transmission": 8.1,
+        "cycle_quality": 5.6,
+        "pre_move_stage": 7,
+        "institutional_proxy": 8.98,
+        "entry_quality": 6.82,
+        "risk_reward": 8.58,
         "portfolio_fit": 5,
         "liquidity": 10,
         "opportunity_cost": 5
       },
       "missing_deep_analysis": [],
       "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
-      "rank": 6,
-      "previous_rank": 10,
-      "rank_change": 4,
+      "rank": 4,
+      "previous_rank": 2,
+      "rank_change": -2,
       "execution_plan": {
         "status": "LIMIT_ON_WEAKNESS",
-        "reference_close": 132.5,
+        "reference_close": 12.3,
         "entry_zone": [
-          130.51,
-          132.5
+          11.87,
+          12.23
         ],
-        "invalidation": 124.64,
+        "invalidation": 11.34,
         "risk_from_low_pct": 4.71,
-        "day_extension": 1,
+        "day_extension": 0.521,
         "sizing": {
           "probe_pct_of_target": 25,
           "core_add_pct": 35,
           "reserve_pct": 40
+        },
+        "rules": [
+          "do_not_chase_above_entry_zone",
+          "cancel_if_invalidation_breaks_on_confirmed_close",
+          "position_size_must_respect_portfolio_risk_budget"
+        ]
+      }
+    },
+    {
+      "symbol": "FWRY",
+      "score": 74.92,
+      "raw_score": 74.92,
+      "penalty": 0,
+      "action": "PRE_MOVE_WATCH",
+      "stage": "pre_move_watch",
+      "discovery_score": 7.08,
+      "gates": {
+        "sharia_pass": false,
+        "fundamental_verified": true,
+        "valuation_verified": true,
+        "execution_ready": false
+      },
+      "sharia_status": "pending_verification",
+      "history_cycle": {
+        "symbol": "FWRY",
+        "current_session_present": true,
+        "freshness": "current_session",
+        "sessions_available": 60,
+        "native_sessions": 54,
+        "external_validated_sessions": 6,
+        "provenance": "hybrid_validated_external_plus_v4",
+        "status": "complete",
+        "confidence_pct": 100,
+        "components": {
+          "weekly_structure": 9.127536231884061,
+          "breakout_strength": 6.404816513761464,
+          "volume_asymmetry": 8.14028779151574,
+          "retest_quality": 7,
+          "higher_low": 6.323910482921081
+        },
+        "score": 7.5
+      },
+      "components": {
+        "fundamentals": 8.5,
+        "valuation": 7.5,
+        "catalyst_transmission": 8.1,
+        "cycle_quality": 7.5,
+        "pre_move_stage": 9,
+        "institutional_proxy": 6.47,
+        "entry_quality": 7.09,
+        "risk_reward": 7.08,
+        "portfolio_fit": 5,
+        "liquidity": 10,
+        "opportunity_cost": 5
+      },
+      "missing_deep_analysis": [
+        "sharia_verification"
+      ],
+      "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
+      "rank": 5,
+      "previous_rank": 3,
+      "rank_change": -2,
+      "execution_plan": {
+        "status": "WATCH",
+        "reference_close": 18.14,
+        "entry_zone": [
+          17.74,
+          18.14
+        ],
+        "invalidation": 16.94,
+        "risk_from_low_pct": 4.71,
+        "day_extension": 0.255,
+        "sizing": {
+          "probe_pct_of_target": 0,
+          "core_add_pct": 0,
+          "reserve_pct": 100
         },
         "rules": [
           "do_not_chase_above_entry_zone",
@@ -989,12 +1063,12 @@
     },
     {
       "symbol": "HELI",
-      "score": 72.87,
-      "raw_score": 72.87,
+      "score": 72.28,
+      "raw_score": 72.28,
       "penalty": 0,
       "action": "ACCUMULATE_ON_WEAKNESS",
       "stage": "pre_move_watch",
-      "discovery_score": 6.09,
+      "discovery_score": 5.86,
       "gates": {
         "sharia_pass": true,
         "fundamental_verified": true,
@@ -1014,41 +1088,189 @@
         "confidence_pct": 100,
         "components": {
           "weekly_structure": 10,
-          "breakout_strength": 4.634873323397913,
-          "volume_asymmetry": 6.768314884482324,
+          "breakout_strength": 4.530551415797318,
+          "volume_asymmetry": 6.9036077476288895,
           "retest_quality": 7,
           "higher_low": 6.444264943457185
         },
-        "score": 7.1
+        "score": 7.2
       },
       "components": {
         "fundamentals": 8.5,
         "valuation": 9,
         "catalyst_transmission": 8,
-        "cycle_quality": 7.1,
+        "cycle_quality": 7.2,
         "pre_move_stage": 9,
-        "institutional_proxy": 5.06,
-        "entry_quality": 6.07,
-        "risk_reward": 6.09,
+        "institutional_proxy": 4.75,
+        "entry_quality": 5.87,
+        "risk_reward": 5.86,
         "portfolio_fit": 5,
         "liquidity": 8,
         "opportunity_cost": 5
       },
       "missing_deep_analysis": [],
       "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
-      "rank": 7,
-      "previous_rank": 6,
-      "rank_change": -1,
+      "rank": 6,
+      "previous_rank": 7,
+      "rank_change": 1,
       "execution_plan": {
         "status": "LIMIT_ON_WEAKNESS",
-        "reference_close": 6.64,
+        "reference_close": 6.62,
         "entry_zone": [
-          6.54,
-          6.64
+          6.52,
+          6.62
         ],
-        "invalidation": 6.25,
+        "invalidation": 6.23,
         "risk_from_low_pct": 4.71,
-        "day_extension": 0.167,
+        "day_extension": 0.2,
+        "sizing": {
+          "probe_pct_of_target": 25,
+          "core_add_pct": 35,
+          "reserve_pct": 40
+        },
+        "rules": [
+          "do_not_chase_above_entry_zone",
+          "cancel_if_invalidation_breaks_on_confirmed_close",
+          "position_size_must_respect_portfolio_risk_budget"
+        ]
+      }
+    },
+    {
+      "symbol": "ORWE",
+      "score": 71.4,
+      "raw_score": 71.4,
+      "penalty": 0,
+      "action": "ACCUMULATE_ON_WEAKNESS",
+      "stage": "confirming",
+      "discovery_score": 6.54,
+      "gates": {
+        "sharia_pass": true,
+        "fundamental_verified": true,
+        "valuation_verified": true,
+        "execution_ready": true
+      },
+      "sharia_status": "compliant",
+      "history_cycle": {
+        "symbol": "ORWE",
+        "current_session_present": true,
+        "freshness": "current_session",
+        "sessions_available": 60,
+        "native_sessions": 54,
+        "external_validated_sessions": 6,
+        "provenance": "hybrid_validated_external_plus_v4",
+        "status": "complete",
+        "confidence_pct": 100,
+        "components": {
+          "weekly_structure": 7.333333333333325,
+          "breakout_strength": 3.9019607843137254,
+          "volume_asymmetry": 5.247440610856219,
+          "retest_quality": 7,
+          "higher_low": 3
+        },
+        "score": 5.5
+      },
+      "components": {
+        "fundamentals": 8.8,
+        "valuation": 9,
+        "catalyst_transmission": 7.8,
+        "cycle_quality": 5.5,
+        "pre_move_stage": 7,
+        "institutional_proxy": 6.54,
+        "entry_quality": 6.27,
+        "risk_reward": 6.54,
+        "portfolio_fit": 5,
+        "liquidity": 7,
+        "opportunity_cost": 5
+      },
+      "missing_deep_analysis": [],
+      "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
+      "rank": 7,
+      "previous_rank": 10,
+      "rank_change": 3,
+      "execution_plan": {
+        "status": "LIMIT_ON_WEAKNESS",
+        "reference_close": 24.7,
+        "entry_zone": [
+          24.33,
+          24.7
+        ],
+        "invalidation": 23.23,
+        "risk_from_low_pct": 4.71,
+        "day_extension": 0.662,
+        "sizing": {
+          "probe_pct_of_target": 25,
+          "core_add_pct": 35,
+          "reserve_pct": 40
+        },
+        "rules": [
+          "do_not_chase_above_entry_zone",
+          "cancel_if_invalidation_breaks_on_confirmed_close",
+          "position_size_must_respect_portfolio_risk_budget"
+        ]
+      }
+    },
+    {
+      "symbol": "ETEL",
+      "score": 71.16,
+      "raw_score": 71.16,
+      "penalty": 0,
+      "action": "ACCUMULATE_ON_WEAKNESS",
+      "stage": "pre_move_watch",
+      "discovery_score": 7.02,
+      "gates": {
+        "sharia_pass": true,
+        "fundamental_verified": true,
+        "valuation_verified": true,
+        "execution_ready": true
+      },
+      "sharia_status": "compliant",
+      "history_cycle": {
+        "symbol": "ETEL",
+        "current_session_present": true,
+        "freshness": "current_session",
+        "sessions_available": 60,
+        "native_sessions": 54,
+        "external_validated_sessions": 6,
+        "provenance": "hybrid_validated_external_plus_v4",
+        "status": "complete",
+        "confidence_pct": 100,
+        "components": {
+          "weekly_structure": 0.28735632183908955,
+          "breakout_strength": 2.2637393568362496,
+          "volume_asymmetry": 10,
+          "retest_quality": 7,
+          "higher_low": 3
+        },
+        "score": 4.4
+      },
+      "components": {
+        "fundamentals": 9.3,
+        "valuation": 7.1,
+        "catalyst_transmission": 8.5,
+        "cycle_quality": 4.4,
+        "pre_move_stage": 9,
+        "institutional_proxy": 5.34,
+        "entry_quality": 6.3,
+        "risk_reward": 7.02,
+        "portfolio_fit": 5,
+        "liquidity": 10,
+        "opportunity_cost": 5
+      },
+      "missing_deep_analysis": [],
+      "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
+      "rank": 8,
+      "previous_rank": 6,
+      "rank_change": -2,
+      "execution_plan": {
+        "status": "LIMIT_ON_WEAKNESS",
+        "reference_close": 131,
+        "entry_zone": [
+          128.06,
+          131
+        ],
+        "invalidation": 122.3,
+        "risk_from_low_pct": 4.71,
+        "day_extension": 0.398,
         "sizing": {
           "probe_pct_of_target": 25,
           "core_add_pct": 35,
@@ -1063,12 +1285,12 @@
     },
     {
       "symbol": "MASR",
-      "score": 70.26,
-      "raw_score": 70.26,
+      "score": 71.15,
+      "raw_score": 71.15,
       "penalty": 0,
       "action": "ACCUMULATE_ON_WEAKNESS",
       "stage": "pre_move_watch",
-      "discovery_score": 5.62,
+      "discovery_score": 5.97,
       "gates": {
         "sharia_pass": true,
         "fundamental_verified": true,
@@ -1088,8 +1310,8 @@
         "confidence_pct": 100,
         "components": {
           "weekly_structure": 10,
-          "breakout_strength": 5.475830815709967,
-          "volume_asymmetry": 6.380106341916265,
+          "breakout_strength": 5.422960725075533,
+          "volume_asymmetry": 6.586035025149583,
           "retest_quality": 7,
           "higher_low": 6.9819967266775755
         },
@@ -1101,28 +1323,28 @@
         "catalyst_transmission": 7.8,
         "cycle_quality": 7.3,
         "pre_move_stage": 9,
-        "institutional_proxy": 4.1,
-        "entry_quality": 6.35,
-        "risk_reward": 5.62,
+        "institutional_proxy": 4.69,
+        "entry_quality": 6.1,
+        "risk_reward": 5.97,
         "portfolio_fit": 5,
-        "liquidity": 6,
+        "liquidity": 7,
         "opportunity_cost": 5
       },
       "missing_deep_analysis": [],
       "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
-      "rank": 8,
-      "previous_rank": 7,
+      "rank": 9,
+      "previous_rank": 8,
       "rank_change": -1,
       "execution_plan": {
         "status": "LIMIT_ON_WEAKNESS",
-        "reference_close": 6.71,
+        "reference_close": 6.7,
         "entry_zone": [
           6.59,
-          6.71
+          6.7
         ],
         "invalidation": 6.29,
         "risk_from_low_pct": 4.71,
-        "day_extension": 0.286,
+        "day_extension": 0.091,
         "sizing": {
           "probe_pct_of_target": 25,
           "core_add_pct": 35,
@@ -1137,12 +1359,12 @@
     },
     {
       "symbol": "EFID",
-      "score": 69.6,
-      "raw_score": 76.6,
+      "score": 70.29,
+      "raw_score": 77.29,
       "penalty": 7,
-      "action": "PRE_MOVE_WATCH",
+      "action": "ACCUMULATE_ON_WEAKNESS",
       "stage": "pre_move_watch",
-      "discovery_score": 6.32,
+      "discovery_score": 6.75,
       "gates": {
         "sharia_pass": true,
         "fundamental_verified": true,
@@ -1161,46 +1383,46 @@
         "status": "complete",
         "confidence_pct": 100,
         "components": {
-          "weekly_structure": 9.985507246376812,
-          "breakout_strength": 6.65,
-          "volume_asymmetry": 9.007683570108519,
+          "weekly_structure": 9.2512077294686,
+          "breakout_strength": 6.333333333333337,
+          "volume_asymmetry": 9.098534475120463,
           "retest_quality": 7,
           "higher_low": 7.1194029850746245
         },
-        "score": 8.1
+        "score": 7.9
       },
       "components": {
         "fundamentals": 9.2,
         "valuation": 9.1,
         "catalyst_transmission": 8.3,
-        "cycle_quality": 8.1,
+        "cycle_quality": 7.9,
         "pre_move_stage": 9,
-        "institutional_proxy": 4.5,
-        "entry_quality": 8.01,
-        "risk_reward": 6.32,
+        "institutional_proxy": 5.09,
+        "entry_quality": 7.37,
+        "risk_reward": 6.75,
         "portfolio_fit": 5,
-        "liquidity": 6,
+        "liquidity": 8,
         "opportunity_cost": 5
       },
       "missing_deep_analysis": [],
       "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
-      "rank": 9,
-      "previous_rank": 5,
-      "rank_change": -4,
+      "rank": 10,
+      "previous_rank": 9,
+      "rank_change": -1,
       "execution_plan": {
-        "status": "WATCH",
-        "reference_close": 21.99,
+        "status": "LIMIT_ON_WEAKNESS",
+        "reference_close": 21.8,
         "entry_zone": [
-          21.47,
-          21.99
+          21.34,
+          21.8
         ],
         "invalidation": 18.84,
-        "risk_from_low_pct": 13.98,
-        "day_extension": 0.95,
+        "risk_from_low_pct": 13.27,
+        "day_extension": 0.378,
         "sizing": {
-          "probe_pct_of_target": 0,
-          "core_add_pct": 0,
-          "reserve_pct": 100
+          "probe_pct_of_target": 25,
+          "core_add_pct": 35,
+          "reserve_pct": 40
         },
         "rules": [
           "do_not_chase_above_entry_zone",
@@ -1210,13 +1432,13 @@
       }
     },
     {
-      "symbol": "ORWE",
-      "score": 69.57,
-      "raw_score": 69.57,
+      "symbol": "ORAS",
+      "score": 68.94,
+      "raw_score": 68.94,
       "penalty": 0,
       "action": "PRE_MOVE_WATCH",
       "stage": "pre_move_watch",
-      "discovery_score": 5.33,
+      "discovery_score": 6.15,
       "gates": {
         "sharia_pass": true,
         "fundamental_verified": true,
@@ -1225,7 +1447,7 @@
       },
       "sharia_status": "compliant",
       "history_cycle": {
-        "symbol": "ORWE",
+        "symbol": "ORAS",
         "current_session_present": true,
         "freshness": "current_session",
         "sessions_available": 60,
@@ -1235,118 +1457,42 @@
         "status": "complete",
         "confidence_pct": 100,
         "components": {
-          "weekly_structure": 6.333333333333329,
-          "breakout_strength": 3.49019607843137,
-          "volume_asymmetry": 4.6956385227628985,
+          "weekly_structure": 6.676539973787676,
+          "breakout_strength": 3.1678669618744077,
+          "volume_asymmetry": 7.72281482637932,
           "retest_quality": 7,
-          "higher_low": 3
+          "higher_low": 6.523918741808648
         },
-        "score": 5.1
+        "score": 6.2
       },
       "components": {
-        "fundamentals": 8.8,
-        "valuation": 9,
-        "catalyst_transmission": 7.8,
-        "cycle_quality": 5.1,
+        "fundamentals": 8.6,
+        "valuation": 7.2,
+        "catalyst_transmission": 8.3,
+        "cycle_quality": 6.2,
         "pre_move_stage": 9,
-        "institutional_proxy": 4.52,
-        "entry_quality": 6.42,
-        "risk_reward": 5.33,
+        "institutional_proxy": 4.41,
+        "entry_quality": 5.37,
+        "risk_reward": 6.15,
         "portfolio_fit": 5,
-        "liquidity": 6,
+        "liquidity": 9,
         "opportunity_cost": 5
       },
       "missing_deep_analysis": [],
       "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
-      "rank": 10,
-      "previous_rank": 16,
-      "rank_change": 6,
-      "execution_plan": {
-        "status": "WATCH",
-        "reference_close": 24.4,
-        "entry_zone": [
-          24.03,
-          24.4
-        ],
-        "invalidation": 22.95,
-        "risk_from_low_pct": 4.71,
-        "day_extension": 1,
-        "sizing": {
-          "probe_pct_of_target": 0,
-          "core_add_pct": 0,
-          "reserve_pct": 100
-        },
-        "rules": [
-          "do_not_chase_above_entry_zone",
-          "cancel_if_invalidation_breaks_on_confirmed_close",
-          "position_size_must_respect_portfolio_risk_budget"
-        ]
-      }
-    },
-    {
-      "symbol": "EFIH",
-      "score": 68.91,
-      "raw_score": 68.91,
-      "penalty": 0,
-      "action": "PRE_MOVE_WATCH",
-      "stage": "pre_move_watch",
-      "discovery_score": 6.12,
-      "gates": {
-        "sharia_pass": false,
-        "fundamental_verified": true,
-        "valuation_verified": true,
-        "execution_ready": false
-      },
-      "sharia_status": "pending_verification",
-      "history_cycle": {
-        "symbol": "EFIH",
-        "current_session_present": true,
-        "freshness": "current_session",
-        "sessions_available": 58,
-        "native_sessions": 54,
-        "external_validated_sessions": 4,
-        "provenance": "hybrid_validated_external_plus_v4",
-        "status": "complete",
-        "confidence_pct": 100,
-        "components": {
-          "weekly_structure": 4.199999999999999,
-          "breakout_strength": 3.9306698002350164,
-          "volume_asymmetry": 2.8016163595601205,
-          "retest_quality": 7,
-          "higher_low": 6.425311203319501
-        },
-        "score": 4.8
-      },
-      "components": {
-        "fundamentals": 9,
-        "valuation": 7.5,
-        "catalyst_transmission": 8.2,
-        "cycle_quality": 4.8,
-        "pre_move_stage": 9,
-        "institutional_proxy": 3.82,
-        "entry_quality": 7.59,
-        "risk_reward": 6.12,
-        "portfolio_fit": 5,
-        "liquidity": 4.5,
-        "opportunity_cost": 5
-      },
-      "missing_deep_analysis": [
-        "sharia_verification"
-      ],
-      "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
       "rank": 11,
-      "previous_rank": 8,
-      "rank_change": -3,
+      "previous_rank": 13,
+      "rank_change": 2,
       "execution_plan": {
         "status": "WATCH",
-        "reference_close": 24.75,
+        "reference_close": 778.99,
         "entry_zone": [
-          24.32,
-          24.75
+          767.31,
+          778.99
         ],
-        "invalidation": 23.18,
-        "risk_from_low_pct": 4.88,
-        "day_extension": 1,
+        "invalidation": 732.78,
+        "risk_from_low_pct": 4.71,
+        "day_extension": 0.053,
         "sizing": {
           "probe_pct_of_target": 0,
           "core_add_pct": 0,
@@ -1361,12 +1507,12 @@
     },
     {
       "symbol": "OCDI",
-      "score": 68.58,
-      "raw_score": 68.58,
+      "score": 67.74,
+      "raw_score": 67.74,
       "penalty": 0,
       "action": "PRE_MOVE_WATCH",
       "stage": "confirming",
-      "discovery_score": 9.77,
+      "discovery_score": 9.6,
       "gates": {
         "sharia_pass": false,
         "fundamental_verified": false,
@@ -1386,8 +1532,8 @@
         "confidence_pct": 100,
         "components": {
           "weekly_structure": 10,
-          "breakout_strength": 5.587890625000002,
-          "volume_asymmetry": 7.3679160674400705,
+          "breakout_strength": 5.341796875,
+          "volume_asymmetry": 7.878151075326077,
           "retest_quality": 7,
           "higher_low": 7.152482269503552
         },
@@ -1399,9 +1545,9 @@
         "catalyst_transmission": 5,
         "cycle_quality": 7.6,
         "pre_move_stage": 7,
-        "institutional_proxy": 9.7,
-        "entry_quality": 8.86,
-        "risk_reward": 9.77,
+        "institutional_proxy": 9.49,
+        "entry_quality": 8.38,
+        "risk_reward": 9.6,
         "portfolio_fit": 5,
         "liquidity": 10,
         "opportunity_cost": 5
@@ -1413,92 +1559,18 @@
       ],
       "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
       "rank": 12,
-      "previous_rank": 19,
-      "rank_change": 7,
+      "previous_rank": 12,
+      "rank_change": 0,
       "execution_plan": {
         "status": "WATCH",
-        "reference_close": 26.03,
+        "reference_close": 25.85,
         "entry_zone": [
           25.12,
-          25.88
+          25.85
         ],
         "invalidation": 23.99,
         "risk_from_low_pct": 4.71,
-        "day_extension": 0.883,
-        "sizing": {
-          "probe_pct_of_target": 0,
-          "core_add_pct": 0,
-          "reserve_pct": 100
-        },
-        "rules": [
-          "do_not_chase_above_entry_zone",
-          "cancel_if_invalidation_breaks_on_confirmed_close",
-          "position_size_must_respect_portfolio_risk_budget"
-        ]
-      }
-    },
-    {
-      "symbol": "ORAS",
-      "score": 67.67,
-      "raw_score": 67.67,
-      "penalty": 0,
-      "action": "PRE_MOVE_WATCH",
-      "stage": "pre_move_watch",
-      "discovery_score": 5.53,
-      "gates": {
-        "sharia_pass": true,
-        "fundamental_verified": true,
-        "valuation_verified": true,
-        "execution_ready": true
-      },
-      "sharia_status": "compliant",
-      "history_cycle": {
-        "symbol": "ORAS",
-        "current_session_present": true,
-        "freshness": "current_session",
-        "sessions_available": 60,
-        "native_sessions": 54,
-        "external_validated_sessions": 6,
-        "provenance": "hybrid_validated_external_plus_v4",
-        "status": "complete",
-        "confidence_pct": 100,
-        "components": {
-          "weekly_structure": 7.2542595019659295,
-          "breakout_strength": 3.4024719593197252,
-          "volume_asymmetry": 7.64353614511726,
-          "retest_quality": 7,
-          "higher_low": 6.557667103538662
-        },
-        "score": 6.4
-      },
-      "components": {
-        "fundamentals": 8.6,
-        "valuation": 7.2,
-        "catalyst_transmission": 8.3,
-        "cycle_quality": 6.4,
-        "pre_move_stage": 9,
-        "institutional_proxy": 3.66,
-        "entry_quality": 6.07,
-        "risk_reward": 5.53,
-        "portfolio_fit": 5,
-        "liquidity": 6,
-        "opportunity_cost": 5
-      },
-      "missing_deep_analysis": [],
-      "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
-      "rank": 13,
-      "previous_rank": 9,
-      "rank_change": -4,
-      "execution_plan": {
-        "status": "WATCH",
-        "reference_close": 784.5,
-        "entry_zone": [
-          772.73,
-          784.5
-        ],
-        "invalidation": 737.96,
-        "risk_from_low_pct": 4.71,
-        "day_extension": 0.569,
+        "day_extension": 0.583,
         "sizing": {
           "probe_pct_of_target": 0,
           "core_add_pct": 0,
@@ -1513,12 +1585,12 @@
     },
     {
       "symbol": "EGAL",
-      "score": 67.05,
-      "raw_score": 67.05,
+      "score": 67.52,
+      "raw_score": 67.52,
       "penalty": 0,
       "action": "PRE_MOVE_WATCH",
       "stage": "pre_move_watch",
-      "discovery_score": 5.18,
+      "discovery_score": 5.43,
       "gates": {
         "sharia_pass": true,
         "fundamental_verified": true,
@@ -1537,42 +1609,42 @@
         "status": "complete",
         "confidence_pct": 100,
         "components": {
-          "weekly_structure": 7.22260098858019,
-          "breakout_strength": 4.032637791466445,
-          "volume_asymmetry": 5.919720112379121,
+          "weekly_structure": 6.81353332197034,
+          "breakout_strength": 3.863321185538749,
+          "volume_asymmetry": 6.110294265697823,
           "retest_quality": 7,
           "higher_low": 3
         },
-        "score": 5.6
+        "score": 5.5
       },
       "components": {
         "fundamentals": 9,
         "valuation": 7.8,
         "catalyst_transmission": 7.6,
-        "cycle_quality": 5.6,
+        "cycle_quality": 5.5,
         "pre_move_stage": 9,
-        "institutional_proxy": 4.3,
-        "entry_quality": 5.12,
-        "risk_reward": 5.18,
+        "institutional_proxy": 4.89,
+        "entry_quality": 4.68,
+        "risk_reward": 5.43,
         "portfolio_fit": 5,
-        "liquidity": 7,
+        "liquidity": 8,
         "opportunity_cost": 5
       },
       "missing_deep_analysis": [],
       "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
-      "rank": 14,
-      "previous_rank": 13,
-      "rank_change": -1,
+      "rank": 13,
+      "previous_rank": 14,
+      "rank_change": 1,
       "execution_plan": {
         "status": "WATCH",
-        "reference_close": 301.5,
+        "reference_close": 300,
         "entry_zone": [
-          296.98,
-          301.5
+          295.5,
+          300
         ],
-        "invalidation": 283.61,
+        "invalidation": 282.2,
         "risk_from_low_pct": 4.71,
-        "day_extension": 0.423,
+        "day_extension": 0,
         "sizing": {
           "probe_pct_of_target": 0,
           "core_add_pct": 0,
@@ -1586,67 +1658,146 @@
       }
     },
     {
-      "symbol": "SVCE",
-      "score": 66.77,
-      "raw_score": 66.77,
+      "symbol": "EFIH",
+      "score": 66.68,
+      "raw_score": 66.68,
       "penalty": 0,
       "action": "PRE_MOVE_WATCH",
       "stage": "pre_move_watch",
-      "discovery_score": 7.32,
+      "discovery_score": 5.67,
       "gates": {
-        "sharia_pass": true,
+        "sharia_pass": false,
         "fundamental_verified": true,
         "valuation_verified": true,
-        "execution_ready": true
+        "execution_ready": false
       },
-      "sharia_status": "compliant",
+      "sharia_status": "pending_verification",
       "history_cycle": {
-        "symbol": "SVCE",
+        "symbol": "EFIH",
         "current_session_present": true,
         "freshness": "current_session",
-        "sessions_available": 60,
+        "sessions_available": 58,
         "native_sessions": 54,
-        "external_validated_sessions": 6,
+        "external_validated_sessions": 4,
         "provenance": "hybrid_validated_external_plus_v4",
         "status": "complete",
         "confidence_pct": 100,
         "components": {
-          "weekly_structure": 10,
-          "breakout_strength": 4.248120300751877,
-          "volume_asymmetry": 6.248392211127401,
+          "weekly_structure": 3.3999999999999986,
+          "breakout_strength": 3.5879357618488035,
+          "volume_asymmetry": 2.86118556540314,
           "retest_quality": 7,
-          "higher_low": 3
+          "higher_low": 6.414937759336098
+        },
+        "score": 4.5
+      },
+      "components": {
+        "fundamentals": 9,
+        "valuation": 7.5,
+        "catalyst_transmission": 8.2,
+        "cycle_quality": 4.5,
+        "pre_move_stage": 9,
+        "institutional_proxy": 3.63,
+        "entry_quality": 5.89,
+        "risk_reward": 5.67,
+        "portfolio_fit": 5,
+        "liquidity": 6,
+        "opportunity_cost": 5
+      },
+      "missing_deep_analysis": [
+        "sharia_verification"
+      ],
+      "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
+      "rank": 14,
+      "previous_rank": 11,
+      "rank_change": -3,
+      "execution_plan": {
+        "status": "WATCH",
+        "reference_close": 24.5,
+        "entry_zone": [
+          24.13,
+          24.5
+        ],
+        "invalidation": 23.05,
+        "risk_from_low_pct": 4.71,
+        "day_extension": 0.167,
+        "sizing": {
+          "probe_pct_of_target": 0,
+          "core_add_pct": 0,
+          "reserve_pct": 100
+        },
+        "rules": [
+          "do_not_chase_above_entry_zone",
+          "cancel_if_invalidation_breaks_on_confirmed_close",
+          "position_size_must_respect_portfolio_risk_budget"
+        ]
+      }
+    },
+    {
+      "symbol": "GBCO",
+      "score": 66.32,
+      "raw_score": 66.32,
+      "penalty": 0,
+      "action": "PRE_MOVE_WATCH",
+      "stage": "pre_move_watch",
+      "discovery_score": 6.44,
+      "gates": {
+        "sharia_pass": false,
+        "fundamental_verified": true,
+        "valuation_verified": false,
+        "execution_ready": false
+      },
+      "sharia_status": "non_compliant",
+      "history_cycle": {
+        "symbol": "GBCO",
+        "current_session_present": true,
+        "freshness": "current_session",
+        "sessions_available": 59,
+        "native_sessions": 54,
+        "external_validated_sessions": 5,
+        "provenance": "hybrid_validated_external_plus_v4",
+        "status": "complete",
+        "confidence_pct": 100,
+        "components": {
+          "weekly_structure": 7.38532110091743,
+          "breakout_strength": 4.721608484312859,
+          "volume_asymmetry": 6.519746011350268,
+          "retest_quality": 7,
+          "higher_low": 6.199530516431922
         },
         "score": 6.4
       },
       "components": {
-        "fundamentals": 6.8,
-        "valuation": 5.8,
-        "catalyst_transmission": 6.2,
+        "fundamentals": 7.5,
+        "valuation": 5,
+        "catalyst_transmission": 7,
         "cycle_quality": 6.4,
         "pre_move_stage": 9,
-        "institutional_proxy": 5.33,
-        "entry_quality": 8.15,
-        "risk_reward": 7.32,
+        "institutional_proxy": 6.36,
+        "entry_quality": 7.09,
+        "risk_reward": 6.44,
         "portfolio_fit": 5,
-        "liquidity": 8,
+        "liquidity": 9,
         "opportunity_cost": 5
       },
-      "missing_deep_analysis": [],
+      "missing_deep_analysis": [
+        "valuation",
+        "sharia_verification"
+      ],
       "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
       "rank": 15,
-      "previous_rank": 14,
-      "rank_change": -1,
+      "previous_rank": 36,
+      "rank_change": 21,
       "execution_plan": {
         "status": "WATCH",
-        "reference_close": 9.11,
+        "reference_close": 22.45,
         "entry_zone": [
-          8.97,
-          9.11
+          22.11,
+          22.45
         ],
-        "invalidation": 8.57,
+        "invalidation": 21.11,
         "risk_from_low_pct": 4.71,
-        "day_extension": 0.769,
+        "day_extension": 0.714,
         "sizing": {
           "probe_pct_of_target": 0,
           "core_add_pct": 0,
@@ -1661,12 +1812,12 @@
     },
     {
       "symbol": "BONY",
-      "score": 66.72,
-      "raw_score": 66.72,
+      "score": 66.03,
+      "raw_score": 66.03,
       "penalty": 0,
       "action": "PRE_MOVE_WATCH",
       "stage": "pre_move_watch",
-      "discovery_score": 4.81,
+      "discovery_score": 4.65,
       "gates": {
         "sharia_pass": false,
         "fundamental_verified": true,
@@ -1685,25 +1836,25 @@
         "status": "complete",
         "confidence_pct": 100,
         "components": {
-          "weekly_structure": 7.352941176470598,
-          "breakout_strength": 3.4090909090909065,
-          "volume_asymmetry": 7.078994265305932,
+          "weekly_structure": 6.568627450980387,
+          "breakout_strength": 3.0909090909090904,
+          "volume_asymmetry": 7.257779928486773,
           "retest_quality": 7,
           "higher_low": 6.122549019607843
         },
-        "score": 6.3
+        "score": 6
       },
       "components": {
         "fundamentals": 7.8,
         "valuation": 8.8,
         "catalyst_transmission": 8,
-        "cycle_quality": 6.3,
+        "cycle_quality": 6,
         "pre_move_stage": 9,
-        "institutional_proxy": 3.18,
-        "entry_quality": 5.96,
-        "risk_reward": 4.81,
+        "institutional_proxy": 3.61,
+        "entry_quality": 5.02,
+        "risk_reward": 4.65,
         "portfolio_fit": 5,
-        "liquidity": 4.5,
+        "liquidity": 6,
         "opportunity_cost": 5
       },
       "missing_deep_analysis": [
@@ -1711,18 +1862,18 @@
       ],
       "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
       "rank": 16,
-      "previous_rank": 15,
-      "rank_change": -1,
+      "previous_rank": 16,
+      "rank_change": 0,
       "execution_plan": {
         "status": "WATCH",
-        "reference_close": 4.2,
+        "reference_close": 4.16,
         "entry_zone": [
-          4.14,
-          4.2
+          4.1,
+          4.16
         ],
-        "invalidation": 3.95,
+        "invalidation": 3.91,
         "risk_from_low_pct": 4.71,
-        "day_extension": 0.5,
+        "day_extension": 0.25,
         "sizing": {
           "probe_pct_of_target": 0,
           "core_add_pct": 0,
@@ -1736,13 +1887,13 @@
       }
     },
     {
-      "symbol": "CCAP",
-      "score": 66.19,
-      "raw_score": 66.19,
+      "symbol": "ORHD",
+      "score": 65.26,
+      "raw_score": 65.26,
       "penalty": 0,
       "action": "PRE_MOVE_WATCH",
       "stage": "pre_move_watch",
-      "discovery_score": 8.93,
+      "discovery_score": 7.53,
       "gates": {
         "sharia_pass": false,
         "fundamental_verified": false,
@@ -1751,35 +1902,35 @@
       },
       "sharia_status": "pending_verification",
       "history_cycle": {
-        "symbol": "CCAP",
+        "symbol": "ORHD",
         "current_session_present": true,
         "freshness": "current_session",
-        "sessions_available": 59,
+        "sessions_available": 58,
         "native_sessions": 54,
-        "external_validated_sessions": 5,
+        "external_validated_sessions": 4,
         "provenance": "hybrid_validated_external_plus_v4",
         "status": "complete",
         "confidence_pct": 100,
         "components": {
-          "weekly_structure": 9.412811387900355,
-          "breakout_strength": 3.2079999999999993,
-          "volume_asymmetry": 5.564199506496262,
+          "weekly_structure": 9.778420038535636,
+          "breakout_strength": 6.877394636015326,
+          "volume_asymmetry": 8.730450813449218,
           "retest_quality": 7,
-          "higher_low": 3
+          "higher_low": 7.630988786952087
         },
-        "score": 6
+        "score": 8.1
       },
       "components": {
         "fundamentals": 5,
         "valuation": 5,
-        "catalyst_transmission": 5,
-        "cycle_quality": 6,
+        "catalyst_transmission": 7,
+        "cycle_quality": 8.1,
         "pre_move_stage": 9,
-        "institutional_proxy": 7.41,
-        "entry_quality": 9.09,
-        "risk_reward": 8.93,
+        "institutional_proxy": 5.72,
+        "entry_quality": 7.22,
+        "risk_reward": 7.53,
         "portfolio_fit": 5,
-        "liquidity": 10,
+        "liquidity": 9,
         "opportunity_cost": 5
       },
       "missing_deep_analysis": [
@@ -1789,18 +1940,18 @@
       ],
       "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
       "rank": 17,
-      "previous_rank": 49,
-      "rank_change": 32,
+      "previous_rank": 21,
+      "rank_change": 4,
       "execution_plan": {
         "status": "WATCH",
-        "reference_close": 5.93,
+        "reference_close": 11,
         "entry_zone": [
-          5.82,
-          5.93
+          10.76,
+          11
         ],
-        "invalidation": 5.56,
+        "invalidation": 10.27,
         "risk_from_low_pct": 4.71,
-        "day_extension": 1,
+        "day_extension": 0.258,
         "sizing": {
           "probe_pct_of_target": 0,
           "core_add_pct": 0,
@@ -1815,12 +1966,12 @@
     },
     {
       "symbol": "SKPC",
-      "score": 66.03,
-      "raw_score": 66.03,
+      "score": 65.22,
+      "raw_score": 65.22,
       "penalty": 0,
       "action": "PRE_MOVE_WATCH",
       "stage": "confirming",
-      "discovery_score": 8.59,
+      "discovery_score": 8.39,
       "gates": {
         "sharia_pass": false,
         "fundamental_verified": false,
@@ -1841,21 +1992,21 @@
         "components": {
           "weekly_structure": 8.252032520325194,
           "breakout_strength": 5.983935742971884,
-          "volume_asymmetry": 7.27817313857906,
+          "volume_asymmetry": 7.76689605229066,
           "retest_quality": 7,
           "higher_low": 7.0269121813031195
         },
-        "score": 7.2
+        "score": 7.3
       },
       "components": {
         "fundamentals": 5,
         "valuation": 5,
         "catalyst_transmission": 5,
-        "cycle_quality": 7.2,
+        "cycle_quality": 7.3,
         "pre_move_stage": 7,
-        "institutional_proxy": 9.31,
-        "entry_quality": 8.41,
-        "risk_reward": 8.59,
+        "institutional_proxy": 9.1,
+        "entry_quality": 7.89,
+        "risk_reward": 8.39,
         "portfolio_fit": 5,
         "liquidity": 10,
         "opportunity_cost": 5
@@ -1867,8 +2018,8 @@
       ],
       "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
       "rank": 18,
-      "previous_rank": null,
-      "rank_change": null,
+      "previous_rank": 18,
+      "rank_change": 0,
       "execution_plan": {
         "status": "WATCH",
         "reference_close": 15.36,
@@ -1878,7 +2029,7 @@
         ],
         "invalidation": 14.34,
         "risk_from_low_pct": 4.71,
-        "day_extension": 0.947,
+        "day_extension": 0.655,
         "sizing": {
           "probe_pct_of_target": 0,
           "core_add_pct": 0,
@@ -1892,22 +2043,22 @@
       }
     },
     {
-      "symbol": "CPME",
-      "score": 65.41,
-      "raw_score": 65.41,
+      "symbol": "JUFO",
+      "score": 65.17,
+      "raw_score": 65.17,
       "penalty": 0,
       "action": "PRE_MOVE_WATCH",
-      "stage": "confirming",
-      "discovery_score": 8.7,
+      "stage": "pre_move_watch",
+      "discovery_score": 4.56,
       "gates": {
-        "sharia_pass": false,
-        "fundamental_verified": false,
-        "valuation_verified": false,
-        "execution_ready": false
+        "sharia_pass": true,
+        "fundamental_verified": true,
+        "valuation_verified": true,
+        "execution_ready": true
       },
-      "sharia_status": "pending_verification",
+      "sharia_status": "compliant",
       "history_cycle": {
-        "symbol": "CPME",
+        "symbol": "JUFO",
         "current_session_present": true,
         "freshness": "current_session",
         "sessions_available": 60,
@@ -1917,46 +2068,42 @@
         "status": "complete",
         "confidence_pct": 100,
         "components": {
-          "weekly_structure": 7.151645207439188,
-          "breakout_strength": 4.893055555555554,
-          "volume_asymmetry": 7.829538971714419,
+          "weekly_structure": 6.244851258581239,
+          "breakout_strength": 2.964770797962654,
+          "volume_asymmetry": 3.6958521253476038,
           "retest_quality": 7,
-          "higher_low": 6.301841231512223
+          "higher_low": 3
         },
-        "score": 6.7
+        "score": 4.7
       },
       "components": {
-        "fundamentals": 5,
-        "valuation": 5,
-        "catalyst_transmission": 5,
-        "cycle_quality": 6.7,
-        "pre_move_stage": 7,
-        "institutional_proxy": 9.11,
-        "entry_quality": 8.59,
-        "risk_reward": 8.7,
+        "fundamentals": 8.8,
+        "valuation": 8.1,
+        "catalyst_transmission": 7.6,
+        "cycle_quality": 4.7,
+        "pre_move_stage": 9,
+        "institutional_proxy": 4.33,
+        "entry_quality": 4.71,
+        "risk_reward": 4.56,
         "portfolio_fit": 5,
-        "liquidity": 9,
+        "liquidity": 7,
         "opportunity_cost": 5
       },
-      "missing_deep_analysis": [
-        "fundamentals",
-        "valuation",
-        "sharia_verification"
-      ],
+      "missing_deep_analysis": [],
       "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
       "rank": 19,
-      "previous_rank": 38,
-      "rank_change": 19,
+      "previous_rank": 25,
+      "rank_change": 6,
       "execution_plan": {
         "status": "WATCH",
-        "reference_close": 35.89,
+        "reference_close": 22.19,
         "entry_zone": [
-          35.35,
-          35.89
+          21.8,
+          22.19
         ],
-        "invalidation": 33.76,
+        "invalidation": 20.82,
         "risk_from_low_pct": 4.71,
-        "day_extension": 0.951,
+        "day_extension": 0.162,
         "sizing": {
           "probe_pct_of_target": 0,
           "core_add_pct": 0,
@@ -1970,22 +2117,22 @@
       }
     },
     {
-      "symbol": "EAST",
-      "score": 64.98,
-      "raw_score": 64.98,
+      "symbol": "KABO",
+      "score": 63.96,
+      "raw_score": 63.96,
       "penalty": 0,
       "action": "PRE_MOVE_WATCH",
       "stage": "confirming",
-      "discovery_score": 8.46,
+      "discovery_score": 8.24,
       "gates": {
         "sharia_pass": false,
         "fundamental_verified": false,
         "valuation_verified": false,
         "execution_ready": false
       },
-      "sharia_status": "non_compliant",
+      "sharia_status": "pending_verification",
       "history_cycle": {
-        "symbol": "EAST",
+        "symbol": "KABO",
         "current_session_present": true,
         "freshness": "current_session",
         "sessions_available": 59,
@@ -1995,23 +2142,23 @@
         "status": "complete",
         "confidence_pct": 100,
         "components": {
-          "weekly_structure": 7.349379352104144,
-          "breakout_strength": 4.907597535934286,
-          "volume_asymmetry": 10,
+          "weekly_structure": 7.167741935483871,
+          "breakout_strength": 5.948387096774193,
+          "volume_asymmetry": 6.74340003809559,
           "retest_quality": 7,
-          "higher_low": 6.329754601226995
+          "higher_low": 7.493598862019913
         },
-        "score": 7.2
+        "score": 6.9
       },
       "components": {
         "fundamentals": 5,
         "valuation": 5,
         "catalyst_transmission": 5,
-        "cycle_quality": 7.2,
+        "cycle_quality": 6.9,
         "pre_move_stage": 7,
-        "institutional_proxy": 9.31,
-        "entry_quality": 7.51,
-        "risk_reward": 8.46,
+        "institutional_proxy": 8.56,
+        "entry_quality": 7.58,
+        "risk_reward": 8.24,
         "portfolio_fit": 5,
         "liquidity": 10,
         "opportunity_cost": 5
@@ -2023,96 +2170,18 @@
       ],
       "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
       "rank": 20,
-      "previous_rank": 30,
-      "rank_change": 10,
+      "previous_rank": 35,
+      "rank_change": 15,
       "execution_plan": {
         "status": "WATCH",
-        "reference_close": 34,
+        "reference_close": 7.96,
         "entry_zone": [
-          33.3,
-          34
+          7.76,
+          7.96
         ],
-        "invalidation": 30.64,
-        "risk_from_low_pct": 8.71,
-        "day_extension": 0.487,
-        "sizing": {
-          "probe_pct_of_target": 0,
-          "core_add_pct": 0,
-          "reserve_pct": 100
-        },
-        "rules": [
-          "do_not_chase_above_entry_zone",
-          "cancel_if_invalidation_breaks_on_confirmed_close",
-          "position_size_must_respect_portfolio_risk_budget"
-        ]
-      }
-    },
-    {
-      "symbol": "ORHD",
-      "score": 64.9,
-      "raw_score": 64.9,
-      "penalty": 0,
-      "action": "PRE_MOVE_WATCH",
-      "stage": "pre_move_watch",
-      "discovery_score": 7.24,
-      "gates": {
-        "sharia_pass": false,
-        "fundamental_verified": false,
-        "valuation_verified": false,
-        "execution_ready": false
-      },
-      "sharia_status": "pending_verification",
-      "history_cycle": {
-        "symbol": "ORHD",
-        "current_session_present": true,
-        "freshness": "current_session",
-        "sessions_available": 58,
-        "native_sessions": 54,
-        "external_validated_sessions": 4,
-        "provenance": "hybrid_validated_external_plus_v4",
-        "status": "complete",
-        "confidence_pct": 100,
-        "components": {
-          "weekly_structure": 10,
-          "breakout_strength": 7.480842911877392,
-          "volume_asymmetry": 8.554962384826347,
-          "retest_quality": 7,
-          "higher_low": 7.630988786952087
-        },
-        "score": 8.3
-      },
-      "components": {
-        "fundamentals": 5,
-        "valuation": 5,
-        "catalyst_transmission": 7,
-        "cycle_quality": 8.3,
-        "pre_move_stage": 9,
-        "institutional_proxy": 5,
-        "entry_quality": 7.81,
-        "risk_reward": 7.24,
-        "portfolio_fit": 5,
-        "liquidity": 8,
-        "opportunity_cost": 5
-      },
-      "missing_deep_analysis": [
-        "fundamentals",
-        "valuation",
-        "sharia_verification"
-      ],
-      "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
-      "rank": 21,
-      "previous_rank": 12,
-      "rank_change": -9,
-      "execution_plan": {
-        "status": "WATCH",
-        "reference_close": 11.18,
-        "entry_zone": [
-          10.93,
-          11.18
-        ],
-        "invalidation": 10.43,
-        "risk_from_low_pct": 4.79,
-        "day_extension": 0.615,
+        "invalidation": 7.41,
+        "risk_from_low_pct": 4.71,
+        "day_extension": 0.242,
         "sizing": {
           "probe_pct_of_target": 0,
           "core_add_pct": 0,
@@ -2127,12 +2196,12 @@
     },
     {
       "symbol": "EGCH",
-      "score": 64.87,
-      "raw_score": 64.87,
+      "score": 63.95,
+      "raw_score": 63.95,
       "penalty": 0,
       "action": "PRE_MOVE_WATCH",
       "stage": "confirming",
-      "discovery_score": 8.04,
+      "discovery_score": 7.85,
       "gates": {
         "sharia_pass": false,
         "fundamental_verified": false,
@@ -2152,8 +2221,8 @@
         "confidence_pct": 100,
         "components": {
           "weekly_structure": 10,
-          "breakout_strength": 5.266412940057088,
-          "volume_asymmetry": 7.030146785194697,
+          "breakout_strength": 4.766888677450048,
+          "volume_asymmetry": 7.535762910175171,
           "retest_quality": 7,
           "higher_low": 7.083591331269352
         },
@@ -2165,9 +2234,9 @@
         "catalyst_transmission": 5,
         "cycle_quality": 7.4,
         "pre_move_stage": 7,
-        "institutional_proxy": 9.02,
-        "entry_quality": 8.2,
-        "risk_reward": 8.04,
+        "institutional_proxy": 8.81,
+        "entry_quality": 7.66,
+        "risk_reward": 7.85,
         "portfolio_fit": 5,
         "liquidity": 9,
         "opportunity_cost": 5
@@ -2178,482 +2247,19 @@
         "sharia_verification"
       ],
       "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
-      "rank": 22,
-      "previous_rank": null,
-      "rank_change": null,
+      "rank": 21,
+      "previous_rank": 22,
+      "rank_change": 1,
       "execution_plan": {
         "status": "WATCH",
-        "reference_close": 10.59,
+        "reference_close": 10.44,
         "entry_zone": [
           10.24,
-          10.56
+          10.44
         ],
         "invalidation": 9.78,
         "risk_from_low_pct": 4.71,
-        "day_extension": 0.938,
-        "sizing": {
-          "probe_pct_of_target": 0,
-          "core_add_pct": 0,
-          "reserve_pct": 100
-        },
-        "rules": [
-          "do_not_chase_above_entry_zone",
-          "cancel_if_invalidation_breaks_on_confirmed_close",
-          "position_size_must_respect_portfolio_risk_budget"
-        ]
-      }
-    },
-    {
-      "symbol": "PHDC",
-      "score": 64.48,
-      "raw_score": 64.48,
-      "penalty": 0,
-      "action": "PRE_MOVE_WATCH",
-      "stage": "confirming",
-      "discovery_score": 8.36,
-      "gates": {
-        "sharia_pass": false,
-        "fundamental_verified": false,
-        "valuation_verified": false,
-        "execution_ready": false
-      },
-      "sharia_status": "pending_verification",
-      "history_cycle": {
-        "symbol": "PHDC",
-        "current_session_present": true,
-        "freshness": "current_session",
-        "sessions_available": 59,
-        "native_sessions": 54,
-        "external_validated_sessions": 5,
-        "provenance": "hybrid_validated_external_plus_v4",
-        "status": "complete",
-        "confidence_pct": 100,
-        "components": {
-          "weekly_structure": 7.114537444933919,
-          "breakout_strength": 5.090361445783137,
-          "volume_asymmetry": 7.491959353281519,
-          "retest_quality": 7,
-          "higher_low": 6.181323662737986
-        },
-        "score": 6.6
-      },
-      "components": {
-        "fundamentals": 5,
-        "valuation": 5,
-        "catalyst_transmission": 5,
-        "cycle_quality": 6.6,
-        "pre_move_stage": 7,
-        "institutional_proxy": 9.34,
-        "entry_quality": 7.71,
-        "risk_reward": 8.36,
-        "portfolio_fit": 5,
-        "liquidity": 10,
-        "opportunity_cost": 5
-      },
-      "missing_deep_analysis": [
-        "fundamentals",
-        "valuation",
-        "sharia_verification"
-      ],
-      "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
-      "rank": 23,
-      "previous_rank": null,
-      "rank_change": null,
-      "execution_plan": {
-        "status": "WATCH",
-        "reference_close": 11.65,
-        "entry_zone": [
-          11.48,
-          11.65
-        ],
-        "invalidation": 10.96,
-        "risk_from_low_pct": 4.71,
-        "day_extension": 0.783,
-        "sizing": {
-          "probe_pct_of_target": 0,
-          "core_add_pct": 0,
-          "reserve_pct": 100
-        },
-        "rules": [
-          "do_not_chase_above_entry_zone",
-          "cancel_if_invalidation_breaks_on_confirmed_close",
-          "position_size_must_respect_portfolio_risk_budget"
-        ]
-      }
-    },
-    {
-      "symbol": "ARAB",
-      "score": 64.36,
-      "raw_score": 64.36,
-      "penalty": 0,
-      "action": "PRE_MOVE_WATCH",
-      "stage": "pre_move_watch",
-      "discovery_score": 7.59,
-      "gates": {
-        "sharia_pass": false,
-        "fundamental_verified": false,
-        "valuation_verified": false,
-        "execution_ready": false
-      },
-      "sharia_status": "pending_verification",
-      "history_cycle": {
-        "symbol": "ARAB",
-        "current_session_present": true,
-        "freshness": "current_session",
-        "sessions_available": 60,
-        "native_sessions": 54,
-        "external_validated_sessions": 6,
-        "provenance": "hybrid_validated_external_plus_v4",
-        "status": "complete",
-        "confidence_pct": 100,
-        "components": {
-          "weekly_structure": 10,
-          "breakout_strength": 8.431372549019612,
-          "volume_asymmetry": 10,
-          "retest_quality": 7,
-          "higher_low": 7.033057851239672
-        },
-        "score": 8.6
-      },
-      "components": {
-        "fundamentals": 5,
-        "valuation": 5,
-        "catalyst_transmission": 5,
-        "cycle_quality": 8.6,
-        "pre_move_stage": 9,
-        "institutional_proxy": 5.48,
-        "entry_quality": 7.92,
-        "risk_reward": 7.59,
-        "portfolio_fit": 5,
-        "liquidity": 9,
-        "opportunity_cost": 5
-      },
-      "missing_deep_analysis": [
-        "fundamentals",
-        "valuation",
-        "sharia_verification"
-      ],
-      "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
-      "rank": 24,
-      "previous_rank": 27,
-      "rank_change": 3,
-      "execution_plan": {
-        "status": "WATCH",
-        "reference_close": 0.28,
-        "entry_zone": [
-          0.27,
-          0.28
-        ],
-        "invalidation": 0.24,
-        "risk_from_low_pct": 11.96,
-        "day_extension": 0.5,
-        "sizing": {
-          "probe_pct_of_target": 0,
-          "core_add_pct": 0,
-          "reserve_pct": 100
-        },
-        "rules": [
-          "do_not_chase_above_entry_zone",
-          "cancel_if_invalidation_breaks_on_confirmed_close",
-          "position_size_must_respect_portfolio_risk_budget"
-        ]
-      }
-    },
-    {
-      "symbol": "JUFO",
-      "score": 64.24,
-      "raw_score": 64.24,
-      "penalty": 0,
-      "action": "PRE_MOVE_WATCH",
-      "stage": "pre_move_watch",
-      "discovery_score": 4.04,
-      "gates": {
-        "sharia_pass": true,
-        "fundamental_verified": true,
-        "valuation_verified": true,
-        "execution_ready": true
-      },
-      "sharia_status": "compliant",
-      "history_cycle": {
-        "symbol": "JUFO",
-        "current_session_present": true,
-        "freshness": "current_session",
-        "sessions_available": 60,
-        "native_sessions": 54,
-        "external_validated_sessions": 6,
-        "provenance": "hybrid_validated_external_plus_v4",
-        "status": "complete",
-        "confidence_pct": 100,
-        "components": {
-          "weekly_structure": 6.757437070938206,
-          "breakout_strength": 3.1727504244482145,
-          "volume_asymmetry": 3.416952363045617,
-          "retest_quality": 7,
-          "higher_low": 3
-        },
-        "score": 4.9
-      },
-      "components": {
-        "fundamentals": 8.8,
-        "valuation": 8.1,
-        "catalyst_transmission": 7.6,
-        "cycle_quality": 4.9,
-        "pre_move_stage": 9,
-        "institutional_proxy": 3.47,
-        "entry_quality": 5.56,
-        "risk_reward": 4.04,
-        "portfolio_fit": 5,
-        "liquidity": 4.5,
-        "opportunity_cost": 5
-      },
-      "missing_deep_analysis": [],
-      "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
-      "rank": 25,
-      "previous_rank": 18,
-      "rank_change": -7,
-      "execution_plan": {
-        "status": "WATCH",
-        "reference_close": 22.33,
-        "entry_zone": [
-          21.83,
-          22.33
-        ],
-        "invalidation": 20.85,
-        "risk_from_low_pct": 4.71,
-        "day_extension": 0.895,
-        "sizing": {
-          "probe_pct_of_target": 0,
-          "core_add_pct": 0,
-          "reserve_pct": 100
-        },
-        "rules": [
-          "do_not_chase_above_entry_zone",
-          "cancel_if_invalidation_breaks_on_confirmed_close",
-          "position_size_must_respect_portfolio_risk_budget"
-        ]
-      }
-    },
-    {
-      "symbol": "ARCC",
-      "score": 63.4,
-      "raw_score": 63.4,
-      "penalty": 0,
-      "action": "PRE_MOVE_WATCH",
-      "stage": "confirming",
-      "discovery_score": 8.38,
-      "gates": {
-        "sharia_pass": false,
-        "fundamental_verified": true,
-        "valuation_verified": false,
-        "execution_ready": false
-      },
-      "sharia_status": "pending_verification",
-      "history_cycle": {
-        "symbol": "ARCC",
-        "current_session_present": true,
-        "freshness": "current_session",
-        "sessions_available": 60,
-        "native_sessions": 54,
-        "external_validated_sessions": 6,
-        "provenance": "hybrid_validated_external_plus_v4",
-        "status": "complete",
-        "confidence_pct": 100,
-        "components": {
-          "weekly_structure": 9.039423805913565,
-          "breakout_strength": 5.424397370343312,
-          "volume_asymmetry": 5.0517518107420845,
-          "retest_quality": 7,
-          "higher_low": 6.56739231125521
-        },
-        "score": 6.7
-      },
-      "components": {
-        "fundamentals": 5,
-        "valuation": 5,
-        "catalyst_transmission": 5,
-        "cycle_quality": 6.7,
-        "pre_move_stage": 7,
-        "institutional_proxy": 7.84,
-        "entry_quality": 8.16,
-        "risk_reward": 8.38,
-        "portfolio_fit": 5,
-        "liquidity": 8,
-        "opportunity_cost": 5
-      },
-      "missing_deep_analysis": [
-        "valuation",
-        "sharia_verification"
-      ],
-      "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
-      "rank": 26,
-      "previous_rank": null,
-      "rank_change": null,
-      "execution_plan": {
-        "status": "WATCH",
-        "reference_close": 69.28,
-        "entry_zone": [
-          67.57,
-          69.28
-        ],
-        "invalidation": 64.53,
-        "risk_from_low_pct": 4.71,
-        "day_extension": 0.756,
-        "sizing": {
-          "probe_pct_of_target": 0,
-          "core_add_pct": 0,
-          "reserve_pct": 100
-        },
-        "rules": [
-          "do_not_chase_above_entry_zone",
-          "cancel_if_invalidation_breaks_on_confirmed_close",
-          "position_size_must_respect_portfolio_risk_budget"
-        ]
-      }
-    },
-    {
-      "symbol": "GPIM",
-      "score": 63.31,
-      "raw_score": 63.31,
-      "penalty": 0,
-      "action": "PRE_MOVE_WATCH",
-      "stage": "pre_move_watch",
-      "discovery_score": 7.63,
-      "gates": {
-        "sharia_pass": false,
-        "fundamental_verified": false,
-        "valuation_verified": false,
-        "execution_ready": false
-      },
-      "sharia_status": "pending_verification",
-      "history_cycle": {
-        "symbol": "GPIM",
-        "current_session_present": true,
-        "freshness": "current_session",
-        "sessions_available": 60,
-        "native_sessions": 54,
-        "external_validated_sessions": 6,
-        "provenance": "hybrid_validated_external_plus_v4",
-        "status": "complete",
-        "confidence_pct": 100,
-        "components": {
-          "weekly_structure": 10,
-          "breakout_strength": 5.640243902439025,
-          "volume_asymmetry": 5.8692069602037265,
-          "retest_quality": 7,
-          "higher_low": 6.833333333333336
-        },
-        "score": 7.2
-      },
-      "components": {
-        "fundamentals": 5,
-        "valuation": 5,
-        "catalyst_transmission": 5,
-        "cycle_quality": 7.2,
-        "pre_move_stage": 9,
-        "institutional_proxy": 6.29,
-        "entry_quality": 7.95,
-        "risk_reward": 7.63,
-        "portfolio_fit": 5,
-        "liquidity": 8,
-        "opportunity_cost": 5
-      },
-      "missing_deep_analysis": [
-        "fundamentals",
-        "valuation",
-        "sharia_verification"
-      ],
-      "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
-      "rank": 27,
-      "previous_rank": 39,
-      "rank_change": 12,
-      "execution_plan": {
-        "status": "WATCH",
-        "reference_close": 1.67,
-        "entry_zone": [
-          1.64,
-          1.67
-        ],
-        "invalidation": 1.57,
-        "risk_from_low_pct": 4.71,
-        "day_extension": 0.5,
-        "sizing": {
-          "probe_pct_of_target": 0,
-          "core_add_pct": 0,
-          "reserve_pct": 100
-        },
-        "rules": [
-          "do_not_chase_above_entry_zone",
-          "cancel_if_invalidation_breaks_on_confirmed_close",
-          "position_size_must_respect_portfolio_risk_budget"
-        ]
-      }
-    },
-    {
-      "symbol": "RUBX",
-      "score": 63.19,
-      "raw_score": 63.19,
-      "penalty": 0,
-      "action": "PRE_MOVE_WATCH",
-      "stage": "pre_move_watch",
-      "discovery_score": 7.56,
-      "gates": {
-        "sharia_pass": false,
-        "fundamental_verified": false,
-        "valuation_verified": false,
-        "execution_ready": false
-      },
-      "sharia_status": "pending_verification",
-      "history_cycle": {
-        "symbol": "RUBX",
-        "current_session_present": true,
-        "freshness": "current_session",
-        "sessions_available": 59,
-        "native_sessions": 54,
-        "external_validated_sessions": 5,
-        "provenance": "hybrid_validated_external_plus_v4",
-        "status": "complete",
-        "confidence_pct": 100,
-        "components": {
-          "weekly_structure": 10,
-          "breakout_strength": 6.452830188679245,
-          "volume_asymmetry": 6.116718488018726,
-          "retest_quality": 7,
-          "higher_low": 3
-        },
-        "score": 6.9
-      },
-      "components": {
-        "fundamentals": 5,
-        "valuation": 5,
-        "catalyst_transmission": 5,
-        "cycle_quality": 6.9,
-        "pre_move_stage": 9,
-        "institutional_proxy": 5.82,
-        "entry_quality": 8.54,
-        "risk_reward": 7.56,
-        "portfolio_fit": 5,
-        "liquidity": 8,
-        "opportunity_cost": 5
-      },
-      "missing_deep_analysis": [
-        "fundamentals",
-        "valuation",
-        "sharia_verification"
-      ],
-      "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
-      "rank": 28,
-      "previous_rank": 23,
-      "rank_change": -5,
-      "execution_plan": {
-        "status": "WATCH",
-        "reference_close": 13.8,
-        "entry_zone": [
-          13.31,
-          13.71
-        ],
-        "invalidation": 12.71,
-        "risk_from_low_pct": 4.71,
-        "day_extension": 0.906,
+        "day_extension": 0.625,
         "sizing": {
           "probe_pct_of_target": 0,
           "core_add_pct": 0,
@@ -2668,12 +2274,12 @@
     },
     {
       "symbol": "EFIC",
-      "score": 62.98,
-      "raw_score": 62.98,
+      "score": 63.83,
+      "raw_score": 63.83,
       "penalty": 0,
       "action": "PRE_MOVE_WATCH",
       "stage": "confirming",
-      "discovery_score": 7.58,
+      "discovery_score": 7.85,
       "gates": {
         "sharia_pass": false,
         "fundamental_verified": false,
@@ -2693,22 +2299,100 @@
         "confidence_pct": 100,
         "components": {
           "weekly_structure": 10,
-          "breakout_strength": 5.408333333333327,
-          "volume_asymmetry": 3.922745303889916,
+          "breakout_strength": 5.432098765432101,
+          "volume_asymmetry": 7.108422576749337,
           "retest_quality": 7,
           "higher_low": 6.887885372809999
         },
-        "score": 6.8
+        "score": 7.4
       },
       "components": {
         "fundamentals": 5,
         "valuation": 5,
         "catalyst_transmission": 5,
-        "cycle_quality": 6.8,
+        "cycle_quality": 7.4,
         "pre_move_stage": 7,
-        "institutional_proxy": 8.7,
-        "entry_quality": 7.99,
-        "risk_reward": 7.58,
+        "institutional_proxy": 8.81,
+        "entry_quality": 7.54,
+        "risk_reward": 7.85,
+        "portfolio_fit": 5,
+        "liquidity": 9,
+        "opportunity_cost": 5
+      },
+      "missing_deep_analysis": [
+        "fundamentals",
+        "valuation",
+        "sharia_verification"
+      ],
+      "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
+      "rank": 22,
+      "previous_rank": 29,
+      "rank_change": 7,
+      "execution_plan": {
+        "status": "WATCH",
+        "reference_close": 164,
+        "entry_zone": [
+          159.05,
+          163.89
+        ],
+        "invalidation": 151.89,
+        "risk_from_low_pct": 4.71,
+        "day_extension": 0.504,
+        "sizing": {
+          "probe_pct_of_target": 0,
+          "core_add_pct": 0,
+          "reserve_pct": 100
+        },
+        "rules": [
+          "do_not_chase_above_entry_zone",
+          "cancel_if_invalidation_breaks_on_confirmed_close",
+          "position_size_must_respect_portfolio_risk_budget"
+        ]
+      }
+    },
+    {
+      "symbol": "AALR",
+      "score": 63.21,
+      "raw_score": 63.21,
+      "penalty": 0,
+      "action": "PRE_MOVE_WATCH",
+      "stage": "confirming",
+      "discovery_score": 8.03,
+      "gates": {
+        "sharia_pass": false,
+        "fundamental_verified": false,
+        "valuation_verified": false,
+        "execution_ready": false
+      },
+      "sharia_status": "pending_verification",
+      "history_cycle": {
+        "symbol": "AALR",
+        "current_session_present": true,
+        "freshness": "current_session",
+        "sessions_available": 58,
+        "native_sessions": 54,
+        "external_validated_sessions": 4,
+        "provenance": "hybrid_validated_external_plus_v4",
+        "status": "complete",
+        "confidence_pct": 100,
+        "components": {
+          "weekly_structure": 10,
+          "breakout_strength": 4.543375127075567,
+          "volume_asymmetry": 7.756188131135968,
+          "retest_quality": 7,
+          "higher_low": 7.612785075938855
+        },
+        "score": 7.5
+      },
+      "components": {
+        "fundamentals": 5,
+        "valuation": 5,
+        "catalyst_transmission": 5,
+        "cycle_quality": 7.5,
+        "pre_move_stage": 7,
+        "institutional_proxy": 8.04,
+        "entry_quality": 7.45,
+        "risk_reward": 8.03,
         "portfolio_fit": 5,
         "liquidity": 8,
         "opportunity_cost": 5
@@ -2719,19 +2403,249 @@
         "sharia_verification"
       ],
       "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
-      "rank": 29,
+      "rank": 23,
       "previous_rank": null,
       "rank_change": null,
       "execution_plan": {
         "status": "WATCH",
-        "reference_close": 163.89,
+        "reference_close": 233,
         "entry_zone": [
-          159.04,
-          163.88
+          229.5,
+          233
         ],
-        "invalidation": 151.88,
+        "invalidation": 219.18,
         "risk_from_low_pct": 4.71,
-        "day_extension": 0.986,
+        "day_extension": 0.575,
+        "sizing": {
+          "probe_pct_of_target": 0,
+          "core_add_pct": 0,
+          "reserve_pct": 100
+        },
+        "rules": [
+          "do_not_chase_above_entry_zone",
+          "cancel_if_invalidation_breaks_on_confirmed_close",
+          "position_size_must_respect_portfolio_risk_budget"
+        ]
+      }
+    },
+    {
+      "symbol": "ARAB",
+      "score": 63.01,
+      "raw_score": 63.01,
+      "penalty": 0,
+      "action": "PRE_MOVE_WATCH",
+      "stage": "pre_move_watch",
+      "discovery_score": 7.3,
+      "gates": {
+        "sharia_pass": false,
+        "fundamental_verified": false,
+        "valuation_verified": false,
+        "execution_ready": false
+      },
+      "sharia_status": "pending_verification",
+      "history_cycle": {
+        "symbol": "ARAB",
+        "current_session_present": true,
+        "freshness": "current_session",
+        "sessions_available": 60,
+        "native_sessions": 54,
+        "external_validated_sessions": 6,
+        "provenance": "hybrid_validated_external_plus_v4",
+        "status": "complete",
+        "confidence_pct": 100,
+        "components": {
+          "weekly_structure": 10,
+          "breakout_strength": 7.7450980392156925,
+          "volume_asymmetry": 10,
+          "retest_quality": 7,
+          "higher_low": 7.033057851239672
+        },
+        "score": 8.5
+      },
+      "components": {
+        "fundamentals": 5,
+        "valuation": 5,
+        "catalyst_transmission": 5,
+        "cycle_quality": 8.5,
+        "pre_move_stage": 9,
+        "institutional_proxy": 5.38,
+        "entry_quality": 7.08,
+        "risk_reward": 7.3,
+        "portfolio_fit": 5,
+        "liquidity": 9,
+        "opportunity_cost": 5
+      },
+      "missing_deep_analysis": [
+        "fundamentals",
+        "valuation",
+        "sharia_verification"
+      ],
+      "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
+      "rank": 24,
+      "previous_rank": 24,
+      "rank_change": 0,
+      "execution_plan": {
+        "status": "WATCH",
+        "reference_close": 0.28,
+        "entry_zone": [
+          0.27,
+          0.28
+        ],
+        "invalidation": 0.24,
+        "risk_from_low_pct": 10.4,
+        "day_extension": 0.125,
+        "sizing": {
+          "probe_pct_of_target": 0,
+          "core_add_pct": 0,
+          "reserve_pct": 100
+        },
+        "rules": [
+          "do_not_chase_above_entry_zone",
+          "cancel_if_invalidation_breaks_on_confirmed_close",
+          "position_size_must_respect_portfolio_risk_budget"
+        ]
+      }
+    },
+    {
+      "symbol": "SVCE",
+      "score": 62.93,
+      "raw_score": 62.93,
+      "penalty": 0,
+      "action": "PRE_MOVE_WATCH",
+      "stage": "pre_move_watch",
+      "discovery_score": 6.09,
+      "gates": {
+        "sharia_pass": true,
+        "fundamental_verified": true,
+        "valuation_verified": true,
+        "execution_ready": true
+      },
+      "sharia_status": "compliant",
+      "history_cycle": {
+        "symbol": "SVCE",
+        "current_session_present": true,
+        "freshness": "current_session",
+        "sessions_available": 60,
+        "native_sessions": 54,
+        "external_validated_sessions": 6,
+        "provenance": "hybrid_validated_external_plus_v4",
+        "status": "complete",
+        "confidence_pct": 100,
+        "components": {
+          "weekly_structure": 9.822695035460995,
+          "breakout_strength": 3.7218045112781963,
+          "volume_asymmetry": 6.384997626333432,
+          "retest_quality": 7,
+          "higher_low": 3
+        },
+        "score": 6.3
+      },
+      "components": {
+        "fundamentals": 6.8,
+        "valuation": 5.8,
+        "catalyst_transmission": 6.2,
+        "cycle_quality": 6.3,
+        "pre_move_stage": 9,
+        "institutional_proxy": 4.54,
+        "entry_quality": 6.44,
+        "risk_reward": 6.09,
+        "portfolio_fit": 5,
+        "liquidity": 8,
+        "opportunity_cost": 5
+      },
+      "missing_deep_analysis": [],
+      "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
+      "rank": 25,
+      "previous_rank": 15,
+      "rank_change": -10,
+      "execution_plan": {
+        "status": "WATCH",
+        "reference_close": 8.97,
+        "entry_zone": [
+          8.84,
+          8.97
+        ],
+        "invalidation": 8.44,
+        "risk_from_low_pct": 4.71,
+        "day_extension": 0.227,
+        "sizing": {
+          "probe_pct_of_target": 0,
+          "core_add_pct": 0,
+          "reserve_pct": 100
+        },
+        "rules": [
+          "do_not_chase_above_entry_zone",
+          "cancel_if_invalidation_breaks_on_confirmed_close",
+          "position_size_must_respect_portfolio_risk_budget"
+        ]
+      }
+    },
+    {
+      "symbol": "CCAP",
+      "score": 62.68,
+      "raw_score": 62.68,
+      "penalty": 0,
+      "action": "PRE_MOVE_WATCH",
+      "stage": "pre_move_watch",
+      "discovery_score": 8.04,
+      "gates": {
+        "sharia_pass": false,
+        "fundamental_verified": false,
+        "valuation_verified": false,
+        "execution_ready": false
+      },
+      "sharia_status": "pending_verification",
+      "history_cycle": {
+        "symbol": "CCAP",
+        "current_session_present": true,
+        "freshness": "current_session",
+        "sessions_available": 59,
+        "native_sessions": 54,
+        "external_validated_sessions": 5,
+        "provenance": "hybrid_validated_external_plus_v4",
+        "status": "complete",
+        "confidence_pct": 100,
+        "components": {
+          "weekly_structure": 8.70106761565836,
+          "breakout_strength": 2.927999999999999,
+          "volume_asymmetry": 5.844945477776318,
+          "retest_quality": 7,
+          "higher_low": 3
+        },
+        "score": 5.8
+      },
+      "components": {
+        "fundamentals": 5,
+        "valuation": 5,
+        "catalyst_transmission": 5,
+        "cycle_quality": 5.8,
+        "pre_move_stage": 9,
+        "institutional_proxy": 6.71,
+        "entry_quality": 7.33,
+        "risk_reward": 8.04,
+        "portfolio_fit": 5,
+        "liquidity": 10,
+        "opportunity_cost": 5
+      },
+      "missing_deep_analysis": [
+        "fundamentals",
+        "valuation",
+        "sharia_verification"
+      ],
+      "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
+      "rank": 26,
+      "previous_rank": 17,
+      "rank_change": -9,
+      "execution_plan": {
+        "status": "WATCH",
+        "reference_close": 5.88,
+        "entry_zone": [
+          5.79,
+          5.88
+        ],
+        "invalidation": 5.53,
+        "risk_from_low_pct": 4.71,
+        "day_extension": 0.4,
         "sizing": {
           "probe_pct_of_target": 0,
           "core_add_pct": 0,
@@ -2746,8 +2660,8 @@
     },
     {
       "symbol": "IRON",
-      "score": 62.4,
-      "raw_score": 62.4,
+      "score": 62.67,
+      "raw_score": 62.67,
       "penalty": 0,
       "action": "PRE_MOVE_WATCH",
       "stage": "confirming",
@@ -2770,22 +2684,22 @@
         "status": "complete",
         "confidence_pct": 100,
         "components": {
-          "weekly_structure": 9.567590260285481,
-          "breakout_strength": 5.854353132628157,
-          "volume_asymmetry": 6.353155949912543,
+          "weekly_structure": 9.836272040302276,
+          "breakout_strength": 5.968266883645241,
+          "volume_asymmetry": 6.977293401967515,
           "retest_quality": 7,
           "higher_low": 3
         },
-        "score": 6.7
+        "score": 6.9
       },
       "components": {
         "fundamentals": 5,
         "valuation": 5,
         "catalyst_transmission": 5,
-        "cycle_quality": 6.7,
+        "cycle_quality": 6.9,
         "pre_move_stage": 7,
         "institutional_proxy": 8.7,
-        "entry_quality": 7.94,
+        "entry_quality": 8,
         "risk_reward": 7.23,
         "portfolio_fit": 5,
         "liquidity": 8,
@@ -2797,19 +2711,19 @@
         "sharia_verification"
       ],
       "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
-      "rank": 30,
-      "previous_rank": null,
-      "rank_change": null,
+      "rank": 27,
+      "previous_rank": 30,
+      "rank_change": 3,
       "execution_plan": {
         "status": "WATCH",
-        "reference_close": 25.18,
+        "reference_close": 25.26,
         "entry_zone": [
-          24.8,
-          25.18
+          24.88,
+          25.26
         ],
-        "invalidation": 23.69,
+        "invalidation": 23.76,
         "risk_from_low_pct": 4.71,
-        "day_extension": 0.933,
+        "day_extension": 1,
         "sizing": {
           "probe_pct_of_target": 0,
           "core_add_pct": 0,
@@ -2823,13 +2737,13 @@
       }
     },
     {
-      "symbol": "ICFC",
-      "score": 62.36,
-      "raw_score": 62.36,
+      "symbol": "COPR",
+      "score": 62.26,
+      "raw_score": 62.26,
       "penalty": 0,
       "action": "PRE_MOVE_WATCH",
       "stage": "pre_move_watch",
-      "discovery_score": 7.36,
+      "discovery_score": 6.91,
       "gates": {
         "sharia_pass": false,
         "fundamental_verified": false,
@@ -2838,7 +2752,7 @@
       },
       "sharia_status": "pending_verification",
       "history_cycle": {
-        "symbol": "ICFC",
+        "symbol": "COPR",
         "current_session_present": true,
         "freshness": "current_session",
         "sessions_available": 60,
@@ -2848,23 +2762,23 @@
         "status": "complete",
         "confidence_pct": 100,
         "components": {
-          "weekly_structure": 7.686567164179099,
-          "breakout_strength": 6.338080959520237,
-          "volume_asymmetry": 3.173691400075664,
+          "weekly_structure": 10,
+          "breakout_strength": 7.848837209302331,
+          "volume_asymmetry": 8.223882595693503,
           "retest_quality": 7,
-          "higher_low": 10
+          "higher_low": 9.133514986376017
         },
-        "score": 6.7
+        "score": 8.5
       },
       "components": {
         "fundamentals": 5,
         "valuation": 5,
         "catalyst_transmission": 5,
-        "cycle_quality": 6.7,
+        "cycle_quality": 8.5,
         "pre_move_stage": 9,
-        "institutional_proxy": 5.86,
-        "entry_quality": 8.12,
-        "risk_reward": 7.36,
+        "institutional_proxy": 4.86,
+        "entry_quality": 7.47,
+        "risk_reward": 6.91,
         "portfolio_fit": 5,
         "liquidity": 8,
         "opportunity_cost": 5
@@ -2875,19 +2789,97 @@
         "sharia_verification"
       ],
       "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
-      "rank": 31,
+      "rank": 28,
       "previous_rank": null,
       "rank_change": null,
       "execution_plan": {
         "status": "WATCH",
-        "reference_close": 27.7,
+        "reference_close": 0.47,
         "entry_zone": [
-          26.5,
-          27.31
+          0.45,
+          0.46
         ],
-        "invalidation": 23.36,
-        "risk_from_low_pct": 13.44,
-        "day_extension": 0.923,
+        "invalidation": 0.42,
+        "risk_from_low_pct": 6.72,
+        "day_extension": 0.471,
+        "sizing": {
+          "probe_pct_of_target": 0,
+          "core_add_pct": 0,
+          "reserve_pct": 100
+        },
+        "rules": [
+          "do_not_chase_above_entry_zone",
+          "cancel_if_invalidation_breaks_on_confirmed_close",
+          "position_size_must_respect_portfolio_risk_budget"
+        ]
+      }
+    },
+    {
+      "symbol": "EAST",
+      "score": 62.04,
+      "raw_score": 62.04,
+      "penalty": 0,
+      "action": "PRE_MOVE_WATCH",
+      "stage": "confirming",
+      "discovery_score": 7.76,
+      "gates": {
+        "sharia_pass": false,
+        "fundamental_verified": false,
+        "valuation_verified": false,
+        "execution_ready": false
+      },
+      "sharia_status": "non_compliant",
+      "history_cycle": {
+        "symbol": "EAST",
+        "current_session_present": true,
+        "freshness": "current_session",
+        "sessions_available": 59,
+        "native_sessions": 54,
+        "external_validated_sessions": 5,
+        "provenance": "hybrid_validated_external_plus_v4",
+        "status": "complete",
+        "confidence_pct": 100,
+        "components": {
+          "weekly_structure": 6.138359067514383,
+          "breakout_strength": 4.394250513347019,
+          "volume_asymmetry": 10,
+          "retest_quality": 7,
+          "higher_low": 6.329754601226995
+        },
+        "score": 6.8
+      },
+      "components": {
+        "fundamentals": 5,
+        "valuation": 5,
+        "catalyst_transmission": 5,
+        "cycle_quality": 6.8,
+        "pre_move_stage": 7,
+        "institutional_proxy": 8.8,
+        "entry_quality": 6.17,
+        "risk_reward": 7.76,
+        "portfolio_fit": 5,
+        "liquidity": 10,
+        "opportunity_cost": 5
+      },
+      "missing_deep_analysis": [
+        "fundamentals",
+        "valuation",
+        "sharia_verification"
+      ],
+      "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
+      "rank": 29,
+      "previous_rank": 20,
+      "rank_change": -9,
+      "execution_plan": {
+        "status": "WATCH",
+        "reference_close": 33.5,
+        "entry_zone": [
+          33,
+          33.5
+        ],
+        "invalidation": 30.63,
+        "risk_from_low_pct": 7.74,
+        "day_extension": 0.067,
         "sizing": {
           "probe_pct_of_target": 0,
           "core_add_pct": 0,
@@ -2902,8 +2894,8 @@
     },
     {
       "symbol": "EMFD",
-      "score": 61.91,
-      "raw_score": 61.91,
+      "score": 61.89,
+      "raw_score": 61.89,
       "penalty": 0,
       "action": "DEEP_ANALYSIS_REQUIRED",
       "stage": "pre_move_watch",
@@ -2927,21 +2919,21 @@
         "confidence_pct": 100,
         "components": {
           "weekly_structure": 10,
-          "breakout_strength": 5.410156249999992,
-          "volume_asymmetry": 5.006166390795056,
+          "breakout_strength": 5,
+          "volume_asymmetry": 5.196102093729442,
           "retest_quality": 7,
           "higher_low": 6.735294117647056
         },
-        "score": 7
+        "score": 6.9
       },
       "components": {
         "fundamentals": 5,
         "valuation": 5,
         "catalyst_transmission": 5,
-        "cycle_quality": 7,
+        "cycle_quality": 6.9,
         "pre_move_stage": 9,
         "institutional_proxy": 5.68,
-        "entry_quality": 7.03,
+        "entry_quality": 7.11,
         "risk_reward": 7.51,
         "portfolio_fit": 5,
         "liquidity": 9,
@@ -2953,19 +2945,253 @@
         "sharia_verification"
       ],
       "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
-      "rank": 32,
-      "previous_rank": 17,
-      "rank_change": -15,
+      "rank": 30,
+      "previous_rank": 32,
+      "rank_change": 2,
       "execution_plan": {
         "status": "WATCH",
-        "reference_close": 12.95,
+        "reference_close": 12.8,
         "entry_zone": [
-          12.75,
-          12.95
+          12.56,
+          12.8
         ],
-        "invalidation": 12.06,
-        "risk_from_low_pct": 5.69,
-        "day_extension": 0.067,
+        "invalidation": 11.99,
+        "risk_from_low_pct": 4.71,
+        "day_extension": 0.147,
+        "sizing": {
+          "probe_pct_of_target": 0,
+          "core_add_pct": 0,
+          "reserve_pct": 100
+        },
+        "rules": [
+          "do_not_chase_above_entry_zone",
+          "cancel_if_invalidation_breaks_on_confirmed_close",
+          "position_size_must_respect_portfolio_risk_budget"
+        ]
+      }
+    },
+    {
+      "symbol": "ICID",
+      "score": 61.51,
+      "raw_score": 61.51,
+      "penalty": 0,
+      "action": "DEEP_ANALYSIS_REQUIRED",
+      "stage": "confirming",
+      "discovery_score": 7.47,
+      "gates": {
+        "sharia_pass": false,
+        "fundamental_verified": false,
+        "valuation_verified": false,
+        "execution_ready": false
+      },
+      "sharia_status": "pending_verification",
+      "history_cycle": {
+        "symbol": "ICID",
+        "current_session_present": true,
+        "freshness": "current_session",
+        "sessions_available": 59,
+        "native_sessions": 54,
+        "external_validated_sessions": 5,
+        "provenance": "hybrid_validated_external_plus_v4",
+        "status": "complete",
+        "confidence_pct": 100,
+        "components": {
+          "weekly_structure": 9.475853945818606,
+          "breakout_strength": 6.316550925925925,
+          "volume_asymmetry": 10,
+          "retest_quality": 7,
+          "higher_low": 6.0606060606060606
+        },
+        "score": 7.9
+      },
+      "components": {
+        "fundamentals": 5,
+        "valuation": 5,
+        "catalyst_transmission": 5,
+        "cycle_quality": 7.9,
+        "pre_move_stage": 7,
+        "institutional_proxy": 7.34,
+        "entry_quality": 7.11,
+        "risk_reward": 7.47,
+        "portfolio_fit": 5,
+        "liquidity": 6,
+        "opportunity_cost": 5
+      },
+      "missing_deep_analysis": [
+        "fundamentals",
+        "valuation",
+        "sharia_verification"
+      ],
+      "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
+      "rank": 31,
+      "previous_rank": 43,
+      "rank_change": 12,
+      "execution_plan": {
+        "status": "WATCH",
+        "reference_close": 17.93,
+        "entry_zone": [
+          17.52,
+          17.93
+        ],
+        "invalidation": 16.73,
+        "risk_from_low_pct": 4.71,
+        "day_extension": 0.341,
+        "sizing": {
+          "probe_pct_of_target": 0,
+          "core_add_pct": 0,
+          "reserve_pct": 100
+        },
+        "rules": [
+          "do_not_chase_above_entry_zone",
+          "cancel_if_invalidation_breaks_on_confirmed_close",
+          "position_size_must_respect_portfolio_risk_budget"
+        ]
+      }
+    },
+    {
+      "symbol": "MHOT",
+      "score": 60.56,
+      "raw_score": 60.56,
+      "penalty": 0,
+      "action": "DEEP_ANALYSIS_REQUIRED",
+      "stage": "pre_move_watch",
+      "discovery_score": 6.79,
+      "gates": {
+        "sharia_pass": false,
+        "fundamental_verified": false,
+        "valuation_verified": false,
+        "execution_ready": false
+      },
+      "sharia_status": "pending_verification",
+      "history_cycle": {
+        "symbol": "MHOT",
+        "current_session_present": true,
+        "freshness": "current_session",
+        "sessions_available": 58,
+        "native_sessions": 54,
+        "external_validated_sessions": 4,
+        "provenance": "hybrid_validated_external_plus_v4",
+        "status": "complete",
+        "confidence_pct": 100,
+        "components": {
+          "weekly_structure": 10,
+          "breakout_strength": 5.2168525402726065,
+          "volume_asymmetry": 6.88011285387001,
+          "retest_quality": 7,
+          "higher_low": 6.658338960162053
+        },
+        "score": 7.3
+      },
+      "components": {
+        "fundamentals": 5,
+        "valuation": 5,
+        "catalyst_transmission": 5,
+        "cycle_quality": 7.3,
+        "pre_move_stage": 9,
+        "institutional_proxy": 5.54,
+        "entry_quality": 7.23,
+        "risk_reward": 6.79,
+        "portfolio_fit": 5,
+        "liquidity": 6,
+        "opportunity_cost": 5
+      },
+      "missing_deep_analysis": [
+        "fundamentals",
+        "valuation",
+        "sharia_verification"
+      ],
+      "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
+      "rank": 32,
+      "previous_rank": null,
+      "rank_change": null,
+      "execution_plan": {
+        "status": "WATCH",
+        "reference_close": 16.24,
+        "entry_zone": [
+          15.84,
+          16.24
+        ],
+        "invalidation": 15.13,
+        "risk_from_low_pct": 4.71,
+        "day_extension": 0.4,
+        "sizing": {
+          "probe_pct_of_target": 0,
+          "core_add_pct": 0,
+          "reserve_pct": 100
+        },
+        "rules": [
+          "do_not_chase_above_entry_zone",
+          "cancel_if_invalidation_breaks_on_confirmed_close",
+          "position_size_must_respect_portfolio_risk_budget"
+        ]
+      }
+    },
+    {
+      "symbol": "WKOL",
+      "score": 60.38,
+      "raw_score": 60.38,
+      "penalty": 0,
+      "action": "DEEP_ANALYSIS_REQUIRED",
+      "stage": "confirming",
+      "discovery_score": 6.8,
+      "gates": {
+        "sharia_pass": false,
+        "fundamental_verified": false,
+        "valuation_verified": false,
+        "execution_ready": false
+      },
+      "sharia_status": "pending_verification",
+      "history_cycle": {
+        "symbol": "WKOL",
+        "current_session_present": true,
+        "freshness": "current_session",
+        "sessions_available": 58,
+        "native_sessions": 54,
+        "external_validated_sessions": 4,
+        "provenance": "hybrid_validated_external_plus_v4",
+        "status": "complete",
+        "confidence_pct": 100,
+        "components": {
+          "weekly_structure": 9.77531857813549,
+          "breakout_strength": 5.366279069767446,
+          "volume_asymmetry": 6.005005105995546,
+          "retest_quality": 7,
+          "higher_low": 6.340178515698142
+        },
+        "score": 7.1
+      },
+      "components": {
+        "fundamentals": 5,
+        "valuation": 5,
+        "catalyst_transmission": 5,
+        "cycle_quality": 7.1,
+        "pre_move_stage": 7,
+        "institutional_proxy": 7.54,
+        "entry_quality": 7.14,
+        "risk_reward": 6.8,
+        "portfolio_fit": 5,
+        "liquidity": 7,
+        "opportunity_cost": 5
+      },
+      "missing_deep_analysis": [
+        "fundamentals",
+        "valuation",
+        "sharia_verification"
+      ],
+      "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
+      "rank": 33,
+      "previous_rank": null,
+      "rank_change": null,
+      "execution_plan": {
+        "status": "WATCH",
+        "reference_close": 173.8,
+        "entry_zone": [
+          171.19,
+          173.8
+        ],
+        "invalidation": 163.49,
+        "risk_from_low_pct": 4.71,
+        "day_extension": 0.603,
         "sizing": {
           "probe_pct_of_target": 0,
           "core_add_pct": 0,
@@ -2980,12 +3206,12 @@
     },
     {
       "symbol": "SWDY",
-      "score": 61.86,
-      "raw_score": 61.86,
+      "score": 60.37,
+      "raw_score": 60.37,
       "penalty": 0,
       "action": "DEEP_ANALYSIS_REQUIRED",
       "stage": "pre_move_watch",
-      "discovery_score": 7.44,
+      "discovery_score": 7.3,
       "gates": {
         "sharia_pass": false,
         "fundamental_verified": false,
@@ -3004,103 +3230,25 @@
         "status": "complete",
         "confidence_pct": 100,
         "components": {
-          "weekly_structure": 7.6754007929667445,
-          "breakout_strength": 5.040915163660653,
-          "volume_asymmetry": 5.950899584807011,
+          "weekly_structure": 6.751422168591628,
+          "breakout_strength": 4.649298597194388,
+          "volume_asymmetry": 6.217940798317262,
           "retest_quality": 7,
           "higher_low": 6.412099956159584
         },
-        "score": 6.5
+        "score": 6.2
       },
       "components": {
         "fundamentals": 5,
         "valuation": 5,
         "catalyst_transmission": 5,
-        "cycle_quality": 6.5,
+        "cycle_quality": 6.2,
         "pre_move_stage": 9,
-        "institutional_proxy": 5.95,
-        "entry_quality": 7.66,
-        "risk_reward": 7.44,
+        "institutional_proxy": 6.23,
+        "entry_quality": 6.46,
+        "risk_reward": 7.3,
         "portfolio_fit": 5,
         "liquidity": 8,
-        "opportunity_cost": 5
-      },
-      "missing_deep_analysis": [
-        "fundamentals",
-        "valuation",
-        "sharia_verification"
-      ],
-      "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
-      "rank": 33,
-      "previous_rank": 20,
-      "rank_change": -13,
-      "execution_plan": {
-        "status": "WATCH",
-        "reference_close": 119.9,
-        "entry_zone": [
-          117.51,
-          119.9
-        ],
-        "invalidation": 111.78,
-        "risk_from_low_pct": 5.13,
-        "day_extension": 0.667,
-        "sizing": {
-          "probe_pct_of_target": 0,
-          "core_add_pct": 0,
-          "reserve_pct": 100
-        },
-        "rules": [
-          "do_not_chase_above_entry_zone",
-          "cancel_if_invalidation_breaks_on_confirmed_close",
-          "position_size_must_respect_portfolio_risk_budget"
-        ]
-      }
-    },
-    {
-      "symbol": "ACAMD",
-      "score": 61.28,
-      "raw_score": 61.28,
-      "penalty": 0,
-      "action": "DEEP_ANALYSIS_REQUIRED",
-      "stage": "pre_move_watch",
-      "discovery_score": 6.51,
-      "gates": {
-        "sharia_pass": false,
-        "fundamental_verified": false,
-        "valuation_verified": false,
-        "execution_ready": false
-      },
-      "sharia_status": "pending_verification",
-      "history_cycle": {
-        "symbol": "ACAMD",
-        "current_session_present": true,
-        "freshness": "current_session",
-        "sessions_available": 60,
-        "native_sessions": 54,
-        "external_validated_sessions": 6,
-        "provenance": "hybrid_validated_external_plus_v4",
-        "status": "complete",
-        "confidence_pct": 100,
-        "components": {
-          "weekly_structure": 10,
-          "breakout_strength": 6.076923076923073,
-          "volume_asymmetry": 5.06567716727032,
-          "retest_quality": 7,
-          "higher_low": 6.401069518716573
-        },
-        "score": 7.1
-      },
-      "components": {
-        "fundamentals": 5,
-        "valuation": 5,
-        "catalyst_transmission": 5,
-        "cycle_quality": 7.1,
-        "pre_move_stage": 9,
-        "institutional_proxy": 5.58,
-        "entry_quality": 7.56,
-        "risk_reward": 6.51,
-        "portfolio_fit": 5,
-        "liquidity": 9,
         "opportunity_cost": 5
       },
       "missing_deep_analysis": [
@@ -3110,173 +3258,18 @@
       ],
       "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
       "rank": 34,
-      "previous_rank": null,
-      "rank_change": null,
+      "previous_rank": 33,
+      "rank_change": -1,
       "execution_plan": {
         "status": "WATCH",
-        "reference_close": 2.01,
+        "reference_close": 118.56,
         "entry_zone": [
-          1.96,
-          2.01
+          116.78,
+          118.56
         ],
-        "invalidation": 1.87,
+        "invalidation": 111.53,
         "risk_from_low_pct": 4.71,
-        "day_extension": 0.667,
-        "sizing": {
-          "probe_pct_of_target": 0,
-          "core_add_pct": 0,
-          "reserve_pct": 100
-        },
-        "rules": [
-          "do_not_chase_above_entry_zone",
-          "cancel_if_invalidation_breaks_on_confirmed_close",
-          "position_size_must_respect_portfolio_risk_budget"
-        ]
-      }
-    },
-    {
-      "symbol": "KABO",
-      "score": 61.25,
-      "raw_score": 61.25,
-      "penalty": 0,
-      "action": "DEEP_ANALYSIS_REQUIRED",
-      "stage": "confirming",
-      "discovery_score": 7.45,
-      "gates": {
-        "sharia_pass": false,
-        "fundamental_verified": false,
-        "valuation_verified": false,
-        "execution_ready": false
-      },
-      "sharia_status": "pending_verification",
-      "history_cycle": {
-        "symbol": "KABO",
-        "current_session_present": true,
-        "freshness": "current_session",
-        "sessions_available": 59,
-        "native_sessions": 54,
-        "external_validated_sessions": 5,
-        "provenance": "hybrid_validated_external_plus_v4",
-        "status": "complete",
-        "confidence_pct": 100,
-        "components": {
-          "weekly_structure": 7.58064516129032,
-          "breakout_strength": 6.129032258064515,
-          "volume_asymmetry": 5.983840512675343,
-          "retest_quality": 7,
-          "higher_low": 7.493598862019913
-        },
-        "score": 6.8
-      },
-      "components": {
-        "fundamentals": 5,
-        "valuation": 5,
-        "catalyst_transmission": 5,
-        "cycle_quality": 6.8,
-        "pre_move_stage": 7,
-        "institutional_proxy": 7.29,
-        "entry_quality": 7.11,
-        "risk_reward": 7.45,
-        "portfolio_fit": 5,
-        "liquidity": 9,
-        "opportunity_cost": 5
-      },
-      "missing_deep_analysis": [
-        "fundamentals",
-        "valuation",
-        "sharia_verification"
-      ],
-      "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
-      "rank": 35,
-      "previous_rank": null,
-      "rank_change": null,
-      "execution_plan": {
-        "status": "WATCH",
-        "reference_close": 8,
-        "entry_zone": [
-          7.85,
-          8
-        ],
-        "invalidation": 7.44,
-        "risk_from_low_pct": 5.53,
-        "day_extension": 0.125,
-        "sizing": {
-          "probe_pct_of_target": 0,
-          "core_add_pct": 0,
-          "reserve_pct": 100
-        },
-        "rules": [
-          "do_not_chase_above_entry_zone",
-          "cancel_if_invalidation_breaks_on_confirmed_close",
-          "position_size_must_respect_portfolio_risk_budget"
-        ]
-      }
-    },
-    {
-      "symbol": "GBCO",
-      "score": 61.23,
-      "raw_score": 61.23,
-      "penalty": 0,
-      "action": "DEEP_ANALYSIS_REQUIRED",
-      "stage": "pre_move_watch",
-      "discovery_score": 4.93,
-      "gates": {
-        "sharia_pass": false,
-        "fundamental_verified": true,
-        "valuation_verified": false,
-        "execution_ready": false
-      },
-      "sharia_status": "non_compliant",
-      "history_cycle": {
-        "symbol": "GBCO",
-        "current_session_present": true,
-        "freshness": "current_session",
-        "sessions_available": 59,
-        "native_sessions": 54,
-        "external_validated_sessions": 5,
-        "provenance": "hybrid_validated_external_plus_v4",
-        "status": "complete",
-        "confidence_pct": 100,
-        "components": {
-          "weekly_structure": 7.128440366972466,
-          "breakout_strength": 4.6133451171011925,
-          "volume_asymmetry": 6.23962699662371,
-          "retest_quality": 7,
-          "higher_low": 6.199530516431922
-        },
-        "score": 6.3
-      },
-      "components": {
-        "fundamentals": 7.5,
-        "valuation": 5,
-        "catalyst_transmission": 7,
-        "cycle_quality": 6.3,
-        "pre_move_stage": 9,
-        "institutional_proxy": 4.55,
-        "entry_quality": 5.48,
-        "risk_reward": 4.93,
-        "portfolio_fit": 5,
-        "liquidity": 8,
-        "opportunity_cost": 5
-      },
-      "missing_deep_analysis": [
-        "valuation",
-        "sharia_verification"
-      ],
-      "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
-      "rank": 36,
-      "previous_rank": 21,
-      "rank_change": -15,
-      "execution_plan": {
-        "status": "WATCH",
-        "reference_close": 22.38,
-        "entry_zone": [
-          22.04,
-          22.38
-        ],
-        "invalidation": 21.05,
-        "risk_from_low_pct": 4.71,
-        "day_extension": 0.4,
+        "day_extension": 0.035,
         "sizing": {
           "probe_pct_of_target": 0,
           "core_add_pct": 0,
@@ -3291,12 +3284,12 @@
     },
     {
       "symbol": "MPRC",
-      "score": 61.03,
-      "raw_score": 61.03,
+      "score": 60.28,
+      "raw_score": 60.28,
       "penalty": 0,
       "action": "DEEP_ANALYSIS_REQUIRED",
       "stage": "pre_move_watch",
-      "discovery_score": 6.62,
+      "discovery_score": 6.61,
       "gates": {
         "sharia_pass": false,
         "fundamental_verified": false,
@@ -3316,22 +3309,100 @@
         "confidence_pct": 100,
         "components": {
           "weekly_structure": 10,
-          "breakout_strength": 5.5072463768115965,
-          "volume_asymmetry": 9.250160933022892,
+          "breakout_strength": 5.01811594202898,
+          "volume_asymmetry": 9.336412916863795,
           "retest_quality": 7,
           "higher_low": 6.282369146005513
         },
-        "score": 7.8
+        "score": 7.7
       },
       "components": {
         "fundamentals": 5,
         "valuation": 5,
         "catalyst_transmission": 5,
-        "cycle_quality": 7.8,
+        "cycle_quality": 7.7,
         "pre_move_stage": 9,
-        "institutional_proxy": 4.61,
-        "entry_quality": 8.06,
-        "risk_reward": 6.62,
+        "institutional_proxy": 4.53,
+        "entry_quality": 7.17,
+        "risk_reward": 6.61,
+        "portfolio_fit": 5,
+        "liquidity": 7,
+        "opportunity_cost": 5
+      },
+      "missing_deep_analysis": [
+        "fundamentals",
+        "valuation",
+        "sharia_verification"
+      ],
+      "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
+      "rank": 35,
+      "previous_rank": 37,
+      "rank_change": 2,
+      "execution_plan": {
+        "status": "WATCH",
+        "reference_close": 38.66,
+        "entry_zone": [
+          37.63,
+          38.66
+        ],
+        "invalidation": 35.75,
+        "risk_from_low_pct": 5.24,
+        "day_extension": 0.46,
+        "sizing": {
+          "probe_pct_of_target": 0,
+          "core_add_pct": 0,
+          "reserve_pct": 100
+        },
+        "rules": [
+          "do_not_chase_above_entry_zone",
+          "cancel_if_invalidation_breaks_on_confirmed_close",
+          "position_size_must_respect_portfolio_risk_budget"
+        ]
+      }
+    },
+    {
+      "symbol": "QNBE",
+      "score": 60.14,
+      "raw_score": 60.14,
+      "penalty": 0,
+      "action": "DEEP_ANALYSIS_REQUIRED",
+      "stage": "confirming",
+      "discovery_score": 7.57,
+      "gates": {
+        "sharia_pass": false,
+        "fundamental_verified": false,
+        "valuation_verified": false,
+        "execution_ready": false
+      },
+      "sharia_status": "pending_verification",
+      "history_cycle": {
+        "symbol": "QNBE",
+        "current_session_present": true,
+        "freshness": "current_session",
+        "sessions_available": 54,
+        "native_sessions": 54,
+        "external_validated_sessions": 0,
+        "provenance": "v4_native",
+        "status": "complete",
+        "confidence_pct": 100,
+        "components": {
+          "weekly_structure": 7.557142857142853,
+          "breakout_strength": 5.510007022471912,
+          "volume_asymmetry": 4.575854989538745,
+          "retest_quality": 7,
+          "higher_low": 6.602243471864655
+        },
+        "score": 6.3
+      },
+      "components": {
+        "fundamentals": 5,
+        "valuation": 5,
+        "catalyst_transmission": 5,
+        "cycle_quality": 6.3,
+        "pre_move_stage": 7,
+        "institutional_proxy": 6.92,
+        "entry_quality": 7.51,
+        "risk_reward": 7.57,
         "portfolio_fit": 5,
         "liquidity": 6,
         "opportunity_cost": 5
@@ -3342,19 +3413,19 @@
         "sharia_verification"
       ],
       "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
-      "rank": 37,
+      "rank": 36,
       "previous_rank": null,
       "rank_change": null,
       "execution_plan": {
         "status": "WATCH",
-        "reference_close": 39.2,
+        "reference_close": 57.79,
         "entry_zone": [
-          38.12,
-          39.2
+          56.32,
+          57.79
         ],
-        "invalidation": 35.76,
-        "risk_from_low_pct": 6.58,
-        "day_extension": 1,
+        "invalidation": 53.79,
+        "risk_from_low_pct": 4.71,
+        "day_extension": 0.744,
         "sizing": {
           "probe_pct_of_target": 0,
           "core_add_pct": 0,
@@ -3369,12 +3440,12 @@
     },
     {
       "symbol": "SDTI",
-      "score": 60.42,
-      "raw_score": 60.42,
+      "score": 60.14,
+      "raw_score": 60.14,
       "penalty": 0,
       "action": "DEEP_ANALYSIS_REQUIRED",
       "stage": "pre_move_watch",
-      "discovery_score": 6.08,
+      "discovery_score": 6.06,
       "gates": {
         "sharia_pass": false,
         "fundamental_verified": false,
@@ -3394,8 +3465,8 @@
         "confidence_pct": 100,
         "components": {
           "weekly_structure": 10,
-          "breakout_strength": 8.063834780567944,
-          "volume_asymmetry": 8.190515359414855,
+          "breakout_strength": 7.809199718375971,
+          "volume_asymmetry": 8.28702544000254,
           "retest_quality": 7,
           "higher_low": 7.031982149497956
         },
@@ -3407,9 +3478,9 @@
         "catalyst_transmission": 5,
         "cycle_quality": 8.2,
         "pre_move_stage": 9,
-        "institutional_proxy": 4.78,
-        "entry_quality": 6.97,
-        "risk_reward": 6.08,
+        "institutional_proxy": 4.71,
+        "entry_quality": 6.76,
+        "risk_reward": 6.06,
         "portfolio_fit": 5,
         "liquidity": 8,
         "opportunity_cost": 5
@@ -3420,19 +3491,19 @@
         "sharia_verification"
       ],
       "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
-      "rank": 38,
-      "previous_rank": null,
-      "rank_change": null,
+      "rank": 37,
+      "previous_rank": 38,
+      "rank_change": 1,
       "execution_plan": {
         "status": "WATCH",
-        "reference_close": 92.68,
+        "reference_close": 92.06,
         "entry_zone": [
           90.62,
-          92.68
+          92.06
         ],
-        "invalidation": 82.46,
-        "risk_from_low_pct": 9.89,
-        "day_extension": 0.227,
+        "invalidation": 82.45,
+        "risk_from_low_pct": 9.91,
+        "day_extension": 0.02,
         "sizing": {
           "probe_pct_of_target": 0,
           "core_add_pct": 0,
@@ -3447,12 +3518,12 @@
     },
     {
       "symbol": "CIRA",
-      "score": 60.37,
-      "raw_score": 60.37,
+      "score": 60.11,
+      "raw_score": 60.11,
       "penalty": 0,
       "action": "DEEP_ANALYSIS_REQUIRED",
       "stage": "pre_move_watch",
-      "discovery_score": 6.79,
+      "discovery_score": 6.72,
       "gates": {
         "sharia_pass": false,
         "fundamental_verified": false,
@@ -3473,7 +3544,7 @@
         "components": {
           "weekly_structure": 8.243243243243246,
           "breakout_strength": 4.569009748589023,
-          "volume_asymmetry": 7.680284927790559,
+          "volume_asymmetry": 7.732954184709932,
           "retest_quality": 7,
           "higher_low": 6.182531097890753
         },
@@ -3485,9 +3556,9 @@
         "catalyst_transmission": 5,
         "cycle_quality": 6.8,
         "pre_move_stage": 9,
-        "institutional_proxy": 5.05,
+        "institutional_proxy": 4.8,
         "entry_quality": 7.88,
-        "risk_reward": 6.79,
+        "risk_reward": 6.72,
         "portfolio_fit": 5,
         "liquidity": 6,
         "opportunity_cost": 5
@@ -3498,9 +3569,9 @@
         "sharia_verification"
       ],
       "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
-      "rank": 39,
-      "previous_rank": 44,
-      "rank_change": 5,
+      "rank": 38,
+      "previous_rank": 39,
+      "rank_change": 1,
       "execution_plan": {
         "status": "WATCH",
         "reference_close": 38.5,
@@ -3524,325 +3595,13 @@
       }
     },
     {
-      "symbol": "ZMID",
-      "score": 60.23,
-      "raw_score": 60.23,
-      "penalty": 0,
-      "action": "DEEP_ANALYSIS_REQUIRED",
-      "stage": "pre_move_watch",
-      "discovery_score": 6.49,
-      "gates": {
-        "sharia_pass": false,
-        "fundamental_verified": false,
-        "valuation_verified": false,
-        "execution_ready": false
-      },
-      "sharia_status": "pending_verification",
-      "history_cycle": {
-        "symbol": "ZMID",
-        "current_session_present": true,
-        "freshness": "current_session",
-        "sessions_available": 60,
-        "native_sessions": 54,
-        "external_validated_sessions": 6,
-        "provenance": "hybrid_validated_external_plus_v4",
-        "status": "complete",
-        "confidence_pct": 100,
-        "components": {
-          "weekly_structure": 10,
-          "breakout_strength": 4.794721407624634,
-          "volume_asymmetry": 5.646532857082794,
-          "retest_quality": 7,
-          "higher_low": 6.779967159277506
-        },
-        "score": 7
-      },
-      "components": {
-        "fundamentals": 5,
-        "valuation": 5,
-        "catalyst_transmission": 5,
-        "cycle_quality": 7,
-        "pre_move_stage": 9,
-        "institutional_proxy": 4.27,
-        "entry_quality": 8.15,
-        "risk_reward": 6.49,
-        "portfolio_fit": 5,
-        "liquidity": 7,
-        "opportunity_cost": 5
-      },
-      "missing_deep_analysis": [
-        "fundamentals",
-        "valuation",
-        "sharia_verification"
-      ],
-      "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
-      "rank": 40,
-      "previous_rank": 28,
-      "rank_change": -12,
-      "execution_plan": {
-        "status": "WATCH",
-        "reference_close": 6.78,
-        "entry_zone": [
-          6.68,
-          6.78
-        ],
-        "invalidation": 6.38,
-        "risk_from_low_pct": 4.71,
-        "day_extension": 1,
-        "sizing": {
-          "probe_pct_of_target": 0,
-          "core_add_pct": 0,
-          "reserve_pct": 100
-        },
-        "rules": [
-          "do_not_chase_above_entry_zone",
-          "cancel_if_invalidation_breaks_on_confirmed_close",
-          "position_size_must_respect_portfolio_risk_budget"
-        ]
-      }
-    },
-    {
-      "symbol": "MICH",
-      "score": 60.04,
-      "raw_score": 60.04,
-      "penalty": 0,
-      "action": "DEEP_ANALYSIS_REQUIRED",
-      "stage": "pre_move_watch",
-      "discovery_score": 6.7,
-      "gates": {
-        "sharia_pass": false,
-        "fundamental_verified": false,
-        "valuation_verified": false,
-        "execution_ready": false
-      },
-      "sharia_status": "pending_verification",
-      "history_cycle": {
-        "symbol": "MICH",
-        "current_session_present": true,
-        "freshness": "current_session",
-        "sessions_available": 59,
-        "native_sessions": 54,
-        "external_validated_sessions": 5,
-        "provenance": "hybrid_validated_external_plus_v4",
-        "status": "complete",
-        "confidence_pct": 100,
-        "components": {
-          "weekly_structure": 7.408026755852841,
-          "breakout_strength": 5.1904243743199165,
-          "volume_asymmetry": 5.5573194682134295,
-          "retest_quality": 7,
-          "higher_low": 7.55107336635999
-        },
-        "score": 6.5
-      },
-      "components": {
-        "fundamentals": 5,
-        "valuation": 5,
-        "catalyst_transmission": 5,
-        "cycle_quality": 6.5,
-        "pre_move_stage": 9,
-        "institutional_proxy": 4.91,
-        "entry_quality": 8.06,
-        "risk_reward": 6.7,
-        "portfolio_fit": 5,
-        "liquidity": 6,
-        "opportunity_cost": 5
-      },
-      "missing_deep_analysis": [
-        "fundamentals",
-        "valuation",
-        "sharia_verification"
-      ],
-      "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
-      "rank": 41,
-      "previous_rank": null,
-      "rank_change": null,
-      "execution_plan": {
-        "status": "WATCH",
-        "reference_close": 46.2,
-        "entry_zone": [
-          44.63,
-          45.99
-        ],
-        "invalidation": 42.62,
-        "risk_from_low_pct": 4.71,
-        "day_extension": 1,
-        "sizing": {
-          "probe_pct_of_target": 0,
-          "core_add_pct": 0,
-          "reserve_pct": 100
-        },
-        "rules": [
-          "do_not_chase_above_entry_zone",
-          "cancel_if_invalidation_breaks_on_confirmed_close",
-          "position_size_must_respect_portfolio_risk_budget"
-        ]
-      }
-    },
-    {
-      "symbol": "ATQA",
-      "score": 59.72,
-      "raw_score": 59.72,
-      "penalty": 0,
-      "action": "DEEP_ANALYSIS_REQUIRED",
-      "stage": "pre_move_watch",
-      "discovery_score": 6.8,
-      "gates": {
-        "sharia_pass": false,
-        "fundamental_verified": false,
-        "valuation_verified": false,
-        "execution_ready": false
-      },
-      "sharia_status": "pending_verification",
-      "history_cycle": {
-        "symbol": "ATQA",
-        "current_session_present": true,
-        "freshness": "current_session",
-        "sessions_available": 60,
-        "native_sessions": 54,
-        "external_validated_sessions": 6,
-        "provenance": "hybrid_validated_external_plus_v4",
-        "status": "complete",
-        "confidence_pct": 100,
-        "components": {
-          "weekly_structure": 5.82135523613962,
-          "breakout_strength": 3.243243243243243,
-          "volume_asymmetry": 6.088596297394333,
-          "retest_quality": 7,
-          "higher_low": 3
-        },
-        "score": 5.2
-      },
-      "components": {
-        "fundamentals": 5,
-        "valuation": 5,
-        "catalyst_transmission": 5,
-        "cycle_quality": 5.2,
-        "pre_move_stage": 9,
-        "institutional_proxy": 6.36,
-        "entry_quality": 7,
-        "risk_reward": 6.8,
-        "portfolio_fit": 5,
-        "liquidity": 9,
-        "opportunity_cost": 5
-      },
-      "missing_deep_analysis": [
-        "fundamentals",
-        "valuation",
-        "sharia_verification"
-      ],
-      "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
-      "rank": 42,
-      "previous_rank": null,
-      "rank_change": null,
-      "execution_plan": {
-        "status": "WATCH",
-        "reference_close": 9.84,
-        "entry_zone": [
-          9.69,
-          9.84
-        ],
-        "invalidation": 9.26,
-        "risk_from_low_pct": 4.71,
-        "day_extension": 0.857,
-        "sizing": {
-          "probe_pct_of_target": 0,
-          "core_add_pct": 0,
-          "reserve_pct": 100
-        },
-        "rules": [
-          "do_not_chase_above_entry_zone",
-          "cancel_if_invalidation_breaks_on_confirmed_close",
-          "position_size_must_respect_portfolio_risk_budget"
-        ]
-      }
-    },
-    {
-      "symbol": "ICID",
-      "score": 59.28,
-      "raw_score": 59.28,
-      "penalty": 0,
-      "action": "DEEP_ANALYSIS_REQUIRED",
-      "stage": "pre_move_watch",
-      "discovery_score": 6.05,
-      "gates": {
-        "sharia_pass": false,
-        "fundamental_verified": false,
-        "valuation_verified": false,
-        "execution_ready": false
-      },
-      "sharia_status": "pending_verification",
-      "history_cycle": {
-        "symbol": "ICID",
-        "current_session_present": true,
-        "freshness": "current_session",
-        "sessions_available": 59,
-        "native_sessions": 54,
-        "external_validated_sessions": 5,
-        "provenance": "hybrid_validated_external_plus_v4",
-        "status": "complete",
-        "confidence_pct": 100,
-        "components": {
-          "weekly_structure": 9.805653710247348,
-          "breakout_strength": 6.458333333333329,
-          "volume_asymmetry": 9.919602052288445,
-          "retest_quality": 7,
-          "higher_low": 6.0606060606060606
-        },
-        "score": 8
-      },
-      "components": {
-        "fundamentals": 5,
-        "valuation": 5,
-        "catalyst_transmission": 5,
-        "cycle_quality": 8,
-        "pre_move_stage": 9,
-        "institutional_proxy": 3.91,
-        "entry_quality": 7.74,
-        "risk_reward": 6.05,
-        "portfolio_fit": 5,
-        "liquidity": 4.5,
-        "opportunity_cost": 5
-      },
-      "missing_deep_analysis": [
-        "fundamentals",
-        "valuation",
-        "sharia_verification"
-      ],
-      "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
-      "rank": 43,
-      "previous_rank": 48,
-      "rank_change": 5,
-      "execution_plan": {
-        "status": "WATCH",
-        "reference_close": 18,
-        "entry_zone": [
-          17.52,
-          18
-        ],
-        "invalidation": 16.73,
-        "risk_from_low_pct": 4.71,
-        "day_extension": 1,
-        "sizing": {
-          "probe_pct_of_target": 0,
-          "core_add_pct": 0,
-          "reserve_pct": 100
-        },
-        "rules": [
-          "do_not_chase_above_entry_zone",
-          "cancel_if_invalidation_breaks_on_confirmed_close",
-          "position_size_must_respect_portfolio_risk_budget"
-        ]
-      }
-    },
-    {
       "symbol": "SCTS",
-      "score": 59.24,
-      "raw_score": 66.24,
+      "score": 60.05,
+      "raw_score": 67.05,
       "penalty": 7,
       "action": "DEEP_ANALYSIS_REQUIRED",
       "stage": "confirming",
-      "discovery_score": 8.44,
+      "discovery_score": 8.61,
       "gates": {
         "sharia_pass": false,
         "fundamental_verified": false,
@@ -3862,22 +3621,22 @@
         "confidence_pct": 100,
         "components": {
           "weekly_structure": 10,
-          "breakout_strength": 9.389583333333336,
+          "breakout_strength": 10,
           "volume_asymmetry": 10,
           "retest_quality": 7,
           "higher_low": 3
         },
-        "score": 8.2
+        "score": 8.3
       },
       "components": {
         "fundamentals": 5,
         "valuation": 5,
         "catalyst_transmission": 5,
-        "cycle_quality": 8.2,
+        "cycle_quality": 8.3,
         "pre_move_stage": 7,
-        "institutional_proxy": 9.2,
-        "entry_quality": 8.18,
-        "risk_reward": 8.44,
+        "institutional_proxy": 9.41,
+        "entry_quality": 8.53,
+        "risk_reward": 8.61,
         "portfolio_fit": 5,
         "liquidity": 9,
         "opportunity_cost": 5
@@ -3888,19 +3647,19 @@
         "sharia_verification"
       ],
       "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
-      "rank": 44,
-      "previous_rank": null,
-      "rank_change": null,
+      "rank": 39,
+      "previous_rank": 44,
+      "rank_change": 5,
       "execution_plan": {
         "status": "WATCH",
-        "reference_close": 540.2,
+        "reference_close": 551,
         "entry_zone": [
-          508.29,
-          532.1
+          517.94,
+          542.74
         ],
-        "invalidation": 485.42,
-        "risk_from_low_pct": 4.71,
-        "day_extension": 0.576,
+        "invalidation": 490.08,
+        "risk_from_low_pct": 5.68,
+        "day_extension": 0.745,
         "sizing": {
           "probe_pct_of_target": 0,
           "core_add_pct": 0,
@@ -3914,13 +3673,13 @@
       }
     },
     {
-      "symbol": "FERC",
-      "score": 59.23,
-      "raw_score": 59.23,
+      "symbol": "SAUD",
+      "score": 60.04,
+      "raw_score": 60.04,
       "penalty": 0,
       "action": "DEEP_ANALYSIS_REQUIRED",
       "stage": "confirming",
-      "discovery_score": 6.75,
+      "discovery_score": 7.77,
       "gates": {
         "sharia_pass": false,
         "fundamental_verified": false,
@@ -3929,33 +3688,422 @@
       },
       "sharia_status": "pending_verification",
       "history_cycle": {
-        "symbol": "FERC",
+        "symbol": "SAUD",
         "current_session_present": true,
         "freshness": "current_session",
-        "sessions_available": 59,
-        "native_sessions": 53,
+        "sessions_available": 60,
+        "native_sessions": 54,
+        "external_validated_sessions": 6,
+        "provenance": "hybrid_validated_external_plus_v4",
+        "status": "complete",
+        "confidence_pct": 100,
+        "components": {
+          "weekly_structure": 8.025056947608213,
+          "breakout_strength": 3.5000000000000013,
+          "volume_asymmetry": 4.8801671670510824,
+          "retest_quality": 7,
+          "higher_low": 3
+        },
+        "score": 5.5
+      },
+      "components": {
+        "fundamentals": 5,
+        "valuation": 5,
+        "catalyst_transmission": 5,
+        "cycle_quality": 5.5,
+        "pre_move_stage": 7,
+        "institutional_proxy": 6.97,
+        "entry_quality": 7.63,
+        "risk_reward": 7.77,
+        "portfolio_fit": 5,
+        "liquidity": 7,
+        "opportunity_cost": 5
+      },
+      "missing_deep_analysis": [
+        "fundamentals",
+        "valuation",
+        "sharia_verification"
+      ],
+      "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
+      "rank": 40,
+      "previous_rank": null,
+      "rank_change": null,
+      "execution_plan": {
+        "status": "WATCH",
+        "reference_close": 22.78,
+        "entry_zone": [
+          22.07,
+          22.75
+        ],
+        "invalidation": 21.08,
+        "risk_from_low_pct": 4.71,
+        "day_extension": 0.694,
+        "sizing": {
+          "probe_pct_of_target": 0,
+          "core_add_pct": 0,
+          "reserve_pct": 100
+        },
+        "rules": [
+          "do_not_chase_above_entry_zone",
+          "cancel_if_invalidation_breaks_on_confirmed_close",
+          "position_size_must_respect_portfolio_risk_budget"
+        ]
+      }
+    },
+    {
+      "symbol": "IEEC",
+      "score": 60.03,
+      "raw_score": 67.03,
+      "penalty": 7,
+      "action": "DEEP_ANALYSIS_REQUIRED",
+      "stage": "confirming",
+      "discovery_score": 8.63,
+      "gates": {
+        "sharia_pass": false,
+        "fundamental_verified": false,
+        "valuation_verified": false,
+        "execution_ready": false
+      },
+      "sharia_status": "pending_verification",
+      "history_cycle": {
+        "symbol": "IEEC",
+        "current_session_present": true,
+        "freshness": "current_session",
+        "sessions_available": 60,
+        "native_sessions": 54,
         "external_validated_sessions": 6,
         "provenance": "hybrid_validated_external_plus_v4",
         "status": "complete",
         "confidence_pct": 100,
         "components": {
           "weekly_structure": 10,
-          "breakout_strength": 5.557663125948402,
-          "volume_asymmetry": 0,
+          "breakout_strength": 7.319884726224785,
+          "volume_asymmetry": 7.81728649527294,
           "retest_quality": 7,
-          "higher_low": 6.555555555555559
+          "higher_low": 7.112026359143331
         },
-        "score": 6
+        "score": 8
       },
       "components": {
         "fundamentals": 5,
         "valuation": 5,
         "catalyst_transmission": 5,
-        "cycle_quality": 6,
+        "cycle_quality": 8,
         "pre_move_stage": 7,
-        "institutional_proxy": 6.91,
-        "entry_quality": 7.59,
-        "risk_reward": 6.75,
+        "institutional_proxy": 8.95,
+        "entry_quality": 8.8,
+        "risk_reward": 8.63,
+        "portfolio_fit": 5,
+        "liquidity": 10,
+        "opportunity_cost": 5
+      },
+      "missing_deep_analysis": [
+        "fundamentals",
+        "valuation",
+        "sharia_verification"
+      ],
+      "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
+      "rank": 41,
+      "previous_rank": null,
+      "rank_change": null,
+      "execution_plan": {
+        "status": "WATCH",
+        "reference_close": 0.74,
+        "entry_zone": [
+          0.71,
+          0.73
+        ],
+        "invalidation": 0.68,
+        "risk_from_low_pct": 4.71,
+        "day_extension": 0.824,
+        "sizing": {
+          "probe_pct_of_target": 0,
+          "core_add_pct": 0,
+          "reserve_pct": 100
+        },
+        "rules": [
+          "do_not_chase_above_entry_zone",
+          "cancel_if_invalidation_breaks_on_confirmed_close",
+          "position_size_must_respect_portfolio_risk_budget"
+        ]
+      }
+    },
+    {
+      "symbol": "RUBX",
+      "score": 59.86,
+      "raw_score": 59.86,
+      "penalty": 0,
+      "action": "DEEP_ANALYSIS_REQUIRED",
+      "stage": "confirming",
+      "discovery_score": 7.42,
+      "gates": {
+        "sharia_pass": false,
+        "fundamental_verified": false,
+        "valuation_verified": false,
+        "execution_ready": false
+      },
+      "sharia_status": "pending_verification",
+      "history_cycle": {
+        "symbol": "RUBX",
+        "current_session_present": true,
+        "freshness": "current_session",
+        "sessions_available": 59,
+        "native_sessions": 54,
+        "external_validated_sessions": 5,
+        "provenance": "hybrid_validated_external_plus_v4",
+        "status": "complete",
+        "confidence_pct": 100,
+        "components": {
+          "weekly_structure": 10,
+          "breakout_strength": 5.660377358490566,
+          "volume_asymmetry": 6.505629756431,
+          "retest_quality": 7,
+          "higher_low": 3
+        },
+        "score": 6.8
+      },
+      "components": {
+        "fundamentals": 5,
+        "valuation": 5,
+        "catalyst_transmission": 5,
+        "cycle_quality": 6.8,
+        "pre_move_stage": 7,
+        "institutional_proxy": 6.2,
+        "entry_quality": 6.82,
+        "risk_reward": 7.42,
+        "portfolio_fit": 5,
+        "liquidity": 8,
+        "opportunity_cost": 5
+      },
+      "missing_deep_analysis": [
+        "fundamentals",
+        "valuation",
+        "sharia_verification"
+      ],
+      "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
+      "rank": 42,
+      "previous_rank": 28,
+      "rank_change": -14,
+      "execution_plan": {
+        "status": "WATCH",
+        "reference_close": 13.5,
+        "entry_zone": [
+          13.25,
+          13.5
+        ],
+        "invalidation": 12.65,
+        "risk_from_low_pct": 4.71,
+        "day_extension": 0.102,
+        "sizing": {
+          "probe_pct_of_target": 0,
+          "core_add_pct": 0,
+          "reserve_pct": 100
+        },
+        "rules": [
+          "do_not_chase_above_entry_zone",
+          "cancel_if_invalidation_breaks_on_confirmed_close",
+          "position_size_must_respect_portfolio_risk_budget"
+        ]
+      }
+    },
+    {
+      "symbol": "HRHO",
+      "score": 59.85,
+      "raw_score": 59.85,
+      "penalty": 0,
+      "action": "DEEP_ANALYSIS_REQUIRED",
+      "stage": "pre_move_watch",
+      "discovery_score": 6.72,
+      "gates": {
+        "sharia_pass": false,
+        "fundamental_verified": false,
+        "valuation_verified": false,
+        "execution_ready": false
+      },
+      "sharia_status": "pending_verification",
+      "history_cycle": {
+        "symbol": "HRHO",
+        "current_session_present": true,
+        "freshness": "current_session",
+        "sessions_available": 60,
+        "native_sessions": 54,
+        "external_validated_sessions": 6,
+        "provenance": "hybrid_validated_external_plus_v4",
+        "status": "complete",
+        "confidence_pct": 100,
+        "components": {
+          "weekly_structure": 6.428028864413218,
+          "breakout_strength": 5.801526717557257,
+          "volume_asymmetry": 6.440155492960313,
+          "retest_quality": 7,
+          "higher_low": 6.784313725490199
+        },
+        "score": 6.5
+      },
+      "components": {
+        "fundamentals": 5,
+        "valuation": 5,
+        "catalyst_transmission": 5,
+        "cycle_quality": 6.5,
+        "pre_move_stage": 9,
+        "institutional_proxy": 4.63,
+        "entry_quality": 7.44,
+        "risk_reward": 6.72,
+        "portfolio_fit": 5,
+        "liquidity": 8,
+        "opportunity_cost": 5
+      },
+      "missing_deep_analysis": [
+        "fundamentals",
+        "valuation",
+        "sharia_verification"
+      ],
+      "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
+      "rank": 43,
+      "previous_rank": null,
+      "rank_change": null,
+      "execution_plan": {
+        "status": "WATCH",
+        "reference_close": 26.8,
+        "entry_zone": [
+          26.24,
+          26.8
+        ],
+        "invalidation": 24.23,
+        "risk_from_low_pct": 8.27,
+        "day_extension": 0.444,
+        "sizing": {
+          "probe_pct_of_target": 0,
+          "core_add_pct": 0,
+          "reserve_pct": 100
+        },
+        "rules": [
+          "do_not_chase_above_entry_zone",
+          "cancel_if_invalidation_breaks_on_confirmed_close",
+          "position_size_must_respect_portfolio_risk_budget"
+        ]
+      }
+    },
+    {
+      "symbol": "SCEM",
+      "score": 59.83,
+      "raw_score": 59.83,
+      "penalty": 0,
+      "action": "DEEP_ANALYSIS_REQUIRED",
+      "stage": "pre_move_watch",
+      "discovery_score": 7.08,
+      "gates": {
+        "sharia_pass": false,
+        "fundamental_verified": true,
+        "valuation_verified": false,
+        "execution_ready": false
+      },
+      "sharia_status": "pending_verification",
+      "history_cycle": {
+        "symbol": "SCEM",
+        "current_session_present": true,
+        "freshness": "current_session",
+        "sessions_available": 60,
+        "native_sessions": 54,
+        "external_validated_sessions": 6,
+        "provenance": "hybrid_validated_external_plus_v4",
+        "status": "complete",
+        "confidence_pct": 100,
+        "components": {
+          "weekly_structure": 5.041021433699111,
+          "breakout_strength": 4.609770930468279,
+          "volume_asymmetry": 6.249691595537137,
+          "retest_quality": 7,
+          "higher_low": 6.804640718562877
+        },
+        "score": 5.9
+      },
+      "components": {
+        "fundamentals": 5,
+        "valuation": 5,
+        "catalyst_transmission": 5,
+        "cycle_quality": 5.9,
+        "pre_move_stage": 9,
+        "institutional_proxy": 5.71,
+        "entry_quality": 6.83,
+        "risk_reward": 7.08,
+        "portfolio_fit": 5,
+        "liquidity": 8,
+        "opportunity_cost": 5
+      },
+      "missing_deep_analysis": [
+        "valuation",
+        "sharia_verification"
+      ],
+      "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
+      "rank": 44,
+      "previous_rank": null,
+      "rank_change": null,
+      "execution_plan": {
+        "status": "WATCH",
+        "reference_close": 97.56,
+        "entry_zone": [
+          96.1,
+          97.56
+        ],
+        "invalidation": 87.63,
+        "risk_from_low_pct": 9.66,
+        "day_extension": 0.309,
+        "sizing": {
+          "probe_pct_of_target": 0,
+          "core_add_pct": 0,
+          "reserve_pct": 100
+        },
+        "rules": [
+          "do_not_chase_above_entry_zone",
+          "cancel_if_invalidation_breaks_on_confirmed_close",
+          "position_size_must_respect_portfolio_risk_budget"
+        ]
+      }
+    },
+    {
+      "symbol": "GGRN",
+      "score": 59.4,
+      "raw_score": 59.4,
+      "penalty": 0,
+      "action": "DEEP_ANALYSIS_REQUIRED",
+      "stage": "confirming",
+      "discovery_score": 6.37,
+      "gates": {
+        "sharia_pass": false,
+        "fundamental_verified": false,
+        "valuation_verified": false,
+        "execution_ready": false
+      },
+      "sharia_status": "pending_verification",
+      "history_cycle": {
+        "symbol": "GGRN",
+        "current_session_present": true,
+        "freshness": "current_session",
+        "sessions_available": 60,
+        "native_sessions": 54,
+        "external_validated_sessions": 6,
+        "provenance": "hybrid_validated_external_plus_v4",
+        "status": "complete",
+        "confidence_pct": 100,
+        "components": {
+          "weekly_structure": 10,
+          "breakout_strength": 5.700000000000001,
+          "volume_asymmetry": 7.519888255029494,
+          "retest_quality": 7,
+          "higher_low": 6.264830508474578
+        },
+        "score": 7.5
+      },
+      "components": {
+        "fundamentals": 5,
+        "valuation": 5,
+        "catalyst_transmission": 5,
+        "cycle_quality": 7.5,
+        "pre_move_stage": 7,
+        "institutional_proxy": 6.89,
+        "entry_quality": 6.74,
+        "risk_reward": 6.37,
         "portfolio_fit": 5,
         "liquidity": 7,
         "opportunity_cost": 5
@@ -3971,14 +4119,14 @@
       "rank_change": null,
       "execution_plan": {
         "status": "WATCH",
-        "reference_close": 66.95,
+        "reference_close": 1.02,
         "entry_zone": [
-          65.95,
-          66.95
+          1,
+          1.02
         ],
-        "invalidation": 62.98,
+        "invalidation": 0.96,
         "risk_from_low_pct": 4.71,
-        "day_extension": 0.987,
+        "day_extension": 0.4,
         "sizing": {
           "probe_pct_of_target": 0,
           "core_add_pct": 0,
@@ -3992,22 +4140,22 @@
       }
     },
     {
-      "symbol": "AMER",
-      "score": 59.23,
-      "raw_score": 59.23,
+      "symbol": "ARCC",
+      "score": 59.38,
+      "raw_score": 59.38,
       "penalty": 0,
       "action": "DEEP_ANALYSIS_REQUIRED",
-      "stage": "pre_move_watch",
-      "discovery_score": 6.54,
+      "stage": "confirming",
+      "discovery_score": 7.43,
       "gates": {
         "sharia_pass": false,
-        "fundamental_verified": false,
+        "fundamental_verified": true,
         "valuation_verified": false,
         "execution_ready": false
       },
       "sharia_status": "pending_verification",
       "history_cycle": {
-        "symbol": "AMER",
+        "symbol": "ARCC",
         "current_session_present": true,
         "freshness": "current_session",
         "sessions_available": 60,
@@ -4017,46 +4165,45 @@
         "status": "complete",
         "confidence_pct": 100,
         "components": {
-          "weekly_structure": 10,
-          "breakout_strength": 3.0787589498806636,
-          "volume_asymmetry": 7.844026656255442,
+          "weekly_structure": 7.57164518574676,
+          "breakout_strength": 4.805697589481369,
+          "volume_asymmetry": 5.481117769516026,
           "retest_quality": 7,
-          "higher_low": 3
+          "higher_low": 6.56739231125521
         },
-        "score": 6.5
+        "score": 6.3
       },
       "components": {
         "fundamentals": 5,
         "valuation": 5,
         "catalyst_transmission": 5,
-        "cycle_quality": 6.5,
-        "pre_move_stage": 9,
-        "institutional_proxy": 4.76,
-        "entry_quality": 6.65,
-        "risk_reward": 6.54,
+        "cycle_quality": 6.3,
+        "pre_move_stage": 7,
+        "institutional_proxy": 7.05,
+        "entry_quality": 6.23,
+        "risk_reward": 7.43,
         "portfolio_fit": 5,
-        "liquidity": 9,
+        "liquidity": 8,
         "opportunity_cost": 5
       },
       "missing_deep_analysis": [
-        "fundamentals",
         "valuation",
         "sharia_verification"
       ],
       "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
       "rank": 46,
-      "previous_rank": 22,
-      "rank_change": -24,
+      "previous_rank": 26,
+      "rank_change": -20,
       "execution_plan": {
         "status": "WATCH",
-        "reference_close": 3.96,
+        "reference_close": 68.07,
         "entry_zone": [
-          3.9,
-          3.96
+          67.05,
+          68.07
         ],
-        "invalidation": 3.73,
+        "invalidation": 64.03,
         "risk_from_low_pct": 4.71,
-        "day_extension": 0.625,
+        "day_extension": 0.04,
         "sizing": {
           "probe_pct_of_target": 0,
           "core_add_pct": 0,
@@ -4070,22 +4217,22 @@
       }
     },
     {
-      "symbol": "MCQE",
-      "score": 59.16,
-      "raw_score": 59.16,
+      "symbol": "FAIT",
+      "score": 59.22,
+      "raw_score": 59.22,
       "penalty": 0,
       "action": "DEEP_ANALYSIS_REQUIRED",
       "stage": "pre_move_watch",
-      "discovery_score": 5.94,
+      "discovery_score": 6.14,
       "gates": {
         "sharia_pass": false,
-        "fundamental_verified": true,
+        "fundamental_verified": false,
         "valuation_verified": false,
         "execution_ready": false
       },
       "sharia_status": "pending_verification",
       "history_cycle": {
-        "symbol": "MCQE",
+        "symbol": "FAIT",
         "current_session_present": true,
         "freshness": "current_session",
         "sessions_available": 58,
@@ -4095,28 +4242,29 @@
         "status": "complete",
         "confidence_pct": 100,
         "components": {
-          "weekly_structure": 8.29068900235212,
-          "breakout_strength": 5.4235681222463885,
-          "volume_asymmetry": 5.6134335722330455,
+          "weekly_structure": 10,
+          "breakout_strength": 7.5455927051671665,
+          "volume_asymmetry": 10,
           "retest_quality": 7,
-          "higher_low": 6.784733369003032
+          "higher_low": 7.43063905588956
         },
-        "score": 6.7
+        "score": 8.5
       },
       "components": {
         "fundamentals": 5,
         "valuation": 5,
         "catalyst_transmission": 5,
-        "cycle_quality": 6.7,
+        "cycle_quality": 8.5,
         "pre_move_stage": 9,
-        "institutional_proxy": 5.14,
-        "entry_quality": 7.43,
-        "risk_reward": 5.94,
+        "institutional_proxy": 4.49,
+        "entry_quality": 6.66,
+        "risk_reward": 6.14,
         "portfolio_fit": 5,
-        "liquidity": 7,
+        "liquidity": 4.5,
         "opportunity_cost": 5
       },
       "missing_deep_analysis": [
+        "fundamentals",
         "valuation",
         "sharia_verification"
       ],
@@ -4126,14 +4274,14 @@
       "rank_change": null,
       "execution_plan": {
         "status": "WATCH",
-        "reference_close": 181.48,
+        "reference_close": 49.41,
         "entry_zone": [
-          177.33,
-          181.48
+          48.36,
+          49.41
         ],
-        "invalidation": 169.35,
-        "risk_from_low_pct": 4.71,
-        "day_extension": 0.848,
+        "invalidation": 43.64,
+        "risk_from_low_pct": 10.83,
+        "day_extension": 0.36,
         "sizing": {
           "probe_pct_of_target": 0,
           "core_add_pct": 0,
@@ -4147,13 +4295,13 @@
       }
     },
     {
-      "symbol": "ATLC",
-      "score": 58.99,
-      "raw_score": 58.99,
+      "symbol": "EGAS",
+      "score": 59.18,
+      "raw_score": 59.18,
       "penalty": 0,
       "action": "DEEP_ANALYSIS_REQUIRED",
       "stage": "pre_move_watch",
-      "discovery_score": 6.03,
+      "discovery_score": 6.34,
       "gates": {
         "sharia_pass": false,
         "fundamental_verified": false,
@@ -4162,33 +4310,33 @@
       },
       "sharia_status": "pending_verification",
       "history_cycle": {
-        "symbol": "ATLC",
+        "symbol": "EGAS",
         "current_session_present": true,
         "freshness": "current_session",
-        "sessions_available": 60,
+        "sessions_available": 59,
         "native_sessions": 54,
-        "external_validated_sessions": 6,
+        "external_validated_sessions": 5,
         "provenance": "hybrid_validated_external_plus_v4",
         "status": "complete",
         "confidence_pct": 100,
         "components": {
-          "weekly_structure": 10,
-          "breakout_strength": 4.808043875685563,
-          "volume_asymmetry": 9.41312269230221,
+          "weekly_structure": 8.282302510716466,
+          "breakout_strength": 5.227945529899349,
+          "volume_asymmetry": 7.126022336918059,
           "retest_quality": 7,
-          "higher_low": 7.680244399185337
+          "higher_low": 3
         },
-        "score": 7.9
+        "score": 6.4
       },
       "components": {
         "fundamentals": 5,
         "valuation": 5,
         "catalyst_transmission": 5,
-        "cycle_quality": 7.9,
+        "cycle_quality": 6.4,
         "pre_move_stage": 9,
-        "institutional_proxy": 3.67,
-        "entry_quality": 7.74,
-        "risk_reward": 6.03,
+        "institutional_proxy": 5.4,
+        "entry_quality": 7.85,
+        "risk_reward": 6.34,
         "portfolio_fit": 5,
         "liquidity": 4.5,
         "opportunity_cost": 5
@@ -4204,14 +4352,14 @@
       "rank_change": null,
       "execution_plan": {
         "status": "WATCH",
-        "reference_close": 5.44,
+        "reference_close": 51,
         "entry_zone": [
-          5.3,
-          5.44
+          50.06,
+          51
         ],
-        "invalidation": 5.06,
+        "invalidation": 47.81,
         "risk_from_low_pct": 4.71,
-        "day_extension": 1,
+        "day_extension": 0.907,
         "sizing": {
           "probe_pct_of_target": 0,
           "core_add_pct": 0,
@@ -4225,13 +4373,13 @@
       }
     },
     {
-      "symbol": "ASPI",
-      "score": 58.96,
-      "raw_score": 58.96,
+      "symbol": "BQDC",
+      "score": 59.16,
+      "raw_score": 59.16,
       "penalty": 0,
       "action": "DEEP_ANALYSIS_REQUIRED",
       "stage": "pre_move_watch",
-      "discovery_score": 6.21,
+      "discovery_score": 7.09,
       "gates": {
         "sharia_pass": false,
         "fundamental_verified": false,
@@ -4240,35 +4388,35 @@
       },
       "sharia_status": "pending_verification",
       "history_cycle": {
-        "symbol": "ASPI",
+        "symbol": "BQDC",
         "current_session_present": true,
         "freshness": "current_session",
-        "sessions_available": 60,
-        "native_sessions": 54,
-        "external_validated_sessions": 6,
-        "provenance": "hybrid_validated_external_plus_v4",
+        "sessions_available": 23,
+        "native_sessions": 23,
+        "external_validated_sessions": 0,
+        "provenance": "v4_native",
         "status": "complete",
         "confidence_pct": 100,
         "components": {
-          "weekly_structure": 9.903225806451612,
-          "breakout_strength": 4.893939393939394,
-          "volume_asymmetry": 6.654653369645072,
+          "weekly_structure": 4.253731343283569,
+          "breakout_strength": 3.668478260869567,
+          "volume_asymmetry": 6.410720393131189,
           "retest_quality": 7,
-          "higher_low": 6.75503355704698
+          "higher_low": 6.285714285714284
         },
-        "score": 7.2
+        "score": 5.4
       },
       "components": {
         "fundamentals": 5,
         "valuation": 5,
         "catalyst_transmission": 5,
-        "cycle_quality": 7.2,
+        "cycle_quality": 5.4,
         "pre_move_stage": 9,
-        "institutional_proxy": 4.34,
-        "entry_quality": 6.96,
-        "risk_reward": 6.21,
+        "institutional_proxy": 5.61,
+        "entry_quality": 6.43,
+        "risk_reward": 7.09,
         "portfolio_fit": 5,
-        "liquidity": 7,
+        "liquidity": 9,
         "opportunity_cost": 5
       },
       "missing_deep_analysis": [
@@ -4278,18 +4426,18 @@
       ],
       "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
       "rank": 49,
-      "previous_rank": 42,
-      "rank_change": -7,
+      "previous_rank": null,
+      "rank_change": null,
       "execution_plan": {
         "status": "WATCH",
-        "reference_close": 0.33,
+        "reference_close": 5.31,
         "entry_zone": [
-          0.32,
-          0.33
+          5.22,
+          5.31
         ],
-        "invalidation": 0.31,
-        "risk_from_low_pct": 4.71,
-        "day_extension": 0.25,
+        "invalidation": 4.56,
+        "risk_from_low_pct": 14.45,
+        "day_extension": 0.125,
         "sizing": {
           "probe_pct_of_target": 0,
           "core_add_pct": 0,
@@ -4303,13 +4451,13 @@
       }
     },
     {
-      "symbol": "DAPH",
-      "score": 58.93,
-      "raw_score": 58.93,
+      "symbol": "PHDC",
+      "score": 59.05,
+      "raw_score": 59.05,
       "penalty": 0,
       "action": "DEEP_ANALYSIS_REQUIRED",
-      "stage": "pre_move_watch",
-      "discovery_score": 5.86,
+      "stage": "confirming",
+      "discovery_score": 6.9,
       "gates": {
         "sharia_pass": false,
         "fundamental_verified": false,
@@ -4318,35 +4466,35 @@
       },
       "sharia_status": "pending_verification",
       "history_cycle": {
-        "symbol": "DAPH",
+        "symbol": "PHDC",
         "current_session_present": true,
         "freshness": "current_session",
-        "sessions_available": 60,
+        "sessions_available": 59,
         "native_sessions": 54,
-        "external_validated_sessions": 6,
+        "external_validated_sessions": 5,
         "provenance": "hybrid_validated_external_plus_v4",
         "status": "complete",
         "confidence_pct": 100,
         "components": {
-          "weekly_structure": 10,
-          "breakout_strength": 7.049275362318838,
-          "volume_asymmetry": 6.885051547203858,
+          "weekly_structure": 5.845814977973571,
+          "breakout_strength": 4.548192771084342,
+          "volume_asymmetry": 7.661737392547046,
           "retest_quality": 7,
-          "higher_low": 6.661308695101881
+          "higher_low": 6.181323662737986
         },
-        "score": 7.7
+        "score": 6.2
       },
       "components": {
         "fundamentals": 5,
         "valuation": 5,
         "catalyst_transmission": 5,
-        "cycle_quality": 7.7,
-        "pre_move_stage": 9,
-        "institutional_proxy": 3.91,
-        "entry_quality": 7.46,
-        "risk_reward": 5.86,
+        "cycle_quality": 6.2,
+        "pre_move_stage": 7,
+        "institutional_proxy": 7.42,
+        "entry_quality": 5.78,
+        "risk_reward": 6.9,
         "portfolio_fit": 5,
-        "liquidity": 6,
+        "liquidity": 10,
         "opportunity_cost": 5
       },
       "missing_deep_analysis": [
@@ -4356,18 +4504,18 @@
       ],
       "capital_rule": "Executable allocation requires explicitly verified Sharia, fundamentals and valuation.",
       "rank": 50,
-      "previous_rank": null,
-      "rank_change": null,
+      "previous_rank": 23,
+      "rank_change": -27,
       "execution_plan": {
         "status": "WATCH",
-        "reference_close": 91.3,
+        "reference_close": 11.47,
         "entry_zone": [
-          88.68,
-          91.3
+          11.3,
+          11.47
         ],
-        "invalidation": 84.69,
+        "invalidation": 10.79,
         "risk_from_low_pct": 4.71,
-        "day_extension": 0.83,
+        "day_extension": 0.148,
         "sizing": {
           "probe_pct_of_target": 0,
           "core_add_pct": 0,
