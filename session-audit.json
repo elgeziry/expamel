@@ -1,13 +1,13 @@
 {
   "schema": "egx-v4-session-audit-v1",
-  "generated_at": "2026-12-01T04:02:26.535070Z",
-  "session_date": "2026-11-30",
+  "generated_at": "2026-12-02T11:55:17.057051Z",
+  "session_date": "2026-12-02",
   "status": "fail",
-  "valid_snapshot_count": 3,
+  "valid_snapshot_count": 4,
   "invalid_snapshot_count": 0,
-  "first_snapshot_cairo": "2026-11-30T10:45:05.289000+02:00",
-  "last_snapshot_cairo": "2026-11-30T20:58:23.799000+02:00",
-  "max_gap_minutes": 432.04,
+  "first_snapshot_cairo": "2026-12-02T10:32:23.115000+02:00",
+  "last_snapshot_cairo": "2026-12-02T13:23:15.792000+02:00",
+  "max_gap_minutes": 72.37,
   "pass_criteria": {
     "min_snapshots": 40,
     "first_by_cairo": "10:15",
@@ -17,6 +17,7 @@
   "reasons": [
     "insufficient_snapshot_count",
     "session_start_not_covered",
+    "session_end_not_covered",
     "continuity_gap_over_12m_or_unmeasurable"
   ],
   "invalid_samples": [],
