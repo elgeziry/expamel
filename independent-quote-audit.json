@@ -1,12 +1,12 @@
 {
   "schema": "egx-independent-quote-audit-v1",
-  "session": "2026-12-01",
+  "session": "2026-12-02",
   "provider": "EGX.news RapidAPI (authorized) + Mubasher (delayed)",
   "authorized_api_configured": false,
   "authorized_api_quota_approved_this_run": 0,
   "authorized_api_attempted_symbols": [],
   "provider_failures": {},
-  "checked_at_utc": "2026-12-02T02:03:39.486595+00:00",
+  "checked_at_utc": "2026-12-02T08:32:28.959520+00:00",
   "maximum_quote_age_minutes": 75,
   "validity_policy": "Source market observation time + 75 minutes; only during active EGX session; revalidate expiry on every downstream scan.",
   "max_independent_price_difference_pct": 2.5,
@@ -20,63 +20,63 @@
       "source": "Mubasher Egypt (delayed)",
       "verified": false,
       "status": "UNAVAILABLE",
-      "reason": "No source price, prior close, or market update time"
+      "reason": "HTTP Error 403: Forbidden"
     },
     "EFID": {
       "symbol": "EFID",
       "source": "Mubasher Egypt (delayed)",
       "verified": false,
       "status": "UNAVAILABLE",
-      "reason": "No source price, prior close, or market update time"
+      "reason": "HTTP Error 403: Forbidden"
     },
     "EGAL": {
       "symbol": "EGAL",
       "source": "Mubasher Egypt (delayed)",
       "verified": false,
       "status": "UNAVAILABLE",
-      "reason": "No source price, prior close, or market update time"
+      "reason": "HTTP Error 403: Forbidden"
     },
     "ORWE": {
       "symbol": "ORWE",
       "source": "Mubasher Egypt (delayed)",
       "verified": false,
       "status": "UNAVAILABLE",
-      "reason": "No source price, prior close, or market update time"
+      "reason": "HTTP Error 403: Forbidden"
     },
     "JUFO": {
       "symbol": "JUFO",
       "source": "Mubasher Egypt (delayed)",
       "verified": false,
       "status": "UNAVAILABLE",
-      "reason": "No source price, prior close, or market update time"
+      "reason": "HTTP Error 403: Forbidden"
     },
     "ETEL": {
       "symbol": "ETEL",
       "source": "Mubasher Egypt (delayed)",
       "verified": false,
       "status": "UNAVAILABLE",
-      "reason": "No source price, prior close, or market update time"
-    },
-    "ADIB": {
-      "symbol": "ADIB",
-      "source": "Mubasher Egypt (delayed)",
-      "verified": false,
-      "status": "UNAVAILABLE",
-      "reason": "No source price, prior close, or market update time"
-    },
-    "HELI": {
-      "symbol": "HELI",
-      "source": "Mubasher Egypt (delayed)",
-      "verified": false,
-      "status": "UNAVAILABLE",
-      "reason": "No source price, prior close, or market update time"
+      "reason": "HTTP Error 403: Forbidden"
     },
     "AMOC": {
       "symbol": "AMOC",
       "source": "Mubasher Egypt (delayed)",
       "verified": false,
       "status": "UNAVAILABLE",
-      "reason": "No source price, prior close, or market update time"
+      "reason": "HTTP Error 403: Forbidden"
+    },
+    "HELI": {
+      "symbol": "HELI",
+      "source": "Mubasher Egypt (delayed)",
+      "verified": false,
+      "status": "UNAVAILABLE",
+      "reason": "HTTP Error 403: Forbidden"
+    },
+    "ADIB": {
+      "symbol": "ADIB",
+      "source": "Mubasher Egypt (delayed)",
+      "verified": false,
+      "status": "UNAVAILABLE",
+      "reason": "HTTP Error 403: Forbidden"
     }
   },
   "selected_symbols": [
@@ -86,13 +86,13 @@
     "ORWE",
     "JUFO",
     "ETEL",
-    "ADIB",
+    "AMOC",
     "HELI",
-    "AMOC"
+    "ADIB"
   ],
   "reference_verified_symbols": [],
   "postclose_reference_is_not_executable": true,
-  "buy_triggers_before": 2,
+  "buy_triggers_before": 1,
   "buy_triggers_after": 0,
-  "buy_triggers_blocked": 2
+  "buy_triggers_blocked": 1
 }

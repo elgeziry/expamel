@@ -1,8 +1,8 @@
 {
   "engine": "EGX Corporate Action Anomaly Guard",
   "version": 1,
-  "generated_at": "2026-12-02T02:03:36.124Z",
-  "reference_session": "2026-12-01",
+  "generated_at": "2026-12-02T08:32:27.223Z",
+  "reference_session": "2026-12-02",
   "method": "detect >45% up-gap or >31% down-gap across retained closes unless explicitly verified adjusted",
   "flagged": [
     {
@@ -38,21 +38,6 @@
           "previous_close": 51.02,
           "close": 34.74,
           "ratio": 0.6809
-        }
-      ],
-      "lookback_sessions": 30,
-      "verified_adjustment_override": false
-    },
-    {
-      "symbol": "DTPP",
-      "status": "suspected_unadjusted_event",
-      "technical_history_gate": false,
-      "anomalies": [
-        {
-          "date": "2026-10-22",
-          "previous_close": 242,
-          "close": 52.79,
-          "ratio": 0.2181
         }
       ],
       "lookback_sessions": 30,
