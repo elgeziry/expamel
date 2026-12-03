@@ -1,7 +1,7 @@
 {
   "schema": "egx-scheduler-heartbeat-v1",
-  "last_requested_at_utc": "2026-12-03T09:33:23Z",
+  "last_requested_at_utc": "2026-12-03T10:11:42Z",
   "purpose": "independent scheduler contingency; changes trigger V5 only when primary GitHub schedule missed",
   "execution_policy": "no trades; preserve all quote and Sharia gates",
-  "reason": "Cairo 11:33 on 2026-12-03; egx-live contract retrieved_at is 2026-12-03T06:58:36Z (08:58 Cairo), older than 20 minutes during the scheduled EGX session. Latest V5 run visible for the current repository head (run #292) and the associated watchdog run are completed successfully; no active run is visible. Requesting a fresh V5 market refresh only; no trades or execution."
+  "reason": "Cairo 12:11 on 2026-12-03; egx-live contract retrieved_at is 2026-12-03T09:35:27.634Z (11:35 Cairo), older than 20 minutes during the active EGX session. Latest V5 run #294 completed successfully at 09:35:50Z and no active V5 run is visible. Requesting one V5 refresh through the configured heartbeat path only; no trades or execution."
 }
