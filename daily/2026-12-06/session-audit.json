@@ -1,0 +1,23 @@
+{
+  "schema": "egx-v4-session-audit-v1",
+  "generated_at": "2026-12-06T21:25:17.227305Z",
+  "session_date": "2026-12-06",
+  "status": "partial",
+  "valid_snapshot_count": 2,
+  "invalid_snapshot_count": 0,
+  "first_snapshot_cairo": "2026-12-06T17:31:51.900000+02:00",
+  "last_snapshot_cairo": "2026-12-06T17:32:42.958000+02:00",
+  "max_gap_minutes": 0.85,
+  "pass_criteria": {
+    "min_snapshots": 40,
+    "first_by_cairo": "10:15",
+    "last_at_or_after_cairo": "14:20",
+    "max_gap_minutes": 12
+  },
+  "reasons": [
+    "insufficient_snapshot_count",
+    "session_start_not_covered"
+  ],
+  "invalid_samples": [],
+  "interpretation": "pass=full-session continuity evidenced; partial=valid data exists but full session not proven; fail=continuity or integrity materially broken"
+}

@@ -1,13 +1,13 @@
 {
   "schema": "egx-v4-session-audit-v1",
-  "generated_at": "2026-12-03T15:59:24.343188Z",
-  "session_date": "2026-12-03",
-  "status": "fail",
+  "generated_at": "2026-12-06T21:25:17.227305Z",
+  "session_date": "2026-12-06",
+  "status": "partial",
   "valid_snapshot_count": 2,
   "invalid_snapshot_count": 0,
-  "first_snapshot_cairo": "2026-12-03T11:35:27.634000+02:00",
-  "last_snapshot_cairo": "2026-12-03T12:12:58.647000+02:00",
-  "max_gap_minutes": 37.52,
+  "first_snapshot_cairo": "2026-12-06T17:31:51.900000+02:00",
+  "last_snapshot_cairo": "2026-12-06T17:32:42.958000+02:00",
+  "max_gap_minutes": 0.85,
   "pass_criteria": {
     "min_snapshots": 40,
     "first_by_cairo": "10:15",
@@ -16,9 +16,7 @@
   },
   "reasons": [
     "insufficient_snapshot_count",
-    "session_start_not_covered",
-    "session_end_not_covered",
-    "continuity_gap_over_12m_or_unmeasurable"
+    "session_start_not_covered"
   ],
   "invalid_samples": [],
   "interpretation": "pass=full-session continuity evidenced; partial=valid data exists but full session not proven; fail=continuity or integrity materially broken"
