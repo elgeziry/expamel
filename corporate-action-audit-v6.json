@@ -1,8 +1,8 @@
 {
   "engine": "EGX Corporate Action Anomaly Guard",
   "version": 1,
-  "generated_at": "2026-12-04T06:46:41.623Z",
-  "reference_session": "2026-12-03",
+  "generated_at": "2026-12-06T15:31:54.294Z",
+  "reference_session": "2026-12-06",
   "method": "detect >45% up-gap or >31% down-gap across retained closes unless explicitly verified adjusted",
   "flagged": [
     {
@@ -23,6 +23,21 @@
           "previous_close": 51.02,
           "close": 34.74,
           "ratio": 0.6809
+        }
+      ],
+      "lookback_sessions": 30,
+      "verified_adjustment_override": false
+    },
+    {
+      "symbol": "GTWL",
+      "status": "suspected_unadjusted_event",
+      "technical_history_gate": false,
+      "anomalies": [
+        {
+          "date": "2026-12-06",
+          "previous_close": 120,
+          "close": 49.7,
+          "ratio": 0.4142
         }
       ],
       "lookback_sessions": 30,
@@ -86,7 +101,7 @@
       "verified_adjustment_override": false
     }
   ],
-  "scanned": 298,
+  "scanned": 299,
   "universe_target": 295,
   "quarantined_unscanned": [
     "SEIGA"
